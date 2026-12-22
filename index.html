@@ -1,1149 +1,1335 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bryan Saldivar, PhD — AI/ML Researcher</title>
-<meta name="description" content="CV of Bryan Saldivar, PhD — AI engineer, data scientist and researcher in generative AI, computer vision and AI agents.">
-<link rel="alternate" hreflang="en" href="https://bsaldivaremc2.github.io/CV/">
-<link rel="alternate" hreflang="es" href="https://bsaldivaremc2.github.io/CV/es/">
-<link rel="alternate" hreflang="fr" href="https://bsaldivaremc2.github.io/CV/fr/">
-<link rel="alternate" hreflang="de" href="https://bsaldivaremc2.github.io/CV/de/">
-<link rel="alternate" hreflang="zh" href="https://bsaldivaremc2.github.io/CV/zh/">
-<link rel="alternate" hreflang="ko" href="https://bsaldivaremc2.github.io/CV/ko/">
-<link rel="alternate" hreflang="x-default" href="https://bsaldivaremc2.github.io/CV/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;color:#1e293b;background:#fff;line-height:1.6}
-:root{
-  --navy:#0c1628;--navy2:#162032;--blue:#1d4ed8;--blue2:#3b82f6;
-  --cyan:#06b6d4;--teal:#0d9488;--em:#059669;--pur:#7c3aed;--org:#ea580c;
-  --txt:#1e293b;--muted:#64748b;--light:#94a3b8;
-  --bg:#fff;--bgalt:#f8fafc;--border:#e2e8f0;
-  --sh:0 4px 20px rgba(0,0,0,.08);--shh:0 8px 32px rgba(0,0,0,.15);
-  --r:14px;--rs:8px
-}
-h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;line-height:1.1}
-h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:700}
-h3{font-size:1.15rem;font-weight:600}
-h4{font-size:.95rem;font-weight:600}
-a{color:var(--cyan);text-decoration:none}
-a:hover{text-decoration:underline}
-.container{max-width:1100px;margin:0 auto;padding:0 24px}
-.section{padding:80px 0}
-.section-alt{background:var(--bgalt)}
-
-/* Section header */
-.sh{text-align:center;margin-bottom:52px}
-.sh h2{color:var(--navy);margin-bottom:10px}
-.sh p{color:var(--muted);font-size:1rem;max-width:580px;margin:0 auto}
-.slabel{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);background:rgba(6,182,212,.1);padding:4px 12px;border-radius:99px;margin-bottom:10px}
-.divider{width:50px;height:3px;background:linear-gradient(90deg,var(--cyan),var(--blue));border-radius:99px;margin:10px auto 0}
-
-/* NAV */
-nav{position:sticky;top:0;z-index:100;background:rgba(12,22,40,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.07)}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
-.nav-logo{font-weight:700;font-size:.95rem;color:#fff;white-space:nowrap}
-.nav-logo span{color:var(--cyan)}
-.nav-links{display:flex;gap:2px;list-style:none;flex-wrap:wrap}
-.nav-links a{color:rgba(255,255,255,.65);font-size:.78rem;font-weight:500;padding:5px 9px;border-radius:5px;transition:all .2s}
-.nav-links a:hover,.nav-links a.active{color:#fff;background:rgba(255,255,255,.1);text-decoration:none}
-
-/* LANGUAGE SWITCHER */
-.lang-switch{position:relative;flex-shrink:0}
-.lang-switch summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;color:rgba(255,255,255,.85);font-size:.78rem;font-weight:600;padding:5px 10px;border:1px solid rgba(255,255,255,.2);border-radius:6px;user-select:none}
-.lang-switch summary::-webkit-details-marker{display:none}
-.lang-switch summary:hover,.lang-switch[open] summary{background:rgba(255,255,255,.1)}
-.lang-switch ul{position:absolute;right:0;top:calc(100% + 6px);list-style:none;background:var(--navy2);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:5px;min-width:140px;box-shadow:var(--shh);z-index:200}
-.lang-switch a{display:block;color:rgba(255,255,255,.75);font-size:.82rem;padding:6px 10px;border-radius:5px}
-.lang-switch a:hover{background:rgba(255,255,255,.1);color:#fff;text-decoration:none}
-.lang-switch a[aria-current]{color:var(--cyan);font-weight:600}
-.nav-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
-
-/* HERO */
-#hero{background:linear-gradient(135deg,var(--navy) 0%,#1a2744 55%,#0d2137 100%);color:#fff;padding:96px 0 76px;position:relative;overflow:hidden}
-#hero::before{content:'';position:absolute;top:-40%;right:-15%;width:550px;height:550px;background:radial-gradient(circle,rgba(6,182,212,.14) 0%,transparent 70%);pointer-events:none}
-#hero::after{content:'';position:absolute;bottom:-25%;left:-8%;width:380px;height:380px;background:radial-gradient(circle,rgba(29,78,216,.18) 0%,transparent 70%);pointer-events:none}
-.hero-content{position:relative;z-index:1}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(6,182,212,.15);border:1px solid rgba(6,182,212,.3);color:var(--cyan);padding:6px 16px;border-radius:99px;font-size:.82rem;font-weight:500;margin-bottom:22px}
-.hero-name{color:#fff;margin-bottom:8px}
-.hero-title{font-size:clamp(1rem,2.5vw,1.3rem);color:var(--cyan);font-weight:500;margin-bottom:18px}
-.hero-tagline{color:rgba(255,255,255,.72);font-size:1rem;max-width:620px;margin-bottom:32px;line-height:1.75}
-.hero-links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:44px}
-.hl{display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:8px;font-size:.85rem;font-weight:500;transition:all .2s;text-decoration:none}
-.hl-p{background:var(--cyan);color:var(--navy)}
-.hl-p:hover{background:#22d3ee;text-decoration:none}
-.hl-s{border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.82);background:rgba(255,255,255,.05)}
-.hl-s:hover{border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.1);text-decoration:none}
-.hero-stats{display:flex;gap:36px;flex-wrap:wrap}
-.hstat-num{font-size:1.9rem;font-weight:800;color:var(--cyan);line-height:1}
-.hstat-lbl{font-size:.75rem;color:rgba(255,255,255,.55);margin-top:3px}
-
-/* SUMMARY */
-.sum-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:36px 40px;box-shadow:var(--sh);position:relative;overflow:hidden}
-.sum-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--cyan),var(--blue))}
-.sum-card p{font-size:1rem;line-height:1.8;color:var(--muted)}
-.sum-card p+p{margin-top:14px}
-.lang-row{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
-.lang-badge{display:inline-flex;align-items:center;gap:6px;background:var(--bgalt);border:1px solid var(--border);padding:5px 13px;border-radius:99px;font-size:.82rem;font-weight:500}
-
-/* SKILLS */
-.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px}
-.sg{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:22px;box-shadow:var(--sh);transition:box-shadow .2s}
-.sg:hover{box-shadow:var(--shh)}
-.sg-hdr{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.sicon{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
-.ic{background:rgba(6,182,212,.12);color:var(--cyan)}
-.ib{background:rgba(29,78,216,.12);color:var(--blue2)}
-.ip{background:rgba(124,58,237,.12);color:var(--pur)}
-.it{background:rgba(13,148,136,.12);color:var(--teal)}
-.io{background:rgba(234,88,12,.12);color:var(--org)}
-.ie{background:rgba(5,150,105,.12);color:var(--em)}
-.sg h4{color:var(--navy);font-size:.88rem}
-.stags{display:flex;flex-wrap:wrap;gap:6px}
-.stag{background:var(--bgalt);border:1px solid var(--border);color:var(--muted);font-size:.73rem;font-weight:500;padding:3px 9px;border-radius:99px;transition:all .15s;cursor:default}
-.stag:hover{border-color:var(--cyan);color:var(--cyan);background:rgba(6,182,212,.05)}
-
-/* TIMELINE */
-.tl{position:relative;padding-left:30px}
-.tl::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--cyan),var(--blue),transparent)}
-.tl-item{position:relative;margin-bottom:36px}
-.tl-item:last-child{margin-bottom:0}
-.tl-dot{position:absolute;left:-26px;top:5px;width:13px;height:13px;background:var(--cyan);border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 2px var(--cyan)}
-.tl-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:22px 26px;box-shadow:var(--sh);transition:box-shadow .2s,transform .2s}
-.tl-card:hover{box-shadow:var(--shh);transform:translateY(-2px)}
-.tl-hdr{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:4px}
-.tl-title{color:var(--navy);font-size:1rem}
-.tl-date{font-size:.75rem;font-weight:600;color:var(--cyan);background:rgba(6,182,212,.1);padding:3px 9px;border-radius:99px;white-space:nowrap}
-.tl-org{font-size:.85rem;color:var(--blue2);font-weight:600;margin-bottom:10px}
-.tl-desc{font-size:.87rem;color:var(--muted);line-height:1.7}
-.tl-desc ul{margin:6px 0 0 16px}
-.tl-desc ul li{margin-bottom:3px}
-.tl-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
-.ttag{font-size:.68rem;font-weight:500;background:var(--bgalt);border:1px solid var(--border);color:var(--muted);padding:2px 7px;border-radius:4px}
-
-/* PROJECTS */
-.proj-feat{background:linear-gradient(135deg,var(--navy) 0%,#1a3050 100%);border-radius:var(--r);padding:38px;margin-bottom:28px;color:#fff;position:relative;overflow:hidden}
-.proj-feat::before{content:'';position:absolute;top:-25%;right:-8%;width:280px;height:280px;background:radial-gradient(circle,rgba(6,182,212,.18) 0%,transparent 70%)}
-.feat-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(6,182,212,.18);border:1px solid rgba(6,182,212,.38);color:var(--cyan);padding:3px 11px;border-radius:99px;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
-.proj-feat h3{font-size:1.35rem;color:#fff;margin-bottom:10px}
-.proj-feat p{color:rgba(255,255,255,.73);line-height:1.72;max-width:720px;margin-bottom:18px;font-size:.95rem}
-.feat-tags{display:flex;flex-wrap:wrap;gap:6px}
-.feat-tag{font-size:.72rem;font-weight:500;background:rgba(6,182,212,.14);border:1px solid rgba(6,182,212,.35);color:#67e8f9;padding:3px 9px;border-radius:4px}
-.proj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-.pc{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:22px;box-shadow:var(--sh);transition:all .2s}
-.pc:hover{box-shadow:var(--shh);transform:translateY(-3px);border-color:var(--cyan)}
-.pc-icon{font-size:1.7rem;margin-bottom:10px}
-.pc h4{color:var(--navy);margin-bottom:7px;font-size:.9rem}
-.pc p{font-size:.82rem;color:var(--muted);line-height:1.6;margin-bottom:10px}
-.ptags{display:flex;flex-wrap:wrap;gap:4px}
-.ptag{font-size:.67rem;font-weight:500;background:rgba(29,78,216,.08);color:var(--blue2);padding:2px 7px;border-radius:4px}
-
-/* PUBLICATIONS */
-.pub-list{display:flex;flex-direction:column;gap:18px}
-.pub{background:#fff;border:1px solid var(--border);border-left:4px solid var(--cyan);border-radius:var(--rs);padding:18px 22px;box-shadow:var(--sh)}
-.pub-t{font-weight:600;color:var(--navy);margin-bottom:5px;font-size:.92rem}
-.pub-a{font-size:.8rem;color:var(--muted);margin-bottom:3px}
-.pub-j{font-size:.78rem;color:var(--blue2);font-style:italic}
-.pub-d{font-size:.74rem;color:var(--cyan);margin-top:3px}
-
-/* AWARDS */
-.aw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.aw{background:#fff;border:1px solid var(--border);border-radius:var(--rs);padding:18px;box-shadow:var(--sh);display:flex;gap:12px;align-items:flex-start;transition:box-shadow .2s}
-.aw:hover{box-shadow:var(--shh)}
-.aw-icon{font-size:1.45rem;flex-shrink:0}
-.aw h4{color:var(--navy);font-size:.85rem;margin-bottom:3px}
-.aw p{font-size:.78rem;color:var(--muted)}
-
-/* INTERNATIONAL */
-.countries{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
-.cc{background:#fff;border:1px solid var(--border);border-radius:var(--rs);padding:14px 18px;text-align:center;min-width:100px;box-shadow:var(--sh);transition:all .2s}
-.cc:hover{transform:translateY(-4px);box-shadow:var(--shh);border-color:var(--cyan)}
-.cf{font-size:2.1rem;margin-bottom:5px}
-.cn{font-size:.75rem;font-weight:600;color:var(--txt)}
-
-/* CONFERENCES */
-.conf-list{display:flex;flex-direction:column;gap:14px}
-.ci{display:flex;gap:14px;background:#fff;border:1px solid var(--border);border-radius:var(--rs);padding:16px 22px;box-shadow:var(--sh)}
-.cb{width:34px;height:34px;background:rgba(6,182,212,.12);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.95rem;flex-shrink:0}
-.ct{font-size:.87rem;color:var(--muted);line-height:1.6}
-.ct strong{color:var(--navy)}
-
-/* FOOTER */
-footer{background:var(--navy);color:rgba(255,255,255,.65);padding:48px 0;text-align:center}
-footer h3{color:#fff;margin-bottom:7px}
-footer>div>p{font-size:.88rem;margin-bottom:18px}
-.ft-links{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-.fl{display:inline-flex;align-items:center;gap:5px;color:var(--cyan);font-size:.82rem;font-weight:500;padding:5px 13px;border:1px solid rgba(6,182,212,.28);border-radius:6px;transition:all .2s;text-decoration:none}
-.fl:hover{background:rgba(6,182,212,.1);text-decoration:none}
-.copy{font-size:.73rem;color:rgba(255,255,255,.35);margin-top:20px}
-
-/* Fade-in */
-.fi{opacity:0;transform:translateY(18px);transition:opacity .5s,transform .5s}
-.fi.vis{opacity:1;transform:translateY(0)}
-
-@media(max-width:768px){
-  .nav-links{display:none}
-  .tl{padding-left:22px}
-  .tl::before{left:5px}
-  .tl-dot{left:-20px}
-  .proj-feat{padding:24px}
-  .tl-hdr{flex-direction:column}
-  .sum-card{padding:24px}
-}
-
-@media print{
-  @page{size:A4;margin:14mm 12mm}
-  *,*::before,*::after{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
-  /* Ensure fade-in elements that haven't scrolled into view still appear */
-  .fi{opacity:1!important;transform:none!important;transition:none!important}
-  nav,#pdf-btn,#pdf-formal-btn,.lang-switch{display:none!important}
-  #hero{padding:30px 0 22px;overflow:visible}
-  #hero::before,#hero::after{display:none}
-  .section{padding:26px 0}
-  /* Remove the vertical timeline line — it causes visual artefacts across page breaks */
-  .tl::before{display:none}
-  .tl-dot{box-shadow:none}
-  /* Prevent any card / list item from splitting across a page */
-  .tl-item,.sg,.pc,.aw,.pub,.ci,.cc,.sum-card{break-inside:avoid;page-break-inside:avoid}
-  /* Keep section headers attached to the first item below them */
-  .sh{break-after:avoid;page-break-after:avoid}
-  /* Strip box-shadows for cleaner print output */
-  .tl-card,.sg,.pc,.pub,.ci,.aw,.sum-card{box-shadow:none}
-  footer{padding:20px 0}
-  #formal-cv{display:none!important}
-}
-
-/* FORMAL CV (HR-friendly). Hidden; it is the content source for the "Formal PDF" download. */
-#formal-cv{display:none;font-family:Georgia,'Times New Roman',Times,serif;color:#000;font-size:10.5pt;line-height:1.45;max-width:180mm;margin:0 auto}
-#formal-cv *{-webkit-print-color-adjust:economy!important;print-color-adjust:economy!important}
-#formal-cv a{color:#000;text-decoration:none}
-#formal-cv .f-head{text-align:center;border-bottom:1.5pt solid #000;padding-bottom:8pt;margin-bottom:10pt}
-#formal-cv .f-name{font-size:20pt;font-weight:700;letter-spacing:.04em;line-height:1.2}
-#formal-cv .f-role{font-size:11pt;font-style:italic;margin-top:2pt}
-#formal-cv .f-contact{font-size:9.5pt;margin-top:4pt}
-#formal-cv h2{font-family:inherit;font-size:11.5pt;font-weight:700;text-transform:uppercase;letter-spacing:.08em;border-bottom:.6pt solid #000;padding-bottom:2pt;margin:14pt 0 6pt;break-after:avoid;page-break-after:avoid}
-#formal-cv p{margin:0 0 6pt;text-align:justify}
-#formal-cv .f-entry{margin-bottom:8pt;break-inside:avoid;page-break-inside:avoid}
-#formal-cv .f-line{display:flex;justify-content:space-between;gap:12pt;font-weight:700}
-#formal-cv .f-line span:last-child{font-weight:400;white-space:nowrap}
-#formal-cv .f-sub{font-style:italic;margin-bottom:2pt}
-#formal-cv .f-pub{margin:0 0 5pt;padding-left:14pt;text-indent:-14pt;text-align:left;break-inside:avoid}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bryan Saldivar, PhD | AI Engineer, Lead Data Scientist &amp; Researcher</title>
+  <meta name="description" content="Bryan Saldivar, PhD — AI Engineer, Lead Data Scientist, and AI/ML Researcher &amp; Educator with 15 years of experience spanning generative AI, MCP agents, multi-modal explainability, and cloud-scale ML." />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Fixed 3D WebGL Sculpted Glossy Ribbon Background -->
+  <div class="bg-canvas-wrap" aria-hidden="true">
+    <canvas id="webgl-bg"></canvas>
+  </div>
+  <div class="bg-noise" aria-hidden="true"></div>
 
-<!-- NAV -->
-<nav>
-  <div class="container nav-inner">
-    <div class="nav-logo" translate="no">Bryan <span>Saldivar</span> PhD</div>
-    <ul class="nav-links">
-      <li><a href="#summary">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#awards">Awards</a></li>
-      <li><a href="#conferences">Talks</a></li>
-      <li><a href="#international">Global</a></li>
-      <li><a href="https://bsaldivaremc2.github.io/CV/" target="_blank" style="color:var(--cyan);border:1px solid rgba(6,182,212,.3);">CV ↗</a></li>
-    </ul>
-    <div class="nav-right">
-    <details class="lang-switch" translate="no">
-      <summary aria-label="Language">🌐 <span class="ls-cur">EN</span></summary>
-      <ul>
-        <li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li>
-        <li><a href="es/" hreflang="es" lang="es" data-lang="es">Español</a></li>
-        <li><a href="fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
-        <li><a href="de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
-        <li><a href="zh/" hreflang="zh" lang="zh" data-lang="zh">中文</a></li>
-        <li><a href="ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
-      </ul>
-    </details>
-    <button id="pdf-btn" onclick="printCV()" style="background:var(--cyan);color:var(--navy);border:none;padding:6px 14px;border-radius:6px;font-size:.78rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font-family:inherit;flex-shrink:0">⬇ PDF</button>
-    <!-- en-only --><button id="pdf-formal-btn" onclick="downloadFormalPDF(this)" title="Download a plain, formal CV as PDF" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:6px;font-size:.78rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font-family:inherit;flex-shrink:0">⬇ Formal PDF</button><!-- /en-only -->
+  <!-- Hero Click-and-Hold Giant Kinetic Words Stage -->
+  <div class="hero-hold-stage" aria-hidden="true">
+    <div class="hero-hold-words">
+      <div class="hero-hold-word"><span>Research</span></div>
+      <div class="hero-hold-word"><span>Engineer</span></div>
+      <div class="hero-hold-word"><span>Deploy</span></div>
     </div>
   </div>
-</nav>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="container hero-content">
-    <div class="hero-badge">🤖 AI Engineer · Lead Data Scientist, Cyberette</div>
-    <h1 class="hero-name" translate="no">Bryan Saldivar<br>PhD.</h1>
-    <div class="hero-title">Generative AI · Drug Discovery · Agentic AI Systems · Educator</div>
-    <p class="hero-tagline">
-      15+ years bridging AI research and real-world applications — from latent diffusion models for drug discovery
-      to agentic RAG systems, computer vision explainability, and ML education across 10 countries.
-    </p>
-    <div class="hero-links">
-      <a href="mailto:bsaldivar.emc2@gmail.com" class="hl hl-p">✉ Contact</a>
-      <a href="https://linkedin.com/in/bsaldivar" class="hl hl-s" target="_blank" translate="no">in LinkedIn</a>
-      <a href="https://github.com/bsaldivaremc2" class="hl hl-s" target="_blank" translate="no">⌥ GitHub</a>
-      <a href="https://scholar.google.com/citations?user=HuZzdTYAAAAJ&hl=en" class="hl hl-s" target="_blank" translate="no">📚 Scholar</a>
-      <a href="https://orcid.org/0000-0002-9667-2818" class="hl hl-s" target="_blank" translate="no">🔗 ORCID</a>
-      <a href="https://bsaldivaremc2.github.io/CV/" class="hl hl-p" target="_blank">📄 CV Website ↗</a>
+  <!-- Hero Custom SVG Progress-Ring Cursor -->
+  <div class="hero-cursor" id="hero-cursor" aria-hidden="true">
+    <div class="hero-cursor__ring-wrap">
+      <svg class="hero-cursor__svg" viewBox="0 0 112 112">
+        <circle class="hero-cursor__track" cx="56" cy="56" r="51"></circle>
+        <circle class="hero-cursor__progress" id="hero-cursor-progress" cx="56" cy="56" r="51"></circle>
+      </svg>
+      <div class="hero-cursor__bars">
+        <span class="hero-cursor__bar"></span>
+        <span class="hero-cursor__bar"></span>
+      </div>
     </div>
-    <div class="hero-stats">
-      <div><div class="hstat-num">15+</div><div class="hstat-lbl">Years Experience</div></div>
-      <div><div class="hstat-num">13+</div><div class="hstat-lbl">AI/ML Projects</div></div>
-      <div><div class="hstat-num">4</div><div class="hstat-lbl">Publications</div></div>
-      <div><div class="hstat-num">10</div><div class="hstat-lbl">Countries</div></div>
-    </div>
+    <span class="hero-cursor__label" data-hold-hide>Click and hold</span>
   </div>
-</section>
 
-<!-- SUMMARY -->
-<section id="summary" class="section">
-  <div class="container">
-    <div class="sh">
-      <span class="slabel">Profile</span>
-      <h2>Professional Summary</h2>
-      <div class="divider"></div>
+  <div class="page-shell">
+    <!-- Announcement Strip -->
+    <div class="announcement-banner" data-hold-hide>
+      <span class="announcement-banner__index">[ 2026 ]</span>
+      <span class="announcement-banner__text">
+        AI Engineer (MCP Agents) &amp; Lead Data Scientist at Cyberette · PhD in Nutrigenomics · 15 Years Experience
+      </span>
+      <a class="announcement-banner__link" href="#experience">Timeline</a>
     </div>
-    <div class="sum-card">
-      <p>I have <strong>15 years of professional experience</strong> spanning AI/ML research, software engineering, education, and IT infrastructure. Currently working as an <strong>AI Engineer</strong> at a company under NDA, building AI agents with MCP (Model Context Protocol), and as <strong>Lead Data Scientist at Cyberette</strong> building a multi-modal AI explainability platform (image, audio, and video) — 30+ microservices on Azure App Service. Previously, as <strong>Postdoc Researcher at IRB Barcelona</strong> (07/2023 – 08/2026), developed Generative AI for drug discovery (dual target inhibitors) using latent diffusion, variational autoencoders, and transformers on HPC clusters.</p>
-      <p>As an <strong>AI/ML consultant</strong> I have delivered projects across breast cancer diagnosis from time-series sensor data, pregnancy prediction from microscopic saliva images (CNNs + GCP Vertex AI), and company growth prediction from banking data (<strong>3rd place out of 730, BBVA 2022</strong>). Earlier research roles at Universitat Rovira i Virgili and Universidad Peruana Cayetano Heredia produced work on SARS-CoV-2 mutation prediction, non-invasive anemia diagnosis, heartbeat detection from infrared video, and stomata classification for drought-resistance studies — resulting in 4 peer-reviewed publications and a WIPO patent.</p>
-      <p>As an <strong>educator</strong> I have taught AI/ML, generative AI, prompt engineering, automation (make.com), and Power BI to medical professionals, freelancers, and SME owners at Metodogrupo, Ironhack, and UPCH. My IT background includes 4 years in network administration, Citrix virtualization (XenApp, XenServer, Netscaler), and SQL Server. I hold a <strong>Marie Curie PhD fellowship</strong> (Nutrigenomics, URV Spain) and a CONCYTEC scholarship (Master's, Peru).</p>
-      <div class="lang-row">
-        <div class="lang-badge">🇵🇪 Spanish — Native</div>
-        <div class="lang-badge">🇺🇸 English — Fluent (iBT 103/120)</div>
+
+    <!-- Fixed Adaptive Header -->
+    <header class="site-header" id="site-header" data-hold-hide>
+      <div class="site-header__bar">
+        <a href="#hero" class="brand-logo" aria-label="Bryan Saldivar Home">
+          <span class="brand-logo__mark">BS</span>
+          <span>Bryan Saldivar</span>
+          <span class="brand-logo__tag">PhD</span>
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="#capabilities">Capabilities</a></li>
+            <li><a class="nav-link" href="#credentials">Research</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#experience">Experience</a></li>
+            <li><a class="nav-link" href="#dossier">Skills &amp; CV</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn--sm btn--ghost-dark" href="https://github.com/bsaldivaremc2" target="_blank" rel="noopener noreferrer">
+            <span class="scramble-text">GitHub</span>
+          </a>
+          <a class="btn btn--sm btn--primary" href="#contact">
+            <span class="scramble-text">Contact</span>
+          </a>
+          <button class="mobile-menu-btn" id="mobile-menu-open" aria-label="Open menu">
+            <svg width="16" height="16" viewBox="0 0 11 11" fill="currentColor">
+              <rect x="0" y="0" width="4" height="4" rx="1.5"></rect>
+              <rect x="7" y="0" width="4" height="4" rx="1.5"></rect>
+              <rect x="0" y="7" width="4" height="4" rx="1.5"></rect>
+              <rect x="7" y="7" width="4" height="4" rx="1.5"></rect>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile menu">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span class="brand-logo">Bryan Saldivar, PhD</span>
+        <button class="modal-close" id="mobile-menu-close" aria-label="Close menu">&times;</button>
+      </div>
+      <nav style="display:flex;flex-direction:column;gap:16px;font-family:var(--font-secondary);font-size:2rem;">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#credentials">Research &amp; Honors</a>
+        <a href="#projects">Selected Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#dossier">Skills &amp; Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a class="btn btn--primary" href="mailto:bsaldivar.emc2@gmail.com"><span class="scramble-text">Email Bryan</span></a>
+        <a class="btn btn--ghost-dark" href="https://linkedin.com/in/bsaldivar" target="_blank" rel="noopener noreferrer"><span class="scramble-text">LinkedIn</span></a>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- SKILLS -->
-<section id="skills" class="section section-alt">
-  <div class="container">
-    <div class="sh">
-      <span class="slabel">Expertise</span>
-      <h2>Skills &amp; Technologies</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="skills-grid">
+    <main>
+      <!-- ==================================================================
+           BLOCK 0: HERO SECTION (Dark over Live WebGL 3D Ribbons)
+           ================================================================== -->
+      <section class="hero-section" id="hero" data-nav-section="hero">
+        <button type="button" class="hero-hold-pill" id="hero-hold-pill" data-hold-hide title="Press and hold anywhere on the hero to warp the 3D WebGL field">
+          <span>Hold anywhere · 3D Field</span>
+        </button>
 
-      <div class="sg">
-        <div class="sg-hdr"><div class="sicon ic">🧬</div><h4>Generative AI &amp; Deep Learning</h4></div>
-        <div class="stags">
-          <span class="stag">PyTorch</span><span class="stag">Latent Diffusion</span><span class="stag">Autoencoders</span>
-          <span class="stag">VAE / hVAE</span><span class="stag">GAN</span><span class="stag">Diffusion Models</span>
-          <span class="stag">Transformers</span><span class="stag">GPT-2</span><span class="stag">Contrastive Learning</span>
-          <span class="stag">Hugging Face</span><span class="stag">Ollama</span><span class="stag">LVM</span>
-          <span class="stag">TensorFlow</span><span class="stag">Keras</span>
+        <div class="container" data-hold-hide>
+          <div class="hero-grid">
+            <div class="hero-main">
+              <div class="eyebrow-label reveal-up" style="margin-bottom:20px;">
+                AI Engineer · Lead Data Scientist · Researcher &amp; Educator
+              </div>
+              <h1 class="display-xl" data-split-title>
+                Fifteen years building <span class="text-pink">AI</span> for science and production.
+              </h1>
+            </div>
+
+            <div class="hero-side reveal-up">
+              <p class="hero-subtitle">
+                <strong>Bryan Saldivar, PhD</strong> — 15 years bridging generative AI for drug discovery,
+                Model Context Protocol (MCP) agents, and multi-modal explainability platforms across 30+ Azure microservices, HPC clusters, and 10 countries.
+              </p>
+              <div class="hero-cta-row">
+                <a class="btn btn--lg btn--primary" href="#projects">
+                  <span class="scramble-text">Explore Projects</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+                <a class="btn btn--lg btn--ghost-dark" href="cv.pdf" target="_blank" rel="noopener noreferrer">
+                  <span class="scramble-text">Open CV PDF</span>
+                </a>
+                <button type="button" class="btn btn--lg btn--ghost-dark" data-copy="bsaldivar.emc2@gmail.com">
+                  <span class="scramble-text">Copy Email</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-meta-strip reveal-up">
+            <div class="hero-stat">
+              <div class="hero-stat__value">15<span>+</span></div>
+              <div class="hero-stat__label">Years AI, Research &amp; IT</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat__value">30<span>+</span></div>
+              <div class="hero-stat__label">Azure AI Microservices</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat__value">600<span>+</span></div>
+              <div class="hero-stat__label">Unit &amp; Integration Tests</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat__value">10<span> / 4</span></div>
+              <div class="hero-stat__label">Countries &amp; Continents</div>
+            </div>
+          </div>
         </div>
-      </div>
+      </section>
 
-      <div class="sg">
-        <div class="sg-hdr"><div class="sicon ip">🤖</div><h4>AI Agents &amp; RAG</h4></div>
-        <div class="stags">
-          <span class="stag">AI</span><span class="stag">LLM</span><span class="stag">AI Agents</span>
-          <span class="stag">LangChain</span><span class="stag">LangGraph</span><span class="stag">RAG</span>
-          <span class="stag">FAISS</span><span class="stag">Chunking</span><span class="stag">Tool Calling</span>
-          <span class="stag">MCP</span><span class="stag">OpenAI API</span><span class="stag">Gemini API</span>
-          <span class="stag">OpenRouter</span><span class="stag">Claude Code</span><span class="stag">make.com</span>
-          <span class="stag">WhatsApp Bot</span><span class="stag">Telegram Bot</span><span class="stag">Web Chatbot</span>
-        </div>
-      </div>
+      <!-- ==================================================================
+           BLOCK 1: WARM MINERAL STONE SHEET (Rail + Interactive Dots + 4 Cards)
+           ================================================================== -->
+      <div class="sheet-stone" id="capabilities" data-nav-section="capabilities">
+        <!-- Infinite Institutional & Partner Marquee Rail -->
+        <section class="rail-section" aria-label="Institutions, Companies and Fellowships">
+          <div class="rail-caption">Research Institutions, Production Teams, Fellowships &amp; Academies</div>
+          <div class="rail-mask">
+            <div class="rail-track">
+              <!-- Track set 1 -->
+              <div class="rail-item">Cyberette <span class="rail-item__badge">Lead DS</span></div>
+              <div class="rail-item">IRB Barcelona <span class="rail-item__badge">Postdoc</span></div>
+              <div class="rail-item">Universitat Rovira i Virgili <span class="rail-item__badge">Marie Curie PhD</span></div>
+              <div class="rail-item">UPCH Peru <span class="rail-item__badge">MSc &amp; Faculty</span></div>
+              <div class="rail-item">Ironhack <span class="rail-item__badge">Lead Teacher</span></div>
+              <div class="rail-item">Metodogrupo <span class="rail-item__badge">AI/ML Lead</span></div>
+              <div class="rail-item">Pi School of AI <span class="rail-item__badge">Italy Fellow</span></div>
+              <div class="rail-item">University of Oxford <span class="rail-item__badge">Summer School</span></div>
+              <div class="rail-item">ETH Zürich <span class="rail-item__badge">Summer School</span></div>
+              <div class="rail-item">AI Singapore <span class="rail-item__badge">Summer School</span></div>
+              <div class="rail-item">BBVA Datachallenge <span class="rail-item__badge">3rd / 730</span></div>
+              <div class="rail-item">CONCYTEC <span class="rail-item__badge">Scholar</span></div>
+              <div class="rail-item">WIPO Patent <span class="rail-item__badge">WO2022146147</span></div>
+              <!-- Track set 2 (seamless loop) -->
+              <div class="rail-item">Cyberette <span class="rail-item__badge">Lead DS</span></div>
+              <div class="rail-item">IRB Barcelona <span class="rail-item__badge">Postdoc</span></div>
+              <div class="rail-item">Universitat Rovira i Virgili <span class="rail-item__badge">Marie Curie PhD</span></div>
+              <div class="rail-item">UPCH Peru <span class="rail-item__badge">MSc &amp; Faculty</span></div>
+              <div class="rail-item">Ironhack <span class="rail-item__badge">Lead Teacher</span></div>
+              <div class="rail-item">Metodogrupo <span class="rail-item__badge">AI/ML Lead</span></div>
+              <div class="rail-item">Pi School of AI <span class="rail-item__badge">Italy Fellow</span></div>
+              <div class="rail-item">University of Oxford <span class="rail-item__badge">Summer School</span></div>
+              <div class="rail-item">ETH Zürich <span class="rail-item__badge">Summer School</span></div>
+              <div class="rail-item">AI Singapore <span class="rail-item__badge">Summer School</span></div>
+              <div class="rail-item">BBVA Datachallenge <span class="rail-item__badge">3rd / 730</span></div>
+              <div class="rail-item">CONCYTEC <span class="rail-item__badge">Scholar</span></div>
+              <div class="rail-item">WIPO Patent <span class="rail-item__badge">WO2022146147</span></div>
+            </div>
+          </div>
+        </section>
 
-      <div class="sg">
-        <div class="sg-hdr"><div class="sicon ib">👁</div><h4>Computer Vision &amp; Explainability</h4></div>
-        <div class="stags">
-          <span class="stag">CNNs</span><span class="stag">Image Classification</span><span class="stag">Segmentation</span>
-          <span class="stag">Object Detection</span><span class="stag">Object Tracking</span><span class="stag">OpenCV</span>
-          <span class="stag">SHAP</span><span class="stag">Grad-CAM</span><span class="stag">Saliency Maps</span>
-          <span class="stag">InsightFace</span><span class="stag">YOLO11</span><span class="stag">RT-DETR</span>
-          <span class="stag">GroundingDINO</span><span class="stag">ByteTrack</span><span class="stag">DINOv2</span>
-          <span class="stag">FaceNet</span><span class="stag">Transfer Learning</span>
-        </div>
-      </div>
+        <div class="container">
+          <!-- Interactive Mouse-Reactive Dot Matrix Intro Banner -->
+          <div class="dots-banner dots-banner--dark reveal-up">
+            <canvas class="dots-canvas" data-theme="dark" aria-hidden="true"></canvas>
+            <div class="dots-banner__content">
+              <div class="eyebrow-label">01 / Summary</div>
+              <h2 class="display-lg" data-split-title>
+                From biomedical research to <span class="text-pink">30+ cloud microservices.</span>
+              </h2>
+              <p class="dots-banner__summary">
+                AI engineer, data scientist, and researcher with 15 years of professional experience spanning AI/ML research,
+                software engineering, education, and IT infrastructure. Currently building tool-augmented AI agents with the
+                <strong>Model Context Protocol (MCP)</strong> under NDA and leading a <strong>30+ microservice multi-modal AI explainability platform</strong> at Cyberette on Azure App Service — following postdoctoral generative AI drug discovery at <strong>IRB Barcelona</strong> (latent diffusion, hVAEs &amp; Transformers on HPC clusters).
+              </p>
+            </div>
+          </div>
 
-      <div class="sg">
-        <div class="sg-hdr"><div class="sicon it">📊</div><h4>ML/AI &amp; AutoML</h4></div>
-        <div class="stags">
-          <span class="stag">Scikit-learn</span><span class="stag">XGBoost</span><span class="stag">Random Forest</span>
-          <span class="stag">SVM</span><span class="stag">MLjar</span><span class="stag">AutoGluon</span>
-          <span class="stag">TPOT</span><span class="stag">TabPFN</span><span class="stag">MLflow</span>
-          <span class="stag">Feature Engineering</span><span class="stag">Dimensionality Reduction</span>
-          <span class="stag">PCA</span><span class="stag">Evolutionary Algorithms</span><span class="stag">SHAP</span>
-        </div>
-      </div>
+          <!-- Sticky Left Navigation + 4 Interactive Feature Visualization Cards -->
+          <div class="feature-cards-layout">
+            <aside class="feature-sticky">
+              <div class="eyebrow-label">02 / Capabilities</div>
+              <h2 class="display-md" data-split-title>
+                Measured work &amp; <span class="text-pink">live systems</span>
+              </h2>
+              <p style="font-size:15px;line-height:1.65;color:var(--color-ink-muted);">
+                From deep biomedical publications and patented hardware R&amp;D to tested FastAPI microservices,
+                MCP agents, and teaching clinicians &amp; founders.
+              </p>
 
-      <div class="sg">
-        <div class="sg-hdr"><div class="sicon io">💬</div><h4>NLP &amp; Text Analytics</h4></div>
-        <div class="stags">
-          <span class="stag">NLP</span><span class="stag">Embeddings</span><span class="stag">Cosine Similarity</span>
-          <span class="stag">Text Mining</span><span class="stag">Clustering</span><span class="stag">Summarization</span>
-          <span class="stag">Web Scraping</span><span class="stag">Patent Analysis</span>
-          <span class="stag">Prompt Engineering</span><span class="stag">Chain of Thought</span><span class="stag">Few-shot</span>
-        </div>
-      </div>
+              <nav class="feature-nav-list" aria-label="Core Capabilities">
+                <button type="button" class="feature-nav-item is-active" data-target="card-scale">
+                  <span>Multi-Modal Scale</span>
+                  <span class="feature-nav-item__num">01</span>
+                </button>
+                <button type="button" class="feature-nav-item" data-target="card-global">
+                  <span>Global Footprint</span>
+                  <span class="feature-nav-item__num">02</span>
+                </button>
+                <button type="button" class="feature-nav-item" data-target="card-terminal">
+                  <span>Production AI Stack</span>
+                  <span class="feature-nav-item__num">03</span>
+                </button>
+                <button type="button" class="feature-nav-item" data-target="card-telemetry">
+                  <span>Telemetry &amp; Mastery</span>
+                  <span class="feature-nav-item__num">04</span>
+                </button>
+              </nav>
+            </aside>
 
-      <div class="sg">
-        <div class="sg-hdr"><div class="sicon ie">⚙️</div><h4>Cloud, DevOps &amp; Tools</h4></div>
-        <div class="stags">
-          <span class="stag">Python</span><span class="stag">Git</span><span class="stag">FastAPI</span><span class="stag">Docker</span><span class="stag">Containers</span>
-          <span class="stag">Azure App Service</span><span class="stag">Azure ACR Tasks</span><span class="stag">Azure Key Vault</span>
-          <span class="stag">GCP</span><span class="stag">Vertex AI</span><span class="stag">Cloud Run</span>
-          <span class="stag">HPC / Singularity</span><span class="stag">Linux / Bash</span><span class="stag">SQL</span>
-          <span class="stag">GitHub Copilot</span><span class="stag">Power BI</span>
-          <span class="stag">Pandas</span><span class="stag">NumPy</span><span class="stag">Matplotlib</span><span class="stag">Seaborn</span>
-        </div>
-      </div>
+            <div class="feature-stack">
+              <!-- CARD 1: Range Chart (Platform & Benchmark Metrics) -->
+              <article class="feature-card reveal-up" id="card-scale">
+                <div class="feature-stage range-stage">
+                  <div class="range-stage__bg" aria-hidden="true"></div>
+                  <div class="range-stage__top">
+                    <div class="segmented-control" id="range-segment" role="tablist">
+                      <span class="segmented-control__indicator"></span>
+                      <button type="button" class="segmented-control__btn is-active" data-value="platform">Platform &amp; Scale</button>
+                      <button type="button" class="segmented-control__btn" data-value="benchmarks">Competitions &amp; Scores</button>
+                    </div>
+                    <span class="stage-pill stage-pill--dark">Verified CV Metrics</span>
+                  </div>
 
-      <div class="sg">
-        <div class="sg-hdr"><div class="sicon ic">🎙</div><h4>Audio &amp; Media AI</h4></div>
-        <div class="stags">
-          <span class="stag">faster-whisper</span><span class="stag">Speech-to-Text</span><span class="stag">Audio Captioning</span>
-          <span class="stag">CoNeTTE</span><span class="stag">PANNs CNN14</span><span class="stag">wav2vec2-SER</span>
-          <span class="stag">AASIST</span><span class="stag">XLS-R</span><span class="stag">Fake Audio Detection</span>
-          <span class="stag">Deepfake Detection</span><span class="stag">Sound Event Detection</span>
-          <span class="stag">Emotion Recognition</span><span class="stag">ffmpeg</span>
-        </div>
-      </div>
+                  <div class="range-bars" id="range-bars-container"></div>
+                </div>
 
-    </div>
-  </div>
-</section>
+                <div class="feature-card__meta">
+                  <h3 class="feature-card__title">Production-grade AI from lab to cloud.</h3>
+                  <p class="feature-card__desc">
+                    Architected Cyberette's modular multi-modal explainability platform spanning image, audio, and video across
+                    30+ pip-installable Python FastAPI microservices deployed via Azure ACR Tasks, Key Vault secrets, and managed identities — verified by more than 600 unit and integration tests, including fake audio detection across 128 languages.
+                  </p>
+                </div>
+              </article>
 
-<!-- EXPERIENCE -->
-<section id="experience" class="section">
-  <div class="container">
-    <div class="sh">
-      <span class="slabel">Career</span>
-      <h2>Work Experience</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="tl">
+              <!-- CARD 2: Interactive Animated World Map (10 Countries / 4 Continents) -->
+              <article class="feature-card reveal-up" id="card-global">
+                <div class="feature-stage map-stage">
+                  <div class="map-stage__badges">
+                    <span class="stage-pill stage-pill--navy">Experience : 10 Countries</span>
+                    <span class="stage-pill stage-pill--stone">Continents : EU · NA · SA · ASIA</span>
+                  </div>
+                  <canvas id="world-map-canvas" aria-label="Interactive world map showing Bryan Saldivar's 10 countries of experience"></canvas>
+                  <div class="map-tooltip" id="map-tooltip"></div>
+                  <div class="map-legend" id="map-country-chips"></div>
+                </div>
 
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">AI Engineer</h3><span class="tl-date">09/2026 – Present</span></div>
-          <div class="tl-org">🤖 Confidential (NDA)</div>
-          <div class="tl-desc">Working under a non-disclosure agreement, so the employer and product details cannot be shared publicly. Focused on applied AI engineering, including development of AI agents using the Model Context Protocol (MCP) for tool-augmented LLM workflows.
-            <div class="tl-tags"><span class="ttag">Git</span><span class="ttag">Docker</span><span class="ttag">Containers</span><span class="ttag">HPC</span><span class="ttag">Python</span><span class="ttag">AI</span><span class="ttag">LLM</span><span class="ttag">Agents</span><span class="ttag">MCP</span></div>
+                <div class="feature-card__meta">
+                  <h3 class="feature-card__title">10 countries across four continents.</h3>
+                  <p class="feature-card__desc">
+                    International academic and engineering collaboration across Peru, Spain, Italy, the Netherlands, Poland,
+                    South Korea, the United States, Canada, Mexico, and Ecuador — including a Marie Curie PhD in Spain,
+                    Pi School AI Fellowship in Italy, and summer schools at Oxford, ETH Zürich, and AI Singapore. Bilingual in Spanish (native) and English (TOEFL iBT 103/120).
+                  </p>
+                </div>
+              </article>
+
+              <!-- CARD 3: Interactive Animated Terminal -->
+              <article class="feature-card reveal-up" id="card-terminal">
+                <div class="feature-stage terminal-stage">
+                  <div class="terminal-stage__glow" aria-hidden="true"></div>
+                  <div class="terminal-topbar">
+                    <span class="stage-pill stage-pill--slate">Terminal</span>
+                    <div class="segmented-control" id="terminal-segment" role="tablist">
+                      <span class="segmented-control__indicator"></span>
+                      <button type="button" class="segmented-control__btn is-active" data-value="cyberette">Cyberette v3</button>
+                      <button type="button" class="segmented-control__btn" data-value="mcp">MCP Agent</button>
+                      <button type="button" class="segmented-control__btn" data-value="diffusion">IRB Diffusion</button>
+                    </div>
+                  </div>
+
+                  <div class="terminal-window">
+                    <div class="terminal-window__bar">
+                      <div class="terminal-dots"><span></span><span></span><span></span></div>
+                      <span class="terminal-title" id="terminal-title">bryan@azure-acr — cyberette-explainability-v3</span>
+                      <button type="button" class="terminal-replay" id="terminal-replay">Replay</button>
+                    </div>
+                    <div class="terminal-body" id="terminal-body"></div>
+                  </div>
+                </div>
+
+                <div class="feature-card__meta">
+                  <h3 class="feature-card__title">From MCP tool agents to HPC latent diffusion.</h3>
+                  <p class="feature-card__desc">
+                    Hands-on engineering across the complete lifecycle: LLM tool-calling agents (MCP, LangChain, LangGraph, FAISS),
+                    cloud-native FastAPI containers (Docker, Azure App Service, GCP Vertex AI &amp; Cloud Run), and multi-GPU generative training on HPC clusters using Singularity containers and PyTorch.
+                  </p>
+                </div>
+              </article>
+
+              <!-- CARD 4: Live Multi-Series Animated Telemetry Chart -->
+              <article class="feature-card reveal-up" id="card-telemetry">
+                <div class="feature-stage chart-stage">
+                  <div class="chart-stage__top">
+                    <div class="segmented-control segmented-control--light" id="chart-segment" role="tablist">
+                      <span class="segmented-control__indicator"></span>
+                      <button type="button" class="segmented-control__btn is-active" data-value="career">Career Trajectory</button>
+                      <button type="button" class="segmented-control__btn" data-value="domains">AI Domains</button>
+                      <button type="button" class="segmented-control__btn" data-value="pipeline">Pipeline XAI</button>
+                    </div>
+                    <div class="chart-legend">
+                      <span class="chart-legend__item"><i class="chart-legend__swatch" style="background:#ff488b"></i>Primary</span>
+                      <span class="chart-legend__item"><i class="chart-legend__swatch" style="background:#f1efe9"></i>Core</span>
+                      <span class="chart-legend__item"><i class="chart-legend__swatch" style="background:#8a94b0"></i>Scope</span>
+                    </div>
+                  </div>
+
+                  <div class="chart-canvas-box">
+                    <canvas id="telemetry-chart-canvas"></canvas>
+                  </div>
+                  <div class="chart-readout" id="chart-readout">Hover over chart to inspect milestones</div>
+                </div>
+
+                <div class="feature-card__meta">
+                  <h3 class="feature-card__title">Interpretable, benchmarked, tested ML.</h3>
+                  <p class="feature-card__desc">
+                    Every model ships with transparent interpretability and disciplined evaluation — combining SHAP, Grad-CAM,
+                    and saliency maps with MLflow experiment tracking, AutoML benchmarking (AutoGluon, MLjar, TPOT, TabPFN), and repeated cross-validation.
+                  </p>
+                </div>
+              </article>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Lead Data Scientist</h3><span class="tl-date">04/2026 – Present</span></div>
-          <div class="tl-org">🤖 Cyberette</div>
-          <div class="tl-desc">Setting technical direction for the company's AI/ML roadmap to advance the product and service offering, partnering closely with stakeholders and cross-functional teams to align priorities. Built a modular multi-modal AI explainability platform across image, audio, and video domains — 30+ microservices deployed on Azure App Service. Architecture: pip-installable Python packages → FastAPI REST APIs → Azure App Service (ACR Tasks + Key Vault secrets + managed identities). 600+ unit and integration tests across all packages.
-            <ul>
-              <li><strong>Image:</strong> Cyberette Explainability Pipeline v3; full image analysis pipeline (deepfake detection, face detection/attributes with InsightFace, person detection with RT-DETR-L/X + GroundingDINO, object detection with YOLO11n/s).</li>
-              <li><strong>Audio:</strong> Speech-to-text (faster-whisper, 7 model sizes); audio scene captioning (CoNeTTE + PANNs CNN14 + wav2vec2-SER); fake audio detection (AASIST two-stage, XLS-R 300M, 128 languages).</li>
-              <li><strong>Video:</strong> Temporal object tracking and narrative generation (YOLO11 + ByteTrack + Gemini); development of a fake video detection model.</li>
-            </ul>
-            <div class="tl-tags"><span class="ttag">Azure App Service</span><span class="ttag">FastAPI</span><span class="ttag">Docker</span><span class="ttag">InsightFace</span><span class="ttag">YOLO11</span><span class="ttag">RT-DETR</span><span class="ttag">GroundingDINO</span><span class="ttag">DINOv2</span><span class="ttag">Gemini API</span><span class="ttag">faster-whisper</span><span class="ttag">AASIST</span><span class="ttag">ByteTrack</span><span class="ttag">ACR Tasks</span><span class="ttag">Key Vault</span><span class="ttag">Fake Video Detection</span></div>
+      <!-- ==================================================================
+           BLOCK 2: DARK SECTION OVER LIVE WEBGL (Credentials + Built by Bryan)
+           ================================================================== -->
+      <section class="dark-section" id="credentials" data-nav-section="credentials">
+        <div class="container">
+          <!-- Dark Interactive Dots Header -->
+          <div class="dots-banner dots-banner--dark reveal-up" style="margin-top:0;">
+            <canvas class="dots-canvas" data-theme="dark" aria-hidden="true"></canvas>
+            <div class="dots-banner__content" style="max-width:100%;">
+              <div class="section-header-split" style="margin-bottom:0;">
+                <div>
+                  <div class="eyebrow-label" style="margin-bottom:16px;">Credentials &amp; Scientific Output</div>
+                  <h2 class="display-lg" data-split-title>
+                    Peer-reviewed, <span class="text-pink">patented</span> and globally recognized
+                  </h2>
+                </div>
+                <div class="section-header-split__right">
+                  <p class="dots-banner__summary">
+                    Grounded in rigorous doctoral science, international competitive fellowships, four peer-reviewed publications,
+                    and a WIPO international patent.
+                  </p>
+                  <div style="display:flex;flex-wrap:wrap;gap:10px;">
+                    <button type="button" class="btn btn--sm btn--ghost-dark" data-copy="0000-0002-9667-2818">
+                      <span class="scramble-text">ORCID: 0000-0002-9667-2818</span>
+                    </button>
+                    <button type="button" class="btn btn--sm btn--ghost-dark" data-copy="57205765373">
+                      <span class="scramble-text">Scopus: 57205765373</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Editorial Obsidian Credential Cards -->
+          <div class="credentials-grid reveal-up">
+            <article class="glass-card">
+              <div class="glass-card__num">01 / FELLOWSHIPS</div>
+              <h3 class="glass-card__title">Marie Curie PhD &amp; Fellowships</h3>
+              <p class="glass-card__text">
+                PhD in Nutrigenomics at Universitat Rovira i Virgili (Martí Franquès COFUND 2018MFP-COFUND), CONCYTEC Master's scholarship,
+                Pi School of AI fellowship (Italy), and summer schools at Oxford, ETH Zürich &amp; AI Singapore.
+              </p>
+              <div class="glass-card__footer"><span>URV · OXFORD · ETH · PI SCHOOL</span><span>01</span></div>
+            </article>
+
+            <article class="glass-card">
+              <div class="glass-card__num">02 / PUBLICATIONS</div>
+              <h3 class="glass-card__title">4 Peer-Reviewed Publications</h3>
+              <p class="glass-card__text">
+                Published in <em>International Journal of Molecular Sciences</em> (SARS-CoV-2 mutations via neural networks),
+                arXiv (portable AI anemia diagnosis), IEEE ICA-ACCA (conjunctiva segmentation), and IEEE SHIRCON (ionosphere earthquake study).
+              </p>
+              <div class="glass-card__footer"><span>IJMS · IEEE · ARXIV</span><span>02</span></div>
+            </article>
+
+            <article class="glass-card">
+              <div class="glass-card__num">03 / INTELLECTUAL PROPERTY</div>
+              <h3 class="glass-card__title">WIPO International Patent</h3>
+              <p class="glass-card__text">
+                Inventor on WIPO publication <strong>WO2022146147</strong>: <em>"Machine for the preparation of beverages based on nuts and the like"</em>,
+                developed alongside hardware prototypes including a water-from-air device and NLP patent landscape analytics.
+              </p>
+              <div class="glass-card__footer"><span>WIPO WO2022146147</span><span>03</span></div>
+            </article>
+
+            <article class="glass-card">
+              <div class="glass-card__num">04 / DISTINCTIONS</div>
+              <h3 class="glass-card__title">Awards &amp; Rankings</h3>
+              <p class="glass-card__text">
+                <strong>3rd place out of 730</strong> in BBVA Datachallenge 2022; Finalist in AgTech ICA-Peru 2018 (ML drought-resistant cocoa);
+                Graduated <strong>2nd in class</strong> in Telecom Engineering (1st in 10th semester); TOEFL iBT 103/120.
+              </p>
+              <div class="glass-card__footer"><span>TOP 0.4% BBVA · RANK #2</span><span>04</span></div>
+            </article>
+          </div>
+
+          <!-- SELECTED WORK ARCHIVE -->
+          <div class="projects-block" id="projects" data-nav-section="projects">
+            <div class="projects-header">
+              <div>
+                <div class="eyebrow-label" style="margin-bottom:14px;">04 / Selected Work</div>
+                <h2 class="display-lg" data-split-title>Project <span class="text-pink">archive</span></h2>
+              </div>
+
+              <div class="segmented-control" id="projects-segment" role="tablist">
+                <span class="segmented-control__indicator"></span>
+                <button type="button" class="segmented-control__btn is-active" data-value="all">All Systems</button>
+                <button type="button" class="segmented-control__btn" data-value="multimodal">Multi-Modal &amp; Agents</button>
+                <button type="button" class="segmented-control__btn" data-value="bio">GenAI &amp; Bio</button>
+                <button type="button" class="segmented-control__btn" data-value="applied">Applied ML</button>
+              </div>
+            </div>
+
+            <div class="projects-grid reveal-up">
+              <!-- Project 1 -->
+              <article class="project-card" data-category="multimodal"
+                data-modal-eyebrow="Cyberette · Production Platform"
+                data-modal-title="Multi-Modal AI Explainability Platform (Cyberette)"
+                data-modal-desc="Led the architecture and delivery of a modular multi-modal AI explainability platform comprising 30+ pip-installable Python microservices exposed as FastAPI REST APIs on Azure App Service (deployed via Azure ACR Tasks, Key Vault secrets, and managed identities) with 600+ unit and integration tests. Image: Cyberette Explainability Pipeline v3 with deepfake detection, InsightFace face detection &amp; attributes, RT-DETR &amp; GroundingDINO person detection, and YOLO11 object detection. Audio: faster-whisper speech-to-text, CoNeTTE / PANNs CNN14 / wav2vec2-SER scene captioning &amp; emotion recognition, and AASIST + XLS-R fake audio detection across 128 languages. Video: temporal object tracking with auto-generated narratives (YOLO11, ByteTrack, Gemini) plus ongoing fake video detection R&amp;D."
+                data-modal-tags="30+ Microservices|Azure App Service|FastAPI|YOLO11|InsightFace|RT-DETR|GroundingDINO|faster-whisper|AASIST 128-Lang|ByteTrack|Gemini|600+ Tests">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="multimodal"></canvas>
+                  <span class="project-card__badge">30+ Microservices · 128 Langs</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Multi-Modal AI Explainability Platform</h3>
+                  <p class="project-card__desc">
+                    Image, audio, and video forensics &amp; explainability on Azure App Service: deepfake detection in 128 languages,
+                    InsightFace, YOLO11, ByteTrack + Gemini video narratives, covered by 600+ tests.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">FastAPI</span>
+                    <span class="tag-chip">YOLO11</span>
+                    <span class="tag-chip">AASIST</span>
+                    <span class="tag-chip">Azure</span>
+                  </div>
+                  <span class="project-card__cta">Inspect Architecture &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="project-card" data-category="bio"
+                data-modal-eyebrow="IRB Barcelona · Generative Drug Discovery"
+                data-modal-title="Dual Target Inhibitor Molecular Generation"
+                data-modal-desc="Developed generative AI models at IRB Barcelona to design novel chemical entities (text/molecular representations) engineered to bind simultaneously to two or more protein targets (dual target inhibitors). Combined PyTorch latent diffusion models, hierarchical variational autoencoders (hVAE/VAE), GANs, GPT-2 Transformers, and contrastive learning, trained at scale on HPC clusters inside Singularity containers. Presented as a poster at AI in Drug Discovery and Biomedicine (2025)."
+                data-modal-tags="Latent Diffusion|hVAE / VAE|GPT-2|Contrastive Learning|PyTorch|HPC Singularity|AIDD 2025 Poster">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="molecules"></canvas>
+                  <span class="project-card__badge">Latent Diffusion · HPC</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Dual Target Inhibitor Generation</h3>
+                  <p class="project-card__desc">
+                    Latent diffusion, hierarchical VAEs, and GPT-2 Transformers designing novel molecules that bind two or more
+                    protein targets on IRB Barcelona HPC clusters.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">Latent Diffusion</span>
+                    <span class="tag-chip">hVAE</span>
+                    <span class="tag-chip">PyTorch</span>
+                    <span class="tag-chip">HPC</span>
+                  </div>
+                  <span class="project-card__cta">Inspect Research &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 3 -->
+              <article class="project-card" data-category="applied bio"
+                data-modal-eyebrow="Applied Healthcare ML · Consulting"
+                data-modal-title="Breast Cancer Diagnosis from Multi-Sensor Time Series"
+                data-modal-desc="Engineered a diagnostic machine learning pipeline predicting breast cancer from complex multi-sensor time-series data. Combined evolutionary algorithms for automated feature engineering with XGBoost and strict repeated cross-validation, rigorously benchmarked against leading tabular and AutoML frameworks including AutoGluon, TPOT, and TabPFN."
+                data-modal-tags="Evolutionary Algorithms|XGBoost|AutoGluon|TPOT|TabPFN|Repeated CV|Time Series">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="timeseries"></canvas>
+                  <span class="project-card__badge">Multi-Sensor Time Series</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Breast Cancer Time-Series Diagnosis</h3>
+                  <p class="project-card__desc">
+                    Evolutionary feature engineering and XGBoost on multi-sensor clinical time series, rigorously benchmarked
+                    with AutoGluon, TPOT, and TabPFN.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">XGBoost</span>
+                    <span class="tag-chip">AutoGluon</span>
+                    <span class="tag-chip">TabPFN</span>
+                    <span class="tag-chip">Evolutionary</span>
+                  </div>
+                  <span class="project-card__cta">Inspect Pipeline &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 4 -->
+              <article class="project-card" data-category="applied"
+                data-modal-eyebrow="BBVA Datachallenge 2022 · 3rd Place / 730"
+                data-modal-title="SME Company Growth Prediction from Banking Data"
+                data-modal-desc="Earned 3rd place out of 730 participants in the BBVA Datachallenge 2022 by analyzing large-scale commercial banking transaction sequences to predict small and medium enterprise (SME) growth trajectories. Combined feature engineering, AutoML model ensembling, and SHAP explainability for actionable financial attribution."
+                data-modal-tags="3rd / 730 Participants|AutoML|SHAP Explainability|Banking Transactions|Feature Engineering">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="shap"></canvas>
+                  <span class="project-card__badge">3rd / 730 · BBVA 2022</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Company Growth Prediction (BBVA)</h3>
+                  <p class="project-card__desc">
+                    Banking transaction analytics with AutoML and SHAP interpretability to forecast SME growth — earning 3rd
+                    place out of 730 competitors in BBVA Datachallenge 2022.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">AutoML</span>
+                    <span class="tag-chip">SHAP</span>
+                    <span class="tag-chip">FinTech</span>
+                    <span class="tag-chip">Top 0.4%</span>
+                  </div>
+                  <span class="project-card__cta">Inspect Results &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 5 -->
+              <article class="project-card" data-category="bio"
+                data-modal-eyebrow="URV PhD Thesis · IJMS 2022"
+                data-modal-title="SARS-CoV-2 Recurrent Mutation Prediction"
+                data-modal-desc="Core doctoral research published in the International Journal of Molecular Sciences (2022, DOI: 10.3390/ijms232314683). Built CNN and MLP deep learning models operating on genomic RNA sequences and RNA secondary structures to forecast recurrent SARS-CoV-2 mutations, interpreted with SHAP and gradient saliency maps to uncover biological mutation hotspots."
+                data-modal-tags="CNN &amp; MLP|Genomics / RNA|Secondary Structure|SHAP &amp; Saliency|IJMS 2022|Marie Curie PhD">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="genomics"></canvas>
+                  <span class="project-card__badge">IJMS 2022 · Genomics XAI</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">SARS-CoV-2 Mutation Prediction</h3>
+                  <p class="project-card__desc">
+                    CNN and MLP architectures on RNA sequences and secondary structure predicting recurrent COVID-19 mutations,
+                    explained through SHAP and saliency maps.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">CNN / MLP</span>
+                    <span class="tag-chip">Genomics</span>
+                    <span class="tag-chip">Saliency</span>
+                    <span class="tag-chip">IJMS</span>
+                  </div>
+                  <span class="project-card__cta">Inspect Paper &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 6 -->
+              <article class="project-card" data-category="multimodal applied"
+                data-modal-eyebrow="MCP Agents &amp; Applied Portfolio"
+                data-modal-title="MCP Tool-Augmented Agents &amp; Specialized CV/NLP Systems"
+                data-modal-desc="Currently developing production AI agents powered by the Model Context Protocol (MCP) for tool-augmented LLM workflows using Python, Git, Docker, and HPC (under NDA). Additional shipped systems include: saliva microscopy pregnancy prediction trained on GCP Vertex AI &amp; served via Cloud Run + FastAPI; infrared baby monitor heartbeat detection (Pi School Italy); phone-based conjunctiva anemia diagnosis (arXiv 2019); FaceNet 'Which Scientist Are You?' app (European Researchers' Night); water quality microscopy CNNs; coffee cooperative NLP patent trend analysis; coffee leaf stomata drought-resistance CV; and a genetic-algorithm VoIP call re-routing optimizer."
+                data-modal-tags="MCP Agents|GCP Vertex AI &amp; Cloud Run|IR Heartbeat Detection|Conjunctiva Anemia AI|FaceNet|Patent NLP|Stomata CV|VoIP Genetic Algo">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="mcp"></canvas>
+                  <span class="project-card__badge">MCP Agents + 8 More Apps</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">MCP Agents &amp; Applied CV/NLP Suite</h3>
+                  <p class="project-card__desc">
+                    Tool-augmented MCP LLM agents plus 8 shipped systems: GCP Cloud Run saliva pregnancy CNN, IR heartbeat
+                    detection, phone anemia AI, FaceNet app, coffee patent NLP, stomata CV &amp; VoIP GA optimizer.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">MCP</span>
+                    <span class="tag-chip">GCP Cloud Run</span>
+                    <span class="tag-chip">FaceNet</span>
+                    <span class="tag-chip">NLP</span>
+                  </div>
+                  <span class="project-card__cta">View All 9 Systems &rarr;</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           BLOCK 3: WARM CLAY STONE SHEET (Experience Carousel + Full Dossier)
+           ================================================================== -->
+      <div class="sheet-clay" id="experience" data-nav-section="experience">
+        <div class="container">
+          <!-- Experience Carousel Header -->
+          <div class="carousel-header">
+            <div>
+              <div class="eyebrow-label" style="margin-bottom:14px;">05 / Professional Experience · 2010 – Present</div>
+              <h2 class="display-lg" data-split-title>
+                Twelve roles across <span class="text-pink">fifteen years.</span>
+              </h2>
+            </div>
+
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" id="carousel-prev" aria-label="Previous role">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              </button>
+              <button type="button" class="carousel-btn" id="carousel-next" aria-label="Next role">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Draggable Horizontal Carousel of All 12 Career Roles -->
+          <div class="carousel-viewport" id="career-carousel">
+            <div class="carousel-track">
+              <!-- Role 1 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#13151d;">
+                  <span class="career-tile__index" aria-hidden="true">01</span>
+                  <span class="career-tile__date">09/2026 – Present</span>
+                  <div>
+                    <div class="career-tile__org">Confidential Employer (NDA)</div>
+                    <div class="career-tile__loc">Applied AI Engineering</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">AI Engineer</h3>
+                  <p class="career-tile__text">
+                    Applied AI engineering under NDA focused on building production AI agents powered by the Model Context
+                    Protocol (MCP) for tool-augmented LLM workflows using Python, Git, Docker containers, and HPC resources.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">MCP Agents</span>
+                    <span class="tag-chip--light">LLM Tooling</span>
+                    <span class="tag-chip--light">Docker</span>
+                    <span class="tag-chip--light">HPC</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 2 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#181b25;">
+                  <span class="career-tile__index" aria-hidden="true">02</span>
+                  <span class="career-tile__date">04/2026 – Present</span>
+                  <div>
+                    <div class="career-tile__org">Cyberette</div>
+                    <div class="career-tile__loc">Multi-Modal AI Platform</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Lead Data Scientist</h3>
+                  <p class="career-tile__text">
+                    Set technical direction of AI/ML roadmap. Built a 30+ microservice multi-modal explainability platform
+                    (image, audio, video) on Azure App Service with FastAPI, ACR Tasks, Key Vault, 600+ tests, InsightFace, YOLO11, RT-DETR, GroundingDINO, faster-whisper, AASIST (128 langs), ByteTrack, and Gemini.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">Azure App Service</span>
+                    <span class="tag-chip--light">30+ APIs</span>
+                    <span class="tag-chip--light">600+ Tests</span>
+                    <span class="tag-chip--light">Explainability</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 3 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#141824;">
+                  <span class="career-tile__index" aria-hidden="true">03</span>
+                  <span class="career-tile__date">07/2023 – 08/2026</span>
+                  <div>
+                    <div class="career-tile__org">IRB Barcelona</div>
+                    <div class="career-tile__loc">Barcelona, Spain</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Postdoctoral Researcher</h3>
+                  <p class="career-tile__text">
+                    Institute for Research in Biomedicine. Developed generative AI for drug discovery generating novel
+                    molecules (text representation) designed to bind two or more protein targets (dual target inhibitors) using PyTorch, latent diffusion, VAEs, GANs, Transformers, and contrastive learning on HPC Singularity clusters.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">Latent Diffusion</span>
+                    <span class="tag-chip--light">Transformers</span>
+                    <span class="tag-chip--light">Drug Discovery</span>
+                    <span class="tag-chip--light">Singularity HPC</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 4 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#1b1e28;">
+                  <span class="career-tile__index" aria-hidden="true">04</span>
+                  <span class="career-tile__date">03/2026 – 05/2026</span>
+                  <div>
+                    <div class="career-tile__org">Metodogrupo</div>
+                    <div class="career-tile__loc">AI/ML Education</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Lead Teacher, AI/ML</h3>
+                  <p class="career-tile__text">
+                    Taught classification, regression, model evaluation, hyperparameter tuning, AutoML, interpretability &amp;
+                    explainability, dimensionality reduction, outlier detection, and end-to-end ML pipelines using Scikit-learn, MLflow, MLjar, and AutoGluon.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">Scikit-learn</span>
+                    <span class="tag-chip--light">MLflow</span>
+                    <span class="tag-chip--light">AutoGluon</span>
+                    <span class="tag-chip--light">MLjar</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 5 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#13151d;">
+                  <span class="career-tile__index" aria-hidden="true">05</span>
+                  <span class="career-tile__date">02/2025 – Present</span>
+                  <div>
+                    <div class="career-tile__org">Freelance Consulting</div>
+                    <div class="career-tile__loc">Independent · Remote</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">AI/ML Consultant</h3>
+                  <p class="career-tile__text">
+                    Delivered applied ML client systems: breast cancer prediction from multi-sensor time series (evolutionary
+                    algorithms, XGBoost, repeated CV) and pregnancy prediction from saliva microscopy images (CNNs trained on GCP Vertex AI, served on Cloud Run with FastAPI &amp; Docker).
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">GCP Vertex AI</span>
+                    <span class="tag-chip--light">Cloud Run</span>
+                    <span class="tag-chip--light">XGBoost</span>
+                    <span class="tag-chip--light">CNNs</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 6 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#181b25;">
+                  <span class="career-tile__index" aria-hidden="true">06</span>
+                  <span class="career-tile__date">09/2025 – 12/2025</span>
+                  <div>
+                    <div class="career-tile__org">Ironhack</div>
+                    <div class="career-tile__loc">AI &amp; Automation Bootcamp</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Lead Teacher, AI and Automation</h3>
+                  <p class="career-tile__text">
+                    Taught prompt engineering, Power BI, and multi-channel chatbot development for WhatsApp, Telegram, and the
+                    web to freelancers and SME owners using make.com, OpenAI API, and LLM tool calling.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">OpenAI API</span>
+                    <span class="tag-chip--light">make.com</span>
+                    <span class="tag-chip--light">Power BI</span>
+                    <span class="tag-chip--light">Tool Calling</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 7 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#141824;">
+                  <span class="career-tile__index" aria-hidden="true">07</span>
+                  <span class="career-tile__date">01/2025 – 04/2025</span>
+                  <div>
+                    <div class="career-tile__org">UPCH</div>
+                    <div class="career-tile__loc">Lima, Peru</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Lead Teacher, AI/ML for Healthcare</h3>
+                  <p class="career-tile__text">
+                    Universidad Peruana Cayetano Heredia. Taught deep learning and computer vision directly to medical
+                    professionals, integrating ChatGPT, Gemini, and Claude as modern AI coding assistants.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">Healthcare AI</span>
+                    <span class="tag-chip--light">Computer Vision</span>
+                    <span class="tag-chip--light">ChatGPT / Gemini / Claude</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 8 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#1b1e28;">
+                  <span class="career-tile__index" aria-hidden="true">08</span>
+                  <span class="career-tile__date">02/2019 – 05/2022</span>
+                  <div>
+                    <div class="career-tile__org">Universitat Rovira i Virgili</div>
+                    <div class="career-tile__loc">Tarragona, Spain &amp; Pi School, Italy</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Research Fellow (PhD)</h3>
+                  <p class="career-tile__text">
+                    Applied ML to genomic &amp; omic data and co-authored SARS-CoV-2 mutation prediction paper. Built face
+                    recognition web app for European Researchers' Night. As Pi School (Italy) fellow, built heartbeat detection from IR baby monitor video.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">Genomics</span>
+                    <span class="tag-chip--light">TensorFlow / Keras</span>
+                    <span class="tag-chip--light">CNNs &amp; GANs</span>
+                    <span class="tag-chip--light">Pi School Italy</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 9 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#13151d;">
+                  <span class="career-tile__index" aria-hidden="true">09</span>
+                  <span class="career-tile__date">09/2017 – 10/2018</span>
+                  <div>
+                    <div class="career-tile__org">UPCH</div>
+                    <div class="career-tile__loc">Lima, Peru</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Research Assistant</h3>
+                  <p class="career-tile__text">
+                    Built computer vision systems for non-invasive anemia and tuberculosis diagnosis plus stomata classification
+                    from microscope images using CNNs, segmentation, and object detection with TensorFlow. Presented at Innovation Week Peru 2018.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">Segmentation</span>
+                    <span class="tag-chip--light">TensorFlow</span>
+                    <span class="tag-chip--light">Anemia &amp; TB CV</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 10 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#181b25;">
+                  <span class="career-tile__index" aria-hidden="true">10</span>
+                  <span class="career-tile__date">04/2016 – 09/2017</span>
+                  <div>
+                    <div class="career-tile__org">Innovation Consultancy</div>
+                    <div class="career-tile__loc">Freelance · Lima, Peru</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Innovation Consultant</h3>
+                  <p class="career-tile__text">
+                    Conducted NLP-based patent analysis, formulated R&amp;D grant proposals, engineered physical prototypes
+                    including a water-from-air device and patented nut milk machine, and delivered industry technology watch reports.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">Patent NLP</span>
+                    <span class="tag-chip--light">R&amp;D Prototyping</span>
+                    <span class="tag-chip--light">WIPO Patent</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 11 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#141824;">
+                  <span class="career-tile__index" aria-hidden="true">11</span>
+                  <span class="career-tile__date">01/2012 – 02/2014</span>
+                  <div>
+                    <div class="career-tile__org">Netcare SAC</div>
+                    <div class="career-tile__loc">Lima, Peru</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Virtualization Engineer</h3>
+                  <p class="career-tile__text">
+                    Implemented and supported enterprise Citrix virtualization infrastructure (XenApp, XenServer), Netscaler
+                    load balancers, Bluecat DNS/DHCP/IPAM appliances, and digital certificate management.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">Citrix XenApp</span>
+                    <span class="tag-chip--light">Netscaler</span>
+                    <span class="tag-chip--light">DNS / DHCP / IPAM</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Role 12 -->
+              <article class="career-tile">
+                <div class="career-tile__art" style="--tile-surface:#1b1e28;">
+                  <span class="career-tile__index" aria-hidden="true">12</span>
+                  <span class="career-tile__date">06/2010 – 04/2011</span>
+                  <div>
+                    <div class="career-tile__org">Sistemas UNI</div>
+                    <div class="career-tile__loc">Lima, Peru</div>
+                  </div>
+                </div>
+                <div class="career-tile__content">
+                  <h3 class="career-tile__role">Network Administrator / Technical Support</h3>
+                  <p class="career-tile__text">
+                    Delivered technical helpdesk support while managing campus network administration, SQL Server database
+                    administration, and institutional website operations.
+                  </p>
+                  <div class="career-tile__tags">
+                    <span class="tag-chip--light">Network Admin</span>
+                    <span class="tag-chip--light">SQL Server DBA</span>
+                    <span class="tag-chip--light">Web Ops</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- ================================================================
+               COMPLETE CV DOSSIER: Interactive Skills Matrix + Academic Archive
+               ================================================================ -->
+          <div class="dossier-section" id="dossier" data-nav-section="dossier">
+            <!-- Interactive Searchable Skills Matrix -->
+            <div class="skills-panel reveal-up">
+              <div class="skills-header">
+                <div>
+                  <div class="eyebrow-label" style="margin-bottom:8px;">Complete Technical Stack</div>
+                  <h2 class="display-md">Skills &amp; Technologies</h2>
+                </div>
+                <input type="search" id="skill-search" class="skill-search" placeholder="Filter skills (e.g. PyTorch, MCP, Azure)..." aria-label="Filter technical skills" />
+              </div>
+
+              <div class="skills-grid">
+                <div class="skill-group">
+                  <h3 class="skill-group__title">Generative AI &amp; Deep Learning</h3>
+                  <div class="skill-chips">
+                    <span class="skill-chip">Latent Diffusion</span><span class="skill-chip">Diffusion Models</span>
+                    <span class="skill-chip">Autoencoders</span><span class="skill-chip">VAE / hVAE</span>
+                    <span class="skill-chip">GANs</span><span class="skill-chip">Transformers (GPT-2)</span>
+                    <span class="skill-chip">Contrastive Learning</span><span class="skill-chip">PyTorch</span>
+                    <span class="skill-chip">TensorFlow</span><span class="skill-chip">Keras</span>
+                    <span class="skill-chip">Hugging Face</span><span class="skill-chip">Ollama</span>
+                    <span class="skill-chip">LVMs</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h3 class="skill-group__title">AI Agents &amp; RAG</h3>
+                  <div class="skill-chips">
+                    <span class="skill-chip">Model Context Protocol (MCP)</span><span class="skill-chip">LangChain</span>
+                    <span class="skill-chip">LangGraph</span><span class="skill-chip">FAISS RAG</span>
+                    <span class="skill-chip">Chunking Strategies</span><span class="skill-chip">Tool Calling</span>
+                    <span class="skill-chip">OpenAI API</span><span class="skill-chip">Gemini API</span>
+                    <span class="skill-chip">OpenRouter API</span><span class="skill-chip">Claude Code</span>
+                    <span class="skill-chip">make.com</span><span class="skill-chip">WhatsApp / Telegram Bots</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h3 class="skill-group__title">Computer Vision &amp; Explainability</h3>
+                  <div class="skill-chips">
+                    <span class="skill-chip">CNNs</span><span class="skill-chip">Segmentation</span>
+                    <span class="skill-chip">Object Detection &amp; Tracking</span><span class="skill-chip">Transfer Learning</span>
+                    <span class="skill-chip">OpenCV</span><span class="skill-chip">InsightFace</span>
+                    <span class="skill-chip">FaceNet</span><span class="skill-chip">YOLO11</span>
+                    <span class="skill-chip">RT-DETR</span><span class="skill-chip">GroundingDINO</span>
+                    <span class="skill-chip">ByteTrack</span><span class="skill-chip">DINOv2</span>
+                    <span class="skill-chip">SHAP</span><span class="skill-chip">Grad-CAM</span>
+                    <span class="skill-chip">Saliency Maps</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h3 class="skill-group__title">Machine Learning &amp; AutoML</h3>
+                  <div class="skill-chips">
+                    <span class="skill-chip">Scikit-learn</span><span class="skill-chip">XGBoost</span>
+                    <span class="skill-chip">Random Forest</span><span class="skill-chip">SVM</span>
+                    <span class="skill-chip">MLjar</span><span class="skill-chip">AutoGluon</span>
+                    <span class="skill-chip">TPOT</span><span class="skill-chip">TabPFN</span>
+                    <span class="skill-chip">MLflow</span><span class="skill-chip">Feature Engineering</span>
+                    <span class="skill-chip">PCA</span><span class="skill-chip">Evolutionary Algorithms</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h3 class="skill-group__title">Audio &amp; Media AI</h3>
+                  <div class="skill-chips">
+                    <span class="skill-chip">faster-whisper (STT)</span><span class="skill-chip">CoNeTTE</span>
+                    <span class="skill-chip">PANNs CNN14</span><span class="skill-chip">wav2vec2-SER</span>
+                    <span class="skill-chip">Sound Event Detection</span><span class="skill-chip">AASIST</span>
+                    <span class="skill-chip">XLS-R</span><span class="skill-chip">Deepfake Detection</span>
+                    <span class="skill-chip">ffmpeg</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h3 class="skill-group__title">NLP &amp; Text Analytics</h3>
+                  <div class="skill-chips">
+                    <span class="skill-chip">Embeddings &amp; Cosine Similarity</span><span class="skill-chip">Text Mining</span>
+                    <span class="skill-chip">Clustering</span><span class="skill-chip">Summarization</span>
+                    <span class="skill-chip">Web Scraping</span><span class="skill-chip">Patent Analysis</span>
+                    <span class="skill-chip">Prompt Engineering (CoT, Few-Shot)</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h3 class="skill-group__title">Cloud, DevOps &amp; Tools</h3>
+                  <div class="skill-chips">
+                    <span class="skill-chip">Python</span><span class="skill-chip">Git</span>
+                    <span class="skill-chip">FastAPI</span><span class="skill-chip">Docker</span>
+                    <span class="skill-chip">Azure App Service</span><span class="skill-chip">Azure ACR Tasks</span>
+                    <span class="skill-chip">Azure Key Vault</span><span class="skill-chip">GCP Vertex AI</span>
+                    <span class="skill-chip">GCP Cloud Run</span><span class="skill-chip">HPC + Singularity</span>
+                    <span class="skill-chip">Linux / Bash</span><span class="skill-chip">SQL</span>
+                    <span class="skill-chip">GitHub Copilot</span><span class="skill-chip">Power BI</span>
+                    <span class="skill-chip">Pandas / NumPy</span><span class="skill-chip">Matplotlib / Seaborn</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Academic & Recognition Bento Grid -->
+            <div class="academic-grid reveal-up">
+              <!-- Education -->
+              <section class="academic-card col-span-5">
+                <div>
+                  <div class="eyebrow-label" style="margin-bottom:8px;">Academic Background</div>
+                  <h3 class="display-md">Education</h3>
+                </div>
+
+                <div class="edu-item">
+                  <div class="edu-item__top">
+                    <span class="edu-item__degree">PhD in Nutrigenomics</span>
+                    <span class="edu-item__date">02/2019 – 05/2024</span>
+                  </div>
+                  <div class="edu-item__school">Universitat Rovira i Virgili · Tarragona, Spain</div>
+                  <p class="edu-item__detail">
+                    Marie Curie Scholarship (Martí Franquès Cofund Programme, 2018MFP-COFUND). Thesis on SARS-CoV-2 mutation
+                    prediction with deep learning. Summer schools at University of Oxford, ETH Zürich, and AI Singapore; Pi School (Italy) AI fellowship.
+                  </p>
+                </div>
+
+                <div class="edu-item">
+                  <div class="edu-item__top">
+                    <span class="edu-item__degree">Master in Public Policy in S&amp;T</span>
+                    <span class="edu-item__date">04/2014 – 04/2016</span>
+                  </div>
+                  <div class="edu-item__school">Universidad Peruana Cayetano Heredia · Lima, Peru · CGPA 3.46/4.00</div>
+                  <p class="edu-item__detail">
+                    CONCYTEC Scholarship. Thesis on patent and export analysis for Peru's development using NLP, data mining,
+                    web scraping, and regression.
+                  </p>
+                </div>
+
+                <div class="edu-item">
+                  <div class="edu-item__top">
+                    <span class="edu-item__degree">BSc in Telecommunications Engineering</span>
+                    <span class="edu-item__date">04/2007 – 04/2012</span>
+                  </div>
+                  <div class="edu-item__school">Universidad Tecnológica del Perú · Lima, Peru · CGPA 3.4/4.00</div>
+                  <p class="edu-item__detail">
+                    Graduated 2nd in class (1st in 10th semester). Final project on VoIP route optimization using genetic
+                    algorithms, MySQL, PHP, and Java SDK.
+                  </p>
+                </div>
+              </section>
+
+              <!-- Publications & Patent -->
+              <section class="academic-card col-span-7">
+                <div>
+                  <div class="eyebrow-label" style="margin-bottom:8px;">Scientific Publications &amp; IP</div>
+                  <h3 class="display-md">Publications &amp; Patent</h3>
+                </div>
+
+                <div class="pub-item">
+                  <div class="pub-item__cite">
+                    <strong>Saldivar-Espinoza, B.</strong>; Macip, G.; Garcia-Segura, P.; Mestres-Truyol, J.; Puigbò, P.; Cereto-Massagué, A.; Pujadas, G.; Garcia-Vallve, S. (2022).
+                    <em>Prediction of Recurrent Mutations in SARS-CoV-2 Using Artificial Neural Networks.</em> International Journal of Molecular Sciences, 23, 14683.
+                  </div>
+                  <div class="pub-item__meta">
+                    <a class="pub-doi" href="https://doi.org/10.3390/ijms232314683" target="_blank" rel="noopener noreferrer">DOI: 10.3390/ijms232314683</a>
+                    <button type="button" class="terminal-replay" data-copy="10.3390/ijms232314683">Copy DOI</button>
+                  </div>
+                </div>
+
+                <div class="pub-item">
+                  <div class="pub-item__cite">
+                    <strong>Saldivar-Espinoza, B.</strong>; Núñez-Fernández, D.; Porras-Barrientos, F.; Alva-Mantari, A.; Leslie, L. S.; Zimic, M. (2019).
+                    <em>Portable System for the Prediction of Anemia Based on the Ocular Conjunctiva Using Artificial Intelligence.</em> arXiv preprint arXiv:1910.12399.
+                  </div>
+                  <div class="pub-item__meta">
+                    <a class="pub-doi" href="https://arxiv.org/abs/1910.12399" target="_blank" rel="noopener noreferrer">arXiv:1910.12399</a>
+                    <button type="button" class="terminal-replay" data-copy="arXiv:1910.12399">Copy ID</button>
+                  </div>
+                </div>
+
+                <div class="pub-item">
+                  <div class="pub-item__cite">
+                    Delgado-Rivera, G.; Roman-Gonzalez, A.; Alva, A.; <strong>Saldivar-Espinoza, B.</strong>; Zimic, M.; Barrientos-Porras, F.; Salguedo-Bohorquez, M. (2018).
+                    <em>Method for the Automatic Segmentation of the Palpebral Conjunctiva Using Image Processing.</em> IEEE ICA-ACCA, pp. 1–4.
+                  </div>
+                  <div class="pub-item__meta">
+                    <a class="pub-doi" href="https://doi.org/10.1109/ICA-ACCA.2018.8609744" target="_blank" rel="noopener noreferrer">DOI: 10.1109/ICA-ACCA.2018.8609744</a>
+                    <button type="button" class="terminal-replay" data-copy="10.1109/ICA-ACCA.2018.8609744">Copy DOI</button>
+                  </div>
+                </div>
+
+                <div class="pub-item">
+                  <div class="pub-item__cite">
+                    Alva, A.; Zarate Segura, G.; <strong>Saldivar-Espinoza, B.</strong>; Sotomayor Beltran, C.; Roman-Gonzalez, A. (2018).
+                    <em>Descriptive Study of the Ionosphere Charge Variation as a Preamble of Worldwide Earthquakes During 2016.</em> IEEE SHIRCON, pp. 1–4.
+                  </div>
+                  <div class="pub-item__meta">
+                    <a class="pub-doi" href="https://doi.org/10.1109/SHIRCON.2018.8593184" target="_blank" rel="noopener noreferrer">DOI: 10.1109/SHIRCON.2018.8593184</a>
+                    <button type="button" class="terminal-replay" data-copy="10.1109/SHIRCON.2018.8593184">Copy DOI</button>
+                  </div>
+                </div>
+
+                <div class="pub-item pub-item--patent">
+                  <div class="pub-item__cite">
+                    <strong>WIPO Patent (WO2022146147):</strong> Machine for the preparation of beverages based on nuts and the like.
+                  </div>
+                  <div class="pub-item__meta">
+                    <span class="pub-doi">WIPO Publication WO2022146147</span>
+                    <button type="button" class="terminal-replay" data-copy="WO2022146147">Copy Patent</button>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Conferences & Presentations -->
+              <section class="academic-card col-span-6">
+                <div>
+                  <div class="eyebrow-label" style="margin-bottom:8px;">Talks &amp; Workshops</div>
+                  <h3 class="display-md">Conferences &amp; Presentations</h3>
+                </div>
+
+                <div class="award-item">
+                  <div class="edu-item__degree">AI in Drug Discovery and Biomedicine (2025)</div>
+                  <p class="award-item__text">Poster: "Generating Novel Chemical Entities using Latent Diffusion and Hierarchical Variational Autoencoders for Target Specific Binding".</p>
+                </div>
+                <div class="award-item">
+                  <div class="edu-item__degree">European Researchers' Night · Tarragona (2019)</div>
+                  <p class="award-item__text">Workshop (H2020-MSCA-NIGHT-2019): Interactive face recognition web app matching visitors to their closest scientist counterpart.</p>
+                </div>
+                <div class="award-item">
+                  <div class="edu-item__degree">Concytec Innovation Week · Peru (2018)</div>
+                  <p class="award-item__text">Presentation on non-invasive anemia diagnosis powered by a machine learning computer vision system.</p>
+                </div>
+                <div class="award-item">
+                  <div class="edu-item__degree">EPICAH Conference</div>
+                  <p class="award-item__text">Presentation on advances in artificial intelligence applied to non-invasive anemia diagnosis.</p>
+                </div>
+              </section>
+
+              <!-- Awards, Languages & Global Reach -->
+              <section class="academic-card col-span-6">
+                <div>
+                  <div class="eyebrow-label" style="margin-bottom:8px;">Honors &amp; Languages</div>
+                  <h3 class="display-md">Awards &amp; International Profile</h3>
+                </div>
+
+                <div class="award-item">
+                  <div class="edu-item__degree">Honors &amp; Competitive Fellowships</div>
+                  <p class="award-item__text">
+                    &bull; 3rd place / 730 participants — BBVA Datachallenge 2022 (SME growth from banking data)<br/>
+                    &bull; Marie Curie Predoctoral Fellowship (2018MFP-COFUND), Universitat Rovira i Virgili<br/>
+                    &bull; Full 2-month scholarship — Pi School of AI (Italy), applied client AI projects<br/>
+                    &bull; Finalist — AgTech ICA-Peru 2018 ("ML for drought-resistant cocoa selection")<br/>
+                    &bull; CONCYTEC Government Scholarship — Master's in S&amp;T Policy, Peru<br/>
+                    &bull; Graduated 2nd in class (1st in 10th semester) — Telecommunications Engineering
+                  </p>
+                </div>
+
+                <div class="award-item">
+                  <div class="edu-item__degree">Languages &amp; 10-Country Footprint</div>
+                  <p class="award-item__text">
+                    <strong>Spanish:</strong> Native &nbsp;&middot;&nbsp; <strong>English:</strong> Fluent (TOEFL iBT 103/120)<br/>
+                    <strong>4 Continents:</strong> Peru, Spain, Italy, the Netherlands, Poland, South Korea, the United States, Canada, Mexico, and Ecuador.
+                  </p>
+                </div>
+              </section>
+            </div>
           </div>
         </div>
       </div>
+    </main>
 
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Post Doctoral Researcher</h3><span class="tl-date">07/2023 – 08/2026</span></div>
-          <div class="tl-org">🏛 IRB Barcelona — Institute for Research in Biomedicine · Barcelona, Spain</div>
-          <div class="tl-desc">Building generative AI for drug discovery — generating new molecules (text representation) that bind to 2 or more protein targets (dual target inhibitors).
-            <div class="tl-tags"><span class="ttag">PyTorch</span><span class="ttag">Latent Diffusion</span><span class="ttag">Autoencoders</span><span class="ttag">GAN</span><span class="ttag">Transformers</span><span class="ttag">Contrastive Learning</span><span class="ttag">HPC</span><span class="ttag">Singularity</span></div>
+    <!-- ==================================================================
+         FOOTER (Dark over Live WebGL + Giant Outlined Wordmark)
+         ================================================================== -->
+    <footer class="site-footer" id="contact" data-nav-section="contact">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-cols">
+            <div>
+              <div class="footer-col__title">Sections</div>
+              <ul class="footer-links">
+                <li><a href="#hero">Overview</a></li>
+                <li><a href="#capabilities">Core Capabilities</a></li>
+                <li><a href="#credentials">Research &amp; Honors</a></li>
+                <li><a href="#projects">Selected Projects</a></li>
+                <li><a href="#experience">Career Timeline</a></li>
+                <li><a href="#dossier">Skills &amp; Publications</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="footer-col__title">Profiles</div>
+              <ul class="footer-links">
+                <li><a href="https://linkedin.com/in/bsaldivar" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://github.com/bsaldivaremc2" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://bsaldivaremc2.github.io/CV" target="_blank" rel="noopener noreferrer">Web CV</a></li>
+                <li><a href="https://orcid.org/0000-0002-9667-2818" target="_blank" rel="noopener noreferrer">ORCID</a></li>
+                <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57205765373" target="_blank" rel="noopener noreferrer">Scopus</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="footer-col__title">Focus Areas</div>
+              <ul class="footer-links">
+                <li><a href="#projects">MCP AI Agents</a></li>
+                <li><a href="#projects">Multi-Modal XAI</a></li>
+                <li><a href="#projects">Drug Discovery GenAI</a></li>
+                <li><a href="#capabilities">Azure &amp; GCP ML Ops</a></li>
+                <li><a href="#experience">AI/ML Teaching</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-cta-card">
+            <div class="eyebrow-label">Contact</div>
+            <h2 class="display-md">
+              Available for applied AI engineering, advisory &amp; research.
+            </h2>
+            <p style="font-size:14.5px;color:var(--color-ink-muted);line-height:1.6;">
+              Direct email, source repositories, publications, and printable curriculum vitae.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <a class="btn btn--primary" href="mailto:bsaldivar.emc2@gmail.com">
+                <span class="scramble-text">Email Bryan</span>
+              </a>
+              <button type="button" class="btn btn--ghost-dark" data-copy="bsaldivar.emc2@gmail.com">
+                <span class="scramble-text">Copy Address</span>
+              </button>
+              <button type="button" class="btn btn--ghost-dark" onclick="window.print()">
+                <span class="scramble-text">Print CV</span>
+              </button>
+            </div>
           </div>
         </div>
-      </div>
 
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Lead Teacher — AI/ML</h3><span class="tl-date">03/2026 – 05/2026</span></div>
-          <div class="tl-org">📚 Metodogrupo</div>
-          <div class="tl-desc">Teaching classification, regression, model evaluation, hyperparameter tuning, AutoML, interpretability, explainability, dimensionality reduction, outlier detection, and ML pipelines.
-            <div class="tl-tags"><span class="ttag">AutoML</span><span class="ttag">Explainability</span><span class="ttag">MLflow</span><span class="ttag">Scikit-learn</span><span class="ttag">MLjar</span><span class="ttag">AutoGluon</span></div>
-          </div>
+        <div class="footer-bottom">
+          <span>bsaldivar.emc2@gmail.com &nbsp;&middot;&nbsp; ORCID 0000-0002-9667-2818 &nbsp;&middot;&nbsp; Scopus 57205765373</span>
+          <span>2026 &copy; Bryan Saldivar, PhD &mdash; Static Interactive CV</span>
         </div>
       </div>
 
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">AI/ML Consultant</h3><span class="tl-date">02/2025 – Present</span></div>
-          <div class="tl-org">💼 Freelancer</div>
-          <div class="tl-desc">
-            <ul>
-              <li>Breast cancer prediction from multi-sensor time series (evolutionary algorithm + XGBoost + repeated cross-validation)</li>
-              <li>Pregnancy prediction from saliva microscopy images (CNNs + GCP Vertex AI + Cloud Run API)</li>
-            </ul>
-            <div class="tl-tags"><span class="ttag">XGBoost</span><span class="ttag">CNNs</span><span class="ttag">Vertex AI</span><span class="ttag">FastAPI</span><span class="ttag">Docker</span></div>
-          </div>
+      <!-- Full-Viewport-Width Outlined Signature Wordmark over Live WebGL -->
+      <div class="footer-outline-logo" aria-hidden="true">
+        <svg viewBox="0 0 1600 220" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="outlineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.16)" />
+              <stop offset="50%" stop-color="rgba(255,72,139,0.52)" />
+              <stop offset="100%" stop-color="rgba(255,255,255,0.16)" />
+            </linearGradient>
+          </defs>
+          <text x="50%" y="176" text-anchor="middle" fill="none" stroke="url(#outlineGrad)" stroke-width="1.6"
+                font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="300" font-size="168" letter-spacing="-4">
+            BRYAN SALDIVAR
+          </text>
+        </svg>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Deep-Dive Modal -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow-label" id="modal-eyebrow" style="margin-bottom:8px;">Project Detail</div>
+          <h3 class="display-md" id="modal-title" style="font-size:1.6rem;">Title</h3>
         </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
       </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Lead Teacher — AI &amp; Automation</h3><span class="tl-date">09/2025 – 12/2025</span></div>
-          <div class="tl-org">📚 Ironhack</div>
-          <div class="tl-desc">Taught prompt engineering, Power BI, and chatbot building (WhatsApp/Telegram/Web) with make.com, ChatGPT API, and LLM tool calling for freelancers and SME owners.
-            <div class="tl-tags"><span class="ttag">Prompt Engineering</span><span class="ttag">Power BI</span><span class="ttag">make.com</span><span class="ttag">OpenAI API</span><span class="ttag">Chatbots</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Lead Teacher — AI/ML for Healthcare</h3><span class="tl-date">01/2025 – 04/2025</span></div>
-          <div class="tl-org">📚 Universidad Peruana Cayetano Heredia (UPCH) · Lima, Peru</div>
-          <div class="tl-desc">Taught deep learning and computer vision to medical professionals using ChatGPT, Gemini, and Claude for code assistance.
-            <div class="tl-tags"><span class="ttag">Computer Vision</span><span class="ttag">Deep Learning</span><span class="ttag">Claude</span><span class="ttag">Gemini</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Research Fellow (PhD)</h3><span class="tl-date">02/2019 – 05/2022</span></div>
-          <div class="tl-org">🏛 Universitat Rovira I Virgili · Tarragona, Spain</div>
-          <div class="tl-desc">Applied ML on genomic/omic data; co-authored SARS-CoV-2 mutation prediction paper. Built face-recognition webapp for Researchers' Night. Pi School (Italy) fellow: developed heartbeat detection from single-channel IR baby monitor video for a startup.
-            <div class="tl-tags"><span class="ttag">CNN</span><span class="ttag">GAN</span><span class="ttag">Face Recognition</span><span class="ttag">TensorFlow</span><span class="ttag">Keras</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Research Assistant</h3><span class="tl-date">09/2017 – 10/2018</span></div>
-          <div class="tl-org">🏛 Universidad Peruana Cayetano Heredia · Lima, Peru</div>
-          <div class="tl-desc">Computer vision for anemia and tuberculosis diagnosis; stomata classification from microscope images. Presented at Innovation Week Peru 2018.
-            <div class="tl-tags"><span class="ttag">CNN</span><span class="ttag">Segmentation</span><span class="ttag">TensorFlow</span><span class="ttag">Object Detection</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Innovation Consultant</h3><span class="tl-date">04/2016 – 09/2017</span></div>
-          <div class="tl-org">💼 Freelancer · Lima, Peru</div>
-          <div class="tl-desc">Patent analysis, R&amp;D project formulation for government grants, prototype development (water-from-air device, nut milk machine), technology watch reports for industry.
-            <div class="tl-tags"><span class="ttag">Patent Analysis</span><span class="ttag">NLP</span><span class="ttag">R&amp;D Consulting</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Virtualization Engineer</h3><span class="tl-date">01/2012 – 02/2014</span></div>
-          <div class="tl-org">🏢 Netcare SAC · Lima, Peru</div>
-          <div class="tl-desc">Citrix solutions (XenApp, XenServer), Netscaler load balancers, Bluecat DNS/DHCP/IPAM, digital certificates.
-            <div class="tl-tags"><span class="ttag">Citrix</span><span class="ttag">Virtualization</span><span class="ttag">Netscaler</span><span class="ttag">DNS/DHCP</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Network Administrator / Technical Support</h3><span class="tl-date">06/2010 – 04/2011</span></div>
-          <div class="tl-org">🏢 Sistemas UNI · Lima, Peru</div>
-          <div class="tl-desc">Helpdesk, network administration, SQL Server database administration, website management.
-            <div class="tl-tags"><span class="ttag">SQL Server</span><span class="ttag">Networking</span><span class="ttag">Helpdesk</span></div>
-          </div>
-        </div>
-      </div>
-
+      <div id="modal-body"></div>
+      <div class="project-card__tags" id="modal-tags"></div>
     </div>
   </div>
-</section>
 
-<!-- EDUCATION -->
-<section id="education" class="section section-alt">
-  <div class="container">
-    <div class="sh">
-      <span class="slabel">Academic</span>
-      <h2>Education</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="tl">
+  <!-- Copy Feedback Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">PhD in Nutrigenomics</h3><span class="tl-date">02/2019 – 05/2024</span></div>
-          <div class="tl-org">🏛 Universitat Rovira I Virgili · Tarragona, Spain</div>
-          <div class="tl-desc"><strong>Marie Curie Scholarship</strong> (Martí Franquès Cofund Programme 2018MFP-COFUND). Thesis: SARS-CoV-2 mutation prediction with deep learning. Attended summer schools at Oxford, ETH Zürich, and AI Singapore. Pi School Italy AI fellowship.
-            <div class="tl-tags"><span class="ttag">Marie Curie Fellow</span><span class="ttag">Deep Learning</span><span class="ttag">Bioinformatics</span><span class="ttag">Pi School Italy</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Master in Public Policy in Science &amp; Technology</h3><span class="tl-date">04/2014 – 04/2016</span></div>
-          <div class="tl-org">🏛 Universidad Peruana Cayetano Heredia · Lima, Peru · CGPA 3.46/4.00</div>
-          <div class="tl-desc"><strong>CONCYTEC Scholarship.</strong> Thesis: patent &amp; export analysis for Peru's development using NLP, data mining, web scraping, and regression.
-            <div class="tl-tags"><span class="ttag">CONCYTEC Scholarship</span><span class="ttag">NLP</span><span class="ttag">Data Mining</span><span class="ttag">Python</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-card">
-          <div class="tl-hdr"><h3 class="tl-title">Bachelor in Telecommunications Engineering</h3><span class="tl-date">04/2007 – 04/2012</span></div>
-          <div class="tl-org">🏛 Universidad Tecnológica del Perú · Lima, Peru · CGPA 3.4/4.00 · 🏆 2nd of class</div>
-          <div class="tl-desc">Final project: VoIP route optimization using genetic algorithms, MySQL, PHP, and Java SDK. Graduated 2nd in class.
-            <div class="tl-tags"><span class="ttag">Genetic Algorithms</span><span class="ttag">VoIP</span><span class="ttag">MySQL</span><span class="ttag">Java</span></div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects" class="section">
-  <div class="container">
-    <div class="sh">
-      <span class="slabel">Portfolio</span>
-      <h2>Shortlisted AI/ML Projects</h2>
-      <div class="divider"></div>
-    </div>
-
-    <!-- Grid -->
-    <div class="proj-grid">
-
-      <div class="pc" style="border-color:var(--cyan);border-width:2px;">
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
-          <div class="pc-icon" style="margin-bottom:0;">🧠</div>
-          <span style="font-size:.65rem;font-weight:700;background:rgba(6,182,212,.12);border:1px solid rgba(6,182,212,.35);color:var(--cyan);padding:2px 8px;border-radius:99px;white-space:nowrap;">⭐ New</span>
-        </div>
-        <h4>Multi-Modal AI Explainability Platform (Cyberette)</h4>
-        <p>30+ microservices on Azure App Service spanning image, audio, and video analysis. Image: Cyberette Explainability Pipeline v3; face detection (InsightFace), person detection (RT-DETR + GroundingDINO), object detection (YOLO11). Audio: speech-to-text (faster-whisper), scene captioning, fake audio detection (AASIST, XLS-R 128 languages). Video: temporal tracking + Gemini narrative (YOLO11 + ByteTrack). 600+ tests.</p>
-        <div class="ptags"><span class="ptag">Gemini Vision</span><span class="ptag">DINOv2</span><span class="ptag">InsightFace</span><span class="ptag">YOLO11</span><span class="ptag">RT-DETR</span><span class="ptag">GroundingDINO</span><span class="ptag">faster-whisper</span><span class="ptag">AASIST</span><span class="ptag">ByteTrack</span><span class="ptag">Azure App Service</span><span class="ptag">FastAPI</span><span class="ptag">Docker</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">🧬</div>
-        <h4>Dual Target Inhibitor Generation</h4>
-        <p>Generative AI (latent diffusion, VAE, GPT-2) to design novel molecules binding to 2+ protein targets.</p>
-        <div class="ptags"><span class="ptag">PyTorch</span><span class="ptag">Latent Diffusion</span><span class="ptag">VAE</span><span class="ptag">Transformers</span><span class="ptag">NLP</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">🩺</div>
-        <h4>Breast Cancer Diagnosis (Time Series)</h4>
-        <p>Evolutionary algorithms + XGBoost for feature engineering predicting breast cancer from multi-sensor time series.</p>
-        <div class="ptags"><span class="ptag">XGBoost</span><span class="ptag">AutoGluon</span><span class="ptag">TPOT</span><span class="ptag">TabPFN</span><span class="ptag">AutoML</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">📈</div>
-        <h4>Company Growth Prediction</h4>
-        <p>Analyzed banking transactions with AutoML and SHAP to predict SME growth. 🥉 3rd / 730, BBVA 2022.</p>
-        <div class="ptags"><span class="ptag">AutoML</span><span class="ptag">SHAP</span><span class="ptag">XGBoost</span><span class="ptag">MLjar</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">🦠</div>
-        <h4>SARS-CoV-2 Mutation Prediction</h4>
-        <p>CNN + MLP on RNA sequences and 2D structure to predict recurrent COVID-19 mutations with SHAP &amp; saliency maps.</p>
-        <div class="ptags"><span class="ptag">CNN</span><span class="ptag">MLP</span><span class="ptag">SHAP</span><span class="ptag">Saliency Maps</span><span class="ptag">Bioinformatics</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">❤️</div>
-        <h4>Heartbeat Detection (IR Video)</h4>
-        <p>Feature engineering + random forest detecting heartbeat from single-channel infrared baby monitor video.</p>
-        <div class="ptags"><span class="ptag">Computer Vision</span><span class="ptag">Random Forest</span><span class="ptag">Signal Processing</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">👤</div>
-        <h4>"Which Scientist Are You?" App</h4>
-        <p>Face recognition web app comparing user faces to scientists via FaceNet embeddings and cosine similarity.</p>
-        <div class="ptags"><span class="ptag">FaceNet</span><span class="ptag">OpenCV</span><span class="ptag">Embeddings</span><span class="ptag">Web App</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">👁</div>
-        <h4>Anemia Diagnosis with AI</h4>
-        <p>Phone-based conjunctiva detection, segmentation, and redness assessment to predict anemia probability. Published 2019.</p>
-        <div class="ptags"><span class="ptag">CNN</span><span class="ptag">Segmentation</span><span class="ptag">Object Detection</span><span class="ptag">Mobile AI</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">💧</div>
-        <h4>Microscopic Water Quality</h4>
-        <p>CNNs classifying microscopic biological samples to predict water quality from microscope images.</p>
-        <div class="ptags"><span class="ptag">CNN</span><span class="ptag">Image Classification</span><span class="ptag">Transfer Learning</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">🧫</div>
-        <h4>Saliva Pregnancy Detection</h4>
-        <p>CNNs + transfer learning on saliva microscopy, deployed as a GCP Cloud Run API via Vertex AI.</p>
-        <div class="ptags"><span class="ptag">CNNs</span><span class="ptag">Vertex AI</span><span class="ptag">Cloud Run</span><span class="ptag">FastAPI</span><span class="ptag">Docker</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">📄</div>
-        <h4>Patent Report NLP</h4>
-        <p>NLP summarization, clustering, and trend prediction on thousands of patents for a coffee cooperative.</p>
-        <div class="ptags"><span class="ptag">NLP</span><span class="ptag">Clustering</span><span class="ptag">Summarization</span><span class="ptag">Python</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">🌱</div>
-        <h4>Stomata Location (Coffee Leaves)</h4>
-        <p>Computer vision counting stomata in microscope leaf images to predict drought resistance of coffee varieties.</p>
-        <div class="ptags"><span class="ptag">CNN</span><span class="ptag">Object Location</span><span class="ptag">AgTech</span></div>
-      </div>
-
-      <div class="pc">
-        <div class="pc-icon">📡</div>
-        <h4>VoIP Route Optimizer</h4>
-        <p>Genetic algorithms finding optimal call re-routing for a VoIP company given call error probability.</p>
-        <div class="ptags"><span class="ptag">Genetic Algorithms</span><span class="ptag">Optimization</span><span class="ptag">MySQL</span><span class="ptag">Java</span></div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- PUBLICATIONS -->
-<section id="publications" class="section section-alt">
-  <div class="container">
-    <div class="sh">
-      <span class="slabel">Research</span>
-      <h2>Shortlisted Publications</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="pub-list">
-
-      <div class="pub">
-        <div class="pub-t">Prediction of Recurrent Mutations in SARS-CoV-2 Using Artificial Neural Networks</div>
-        <div class="pub-a">Saldivar-Espinoza, B.; Macip, G.; Garcia-Segura, P.; Mestres-Truyol, J.; Puigbò, P.; Cereto-Massagué, A.; Pujadas, G.; Garcia-Vallve, S.</div>
-        <div class="pub-j">International Journal of Molecular Sciences, 2022, 23, 14683</div>
-        <div class="pub-d">DOI: 10.3390/ijms232314683</div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-t">Portable System for the Prediction of Anemia Based on the Ocular Conjunctiva Using Artificial Intelligence</div>
-        <div class="pub-a">B. Saldivar-Espinoza, D. Núñez-Fernández, F. Porras-Barrientos, A. Alva-Mantari, L. S. Leslie, M. Zimic</div>
-        <div class="pub-j">ArXiv Preprint, 2019 · ArXiv:1910.12399</div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-t">Method for the Automatic Segmentation of the Palpebral Conjunctiva Using Image Processing</div>
-        <div class="pub-a">Delgado-Rivera, G.; Roman-Gonzalez, A.; Alva, A.; Saldivar-Espinoza, B.; Zimic, M.; Barrientos-Porras, F.; Salguedo-Bohorquez, M.</div>
-        <div class="pub-j">Conference Paper, 2018, pp. 1–4</div>
-        <div class="pub-d">DOI: 10.1109/ICA-ACCA.2018.8609744</div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-t">Descriptive Study of the Ionosphere Charge Variation as a Preamble of Worldwide Earthquakes During 2016</div>
-        <div class="pub-a">Alva, A.; Zarate Segura, G.; Saldivar-Espinoza, B.; Sotomayor Beltran, C.; Roman-Gonzalez, A.</div>
-        <div class="pub-j">Conference Paper, 2018, pp. 1–4</div>
-        <div class="pub-d">DOI: 10.1109/SHIRCON.2018.8593184</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- AWARDS -->
-<section id="awards" class="section">
-  <div class="container">
-    <div class="sh">
-      <span class="slabel">Recognition</span>
-      <h2>Awards &amp; Achievements</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="aw-grid">
-
-      <div class="aw"><div class="aw-icon">🥉</div><div><h4>3rd Place — BBVA Datachallenge 2022</h4><p>Predicted company growth from banking data. 3rd out of 730 participants.</p></div></div>
-      <div class="aw"><div class="aw-icon">🎓</div><div><h4>Marie Curie Predoctoral Fellowship</h4><p>Martí Franquès Cofund Programme (2018MFP-COFUND) — PhD at URV, Spain.</p></div></div>
-      <div class="aw"><div class="aw-icon">🏫</div><div><h4>Pi School AI Scholarship (Italy)</h4><p>Full two-month scholarship for the School of AI; worked on real-client AI projects.</p></div></div>
-      <div class="aw"><div class="aw-icon">🌾</div><div><h4>Finalist — AgTech ICA-Peru 2018</h4><p>"ML for drought-resistant cocoa selection" — Agriculture Innovation contest.</p></div></div>
-      <div class="aw"><div class="aw-icon">📜</div><div><h4>CONCYTEC Scholarship</h4><p>Government scholarship for Master's degree in Science &amp; Technology, Peru.</p></div></div>
-      <div class="aw"><div class="aw-icon">🏆</div><div><h4>Top 2nd of Class — Bachelor's Degree</h4><p>Telecommunications Engineering; top of class in the 10th semester.</p></div></div>
-      <div class="aw"><div class="aw-icon">💡</div><div><h4>Patent of Innovation (WIPO WO2022146147)</h4><p>Machine for the preparation of beverages based on nuts and the like.</p></div></div>
-
-    </div>
-  </div>
-</section>
-
-<!-- CONFERENCES -->
-<section id="conferences" class="section section-alt">
-  <div class="container">
-    <div class="sh">
-      <span class="slabel">Events</span>
-      <h2>Conferences &amp; Presentations</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="conf-list">
-
-      <div class="ci"><div class="cb">🔬</div><div class="ct"><strong>AI in Drug Discovery and Biomedicine (2025)</strong> — Poster: "Generating Novel Chemical Entities using Latent Diffusion and Hierarchical Variational Autoencoders for Target Specific Binding."</div></div>
-      <div class="ci"><div class="cb">🌙</div><div class="ct"><strong>European Researchers' Night, Tarragona 2019</strong> (H2020-MSCA-NIGHT-2019) — Workshop: Application of face recognition to show which scientist looks more similar to you.</div></div>
-      <div class="ci"><div class="cb">🩸</div><div class="ct"><strong>Concytec Innovation Week, Peru 2018</strong> — Presentation: non-invasive anemia diagnosis using machine learning (computer vision system).</div></div>
-      <div class="ci"><div class="cb">🏥</div><div class="ct"><strong>EPICAH Conference</strong> — Presentation of advances on AI applied to non-invasive anemia diagnosis.</div></div>
-
-    </div>
-  </div>
-</section>
-
-<!-- INTERNATIONAL -->
-<section id="international" class="section">
-  <div class="container">
-    <div class="sh">
-      <span class="slabel">Global Reach</span>
-      <h2>International Experience</h2>
-      <p>Professional and academic experience spanning 10 countries across 4 continents</p>
-      <div class="divider"></div>
-    </div>
-    <div class="countries">
-      <div class="cc"><div class="cf">🇵🇪</div><div class="cn">Peru</div></div>
-      <div class="cc"><div class="cf">🇪🇸</div><div class="cn">Spain</div></div>
-      <div class="cc"><div class="cf">🇮🇹</div><div class="cn">Italy</div></div>
-      <div class="cc"><div class="cf">🇳🇱</div><div class="cn">Netherlands</div></div>
-      <div class="cc"><div class="cf">🇵🇱</div><div class="cn">Poland</div></div>
-      <div class="cc"><div class="cf">🇰🇷</div><div class="cn">South Korea</div></div>
-      <div class="cc"><div class="cf">🇺🇸</div><div class="cn">USA</div></div>
-      <div class="cc"><div class="cf">🇨🇦</div><div class="cn">Canada</div></div>
-      <div class="cc"><div class="cf">🇲🇽</div><div class="cn">Mexico</div></div>
-      <div class="cc"><div class="cf">🇪🇨</div><div class="cn">Ecuador</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="container">
-    <h3 translate="no">Bryan Saldivar, PhD</h3>
-    <p>Open to research collaborations, AI/ML consulting, and teaching opportunities.</p>
-    <div class="ft-links">
-      <a href="mailto:bsaldivar.emc2@gmail.com" class="fl" translate="no">✉ bsaldivar.emc2@gmail.com</a>
-      <a href="https://linkedin.com/in/bsaldivar" class="fl" target="_blank" translate="no">in LinkedIn</a>
-      <a href="https://github.com/bsaldivaremc2" class="fl" target="_blank" translate="no">⌥ GitHub</a>
-      <a href="https://scholar.google.com/citations?user=HuZzdTYAAAAJ&hl=en" class="fl" target="_blank" translate="no">📚 Google Scholar</a>
-      <a href="https://orcid.org/0000-0002-9667-2818" class="fl" target="_blank" translate="no">🔗 ORCID</a>
-      <a href="https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2022146147" class="fl" target="_blank">💡 Patent</a>
-    </div>
-    <div class="copy" translate="no">Scopus ID: 57205765373 · ORCID: 0000-0002-9667-2818</div>
-  </div>
-</footer>
-
-<!-- en-only -->
-<!-- FORMAL CV: plain, paragraph-style version of the same content. Hidden on screen; printed via "Formal PDF". -->
-<div id="formal-cv" aria-hidden="true">
-  <div class="f-head">
-    <div class="f-name" translate="no">Bryan Saldivar, PhD</div>
-    <div class="f-role">AI Engineer · Lead Data Scientist · AI/ML Researcher and Educator</div>
-    <div class="f-contact" translate="no">bsaldivar.emc2@gmail.com · linkedin.com/in/bsaldivar · github.com/bsaldivaremc2 · bsaldivaremc2.github.io/CV<br>ORCID: 0000-0002-9667-2818 · Scopus ID: 57205765373</div>
-  </div>
-
-  <h2>Professional Summary</h2>
-  <p>AI engineer, data scientist and researcher with 15 years of professional experience spanning AI/ML research, software engineering, education and IT infrastructure. I currently work as an AI Engineer at a company under a non-disclosure agreement, where I build AI agents using the Model Context Protocol (MCP), and as Lead Data Scientist at Cyberette, where I lead the development of a multi-modal AI explainability platform for image, audio and video, comprising more than 30 microservices on Azure App Service. From July 2023 to August 2026 I was a Postdoctoral Researcher at IRB Barcelona, developing generative AI for drug discovery (dual target inhibitors) with latent diffusion models, variational autoencoders and Transformers on HPC clusters.</p>
-  <p>As an independent AI/ML consultant, I have delivered projects in breast cancer diagnosis from time-series sensor data, pregnancy prediction from microscopic saliva images, and company growth prediction from banking data, the latter earning 3rd place out of 730 participants in the BBVA Datachallenge 2022. Earlier research positions at Universitat Rovira i Virgili and Universidad Peruana Cayetano Heredia produced work on SARS-CoV-2 mutation prediction, non-invasive anemia diagnosis, heartbeat detection from infrared video and stomata classification for drought-resistance studies, resulting in four peer-reviewed publications and a WIPO patent.</p>
-  <p>I have also taught AI/ML, generative AI, prompt engineering, automation and Power BI to medical professionals, freelancers and SME owners at Metodogrupo, Ironhack and Universidad Peruana Cayetano Heredia. My earlier career includes four years in network administration, Citrix virtualization and SQL Server administration. I was awarded a Marie Curie PhD fellowship (Universitat Rovira i Virgili, Spain) and a CONCYTEC scholarship for my Master's degree (Peru).</p>
-
-  <h2>Professional Experience</h2>
-  <div class="f-entry">
-    <div class="f-line"><span>AI Engineer</span><span>09/2026 – Present</span></div>
-    <div class="f-sub">Confidential employer (under NDA)</div>
-    <p>Applied AI engineering under a non-disclosure agreement, so the employer and product details cannot be shared publicly. My work focuses on the development of AI agents that use the Model Context Protocol (MCP) for tool-augmented LLM workflows, using Python, Git, Docker containers and HPC resources.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Lead Data Scientist</span><span>04/2026 – Present</span></div>
-    <div class="f-sub">Cyberette</div>
-    <p>I set the technical direction of the company's AI/ML roadmap to advance its product and service offering, working closely with stakeholders and cross-functional teams to align priorities. I built a modular, multi-modal AI explainability platform covering image, audio and video, consisting of more than 30 microservices deployed on Azure App Service. The platform is organised as pip-installable Python packages exposed through FastAPI REST APIs and deployed with Azure ACR Tasks, Key Vault secrets and managed identities, and is covered by more than 600 unit and integration tests.</p>
-    <p>For images, the platform provides the Cyberette Explainability Pipeline v3, including deepfake detection, face detection and attribute analysis (InsightFace), person detection (RT-DETR and GroundingDINO) and object detection (YOLO11). For audio, it provides speech-to-text (faster-whisper), audio scene captioning (CoNeTTE, PANNs CNN14 and wav2vec2-SER) and fake audio detection in 128 languages (AASIST and XLS-R). For video, it provides temporal object tracking with automatically generated narratives (YOLO11, ByteTrack and Gemini), and I am developing a fake video detection model.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Postdoctoral Researcher</span><span>07/2023 – 08/2026</span></div>
-    <div class="f-sub">IRB Barcelona – Institute for Research in Biomedicine, Barcelona, Spain</div>
-    <p>I developed generative AI for drug discovery, generating new molecules (in text representation) designed to bind to two or more protein targets (dual target inhibitors). The work used PyTorch, latent diffusion models, autoencoders, GANs, Transformers and contrastive learning, trained on HPC clusters with Singularity containers.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Lead Teacher, AI/ML</span><span>03/2026 – 05/2026</span></div>
-    <div class="f-sub">Metodogrupo</div>
-    <p>I taught classification, regression, model evaluation, hyperparameter tuning, AutoML, interpretability and explainability, dimensionality reduction, outlier detection and ML pipelines, using tools such as Scikit-learn, MLflow, MLjar and AutoGluon.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>AI/ML Consultant</span><span>02/2025 – Present</span></div>
-    <div class="f-sub">Freelance</div>
-    <p>I deliver applied machine learning projects for clients, including breast cancer prediction from multi-sensor time series (evolutionary algorithms, XGBoost and repeated cross-validation) and pregnancy prediction from saliva microscopy images (CNNs trained on GCP Vertex AI and served as a Cloud Run API with FastAPI and Docker).</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Lead Teacher, AI and Automation</span><span>09/2025 – 12/2025</span></div>
-    <div class="f-sub">Ironhack</div>
-    <p>I taught prompt engineering, Power BI and chatbot development for WhatsApp, Telegram and the web to freelancers and SME owners, using make.com, the OpenAI API and LLM tool calling.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Lead Teacher, AI/ML for Healthcare</span><span>01/2025 – 04/2025</span></div>
-    <div class="f-sub">Universidad Peruana Cayetano Heredia (UPCH), Lima, Peru</div>
-    <p>I taught deep learning and computer vision to medical professionals, using ChatGPT, Gemini and Claude as coding assistants.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Research Fellow (PhD)</span><span>02/2019 – 05/2022</span></div>
-    <div class="f-sub">Universitat Rovira i Virgili, Tarragona, Spain</div>
-    <p>I applied machine learning to genomic and omic data and co-authored a paper on SARS-CoV-2 mutation prediction. I also built a face recognition web application for the European Researchers' Night. As a Pi School (Italy) fellow, I developed heartbeat detection from single-channel infrared baby monitor video for a startup. Tools included CNNs, GANs, TensorFlow and Keras.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Research Assistant</span><span>09/2017 – 10/2018</span></div>
-    <div class="f-sub">Universidad Peruana Cayetano Heredia, Lima, Peru</div>
-    <p>I developed computer vision systems for anemia and tuberculosis diagnosis and for stomata classification from microscope images, using CNNs, segmentation and object detection with TensorFlow. This work was presented at Innovation Week Peru 2018.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Innovation Consultant</span><span>04/2016 – 09/2017</span></div>
-    <div class="f-sub">Freelance, Lima, Peru</div>
-    <p>I carried out patent analysis (including NLP-based analysis), formulated R&amp;D projects for government grants, developed prototypes such as a water-from-air device and a nut milk machine, and prepared technology watch reports for industry.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Virtualization Engineer</span><span>01/2012 – 02/2014</span></div>
-    <div class="f-sub">Netcare SAC, Lima, Peru</div>
-    <p>I implemented and supported Citrix solutions (XenApp, XenServer), Netscaler load balancers, Bluecat DNS/DHCP/IPAM and digital certificates.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Network Administrator / Technical Support</span><span>06/2010 – 04/2011</span></div>
-    <div class="f-sub">Sistemas UNI, Lima, Peru</div>
-    <p>I provided helpdesk support and handled network administration, SQL Server database administration and website management.</p>
-  </div>
-
-  <h2>Education</h2>
-  <div class="f-entry">
-    <div class="f-line"><span>PhD in Nutrigenomics</span><span>02/2019 – 05/2024</span></div>
-    <div class="f-sub">Universitat Rovira i Virgili, Tarragona, Spain</div>
-    <p>Marie Curie Scholarship (Martí Franquès Cofund Programme, 2018MFP-COFUND). Thesis on SARS-CoV-2 mutation prediction with deep learning. I attended summer schools at the University of Oxford, ETH Zürich and AI Singapore, and completed the Pi School (Italy) AI fellowship.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Master in Public Policy in Science and Technology</span><span>04/2014 – 04/2016</span></div>
-    <div class="f-sub">Universidad Peruana Cayetano Heredia, Lima, Peru · CGPA 3.46/4.00</div>
-    <p>CONCYTEC Scholarship. Thesis on patent and export analysis for Peru's development, using NLP, data mining, web scraping and regression.</p>
-  </div>
-  <div class="f-entry">
-    <div class="f-line"><span>Bachelor in Telecommunications Engineering</span><span>04/2007 – 04/2012</span></div>
-    <div class="f-sub">Universidad Tecnológica del Perú, Lima, Peru · CGPA 3.4/4.00</div>
-    <p>Graduated 2nd in class. Final project on VoIP route optimization using genetic algorithms, MySQL, PHP and the Java SDK.</p>
-  </div>
-
-  <h2>Skills</h2>
-  <p><strong>Generative AI and deep learning:</strong> latent diffusion and diffusion models, autoencoders, VAE/hVAE, GANs, Transformers (GPT-2) and contrastive learning, using PyTorch, TensorFlow, Keras, Hugging Face, Ollama and LVMs.</p>
-  <p><strong>AI agents and RAG:</strong> LLM-based AI agents with LangChain and LangGraph, RAG with FAISS and chunking strategies, tool calling and MCP, the OpenAI, Gemini and OpenRouter APIs, Claude Code, and chatbots for WhatsApp, Telegram and the web built with make.com.</p>
-  <p><strong>Computer vision and explainability:</strong> CNNs, image classification, segmentation, object detection and tracking, transfer learning, OpenCV, InsightFace, FaceNet, YOLO11, RT-DETR, GroundingDINO, ByteTrack and DINOv2, together with SHAP, Grad-CAM and saliency maps for explainability.</p>
-  <p><strong>Machine learning and AutoML:</strong> Scikit-learn, XGBoost, Random Forest, SVM, MLjar, AutoGluon, TPOT, TabPFN and MLflow; feature engineering, dimensionality reduction (PCA) and evolutionary algorithms.</p>
-  <p><strong>NLP and text analytics:</strong> embeddings and cosine similarity, text mining, clustering, summarization, web scraping, patent analysis and prompt engineering (Chain of Thought, few-shot).</p>
-  <p><strong>Audio and media AI:</strong> speech-to-text (faster-whisper), audio captioning (CoNeTTE, PANNs CNN14), speech emotion recognition (wav2vec2-SER), sound event detection, fake audio and deepfake detection (AASIST, XLS-R) and ffmpeg.</p>
-  <p><strong>Cloud, DevOps and tools:</strong> Python, Git, FastAPI, Docker and containers; Azure App Service, Azure ACR Tasks and Azure Key Vault; GCP Vertex AI and Cloud Run; HPC with Singularity, Linux/Bash and SQL; GitHub Copilot, Power BI, Pandas, NumPy, Matplotlib and Seaborn.</p>
-
-  <h2>Selected Projects</h2>
-  <p><strong>Multi-Modal AI Explainability Platform (Cyberette):</strong> more than 30 microservices on Azure App Service for image, audio and video analysis, including face, person and object detection, speech-to-text, scene captioning, fake audio detection in 128 languages and temporal video tracking with Gemini-generated narratives, covered by more than 600 tests.</p>
-  <p><strong>Dual Target Inhibitor Generation:</strong> generative AI (latent diffusion, VAE, GPT-2) to design novel molecules that bind to two or more protein targets.</p>
-  <p><strong>Breast Cancer Diagnosis from Time Series:</strong> evolutionary algorithms and XGBoost for feature engineering to predict breast cancer from multi-sensor time series, benchmarked with AutoGluon, TPOT and TabPFN.</p>
-  <p><strong>Company Growth Prediction:</strong> analysis of banking transactions with AutoML and SHAP to predict SME growth; 3rd place out of 730 in the BBVA Datachallenge 2022.</p>
-  <p><strong>SARS-CoV-2 Mutation Prediction:</strong> CNN and MLP models on RNA sequences and secondary structure to predict recurrent COVID-19 mutations, interpreted with SHAP and saliency maps.</p>
-  <p><strong>Other projects:</strong> heartbeat detection from infrared baby monitor video (feature engineering and Random Forest); a "Which Scientist Are You?" face recognition web app (FaceNet embeddings); phone-based anemia diagnosis from the conjunctiva (published 2019); water quality prediction from microscope images (CNNs); saliva-based pregnancy detection deployed on GCP Cloud Run; NLP summarization, clustering and trend prediction on thousands of patents for a coffee cooperative; stomata location in coffee leaf images to predict drought resistance; and a VoIP call re-routing optimizer based on genetic algorithms.</p>
-
-  <h2>Publications</h2>
-  <p class="f-pub">Saldivar-Espinoza, B.; Macip, G.; Garcia-Segura, P.; Mestres-Truyol, J.; Puigbò, P.; Cereto-Massagué, A.; Pujadas, G.; Garcia-Vallve, S. (2022). Prediction of Recurrent Mutations in SARS-CoV-2 Using Artificial Neural Networks. <em>International Journal of Molecular Sciences</em>, 23, 14683. DOI: 10.3390/ijms232314683</p>
-  <p class="f-pub">Saldivar-Espinoza, B.; Núñez-Fernández, D.; Porras-Barrientos, F.; Alva-Mantari, A.; Leslie, L. S.; Zimic, M. (2019). Portable System for the Prediction of Anemia Based on the Ocular Conjunctiva Using Artificial Intelligence. <em>arXiv preprint</em> arXiv:1910.12399.</p>
-  <p class="f-pub">Delgado-Rivera, G.; Roman-Gonzalez, A.; Alva, A.; Saldivar-Espinoza, B.; Zimic, M.; Barrientos-Porras, F.; Salguedo-Bohorquez, M. (2018). Method for the Automatic Segmentation of the Palpebral Conjunctiva Using Image Processing. Conference paper, pp. 1–4. DOI: 10.1109/ICA-ACCA.2018.8609744</p>
-  <p class="f-pub">Alva, A.; Zarate Segura, G.; Saldivar-Espinoza, B.; Sotomayor Beltran, C.; Roman-Gonzalez, A. (2018). Descriptive Study of the Ionosphere Charge Variation as a Preamble of Worldwide Earthquakes During 2016. Conference paper, pp. 1–4. DOI: 10.1109/SHIRCON.2018.8593184</p>
-
-  <h2>Patent</h2>
-  <p>Machine for the preparation of beverages based on nuts and the like. WIPO publication WO2022146147.</p>
-
-  <h2>Awards and Honors</h2>
-  <p>3rd place out of 730 participants in the BBVA Datachallenge 2022 for predicting company growth from banking data. Marie Curie Predoctoral Fellowship, Martí Franquès Cofund Programme (2018MFP-COFUND), for doctoral studies at Universitat Rovira i Virgili, Spain. Full two-month scholarship for the Pi School of AI (Italy), working on AI projects for real clients. Finalist in the AgTech ICA-Peru 2018 agriculture innovation contest with "ML for drought-resistant cocoa selection". CONCYTEC government scholarship for a Master's degree in Science and Technology, Peru. Graduated 2nd in class in Telecommunications Engineering and ranked first in the 10th semester.</p>
-
-  <h2>Conferences and Presentations</h2>
-  <p>Poster at AI in Drug Discovery and Biomedicine (2025): "Generating Novel Chemical Entities using Latent Diffusion and Hierarchical Variational Autoencoders for Target Specific Binding". Workshop at the European Researchers' Night, Tarragona 2019 (H2020-MSCA-NIGHT-2019), applying face recognition to show visitors which scientist they most resemble. Presentation at Concytec Innovation Week, Peru 2018, on non-invasive anemia diagnosis with a machine learning computer vision system. Presentation at the EPICAH Conference on advances in AI applied to non-invasive anemia diagnosis.</p>
-
-  <h2>Languages and International Experience</h2>
-  <p>Spanish (native) and English (fluent, TOEFL iBT 103/120). Professional and academic experience in 10 countries across four continents: Peru, Spain, Italy, the Netherlands, Poland, South Korea, the United States, Canada, Mexico and Ecuador.</p>
-</div>
-<script>
-// "Formal PDF": builds a real-text (selectable, searchable) PDF from #formal-cv with jsPDF
-// and downloads it directly as bsaldivar_cv_en_formal_<YYYYMMDD>.pdf - no print dialog.
-let jsPDFReady;
-function loadJsPDF() {
-  return jsPDFReady || (jsPDFReady = new Promise((resolve, reject) => {
-    const s = document.createElement('script');
-    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
-    s.onload = () => resolve(window.jspdf.jsPDF);
-    s.onerror = () => { jsPDFReady = null; reject(new Error('jsPDF could not be loaded')); };
-    document.head.appendChild(s);
-  }));
-}
-async function downloadFormalPDF(btn) {
-  const label = btn.textContent;
-  btn.disabled = true; btn.textContent = '… generating';
-  try {
-    const jsPDF = await loadJsPDF();
-    buildFormalPDF(jsPDF, document.getElementById('formal-cv')).save(cvFileName('formal') + '.pdf');
-  } catch (e) {
-    console.error(e);
-    alert('Sorry, the formal PDF could not be generated (are you offline?).');
-  } finally {
-    btn.disabled = false; btn.textContent = label;
-  }
-}
-
-function buildFormalPDF(jsPDF, root) {
-  const doc = new jsPDF({ unit: 'pt', format: 'a4' });
-  const W = doc.internal.pageSize.getWidth(), H = doc.internal.pageSize.getHeight();
-  const M = 50, BOTTOM = H - 46, CW = W - 2 * M, FONT = 'times', BODY = 10.5;
-  const lh = size => size * 1.3;
-  let y = M;  // top of the next line
-  const need = h => { if (y + h > BOTTOM) { doc.addPage(); y = M; } };
-  const font = (style, size) => { doc.setFont(FONT, style); doc.setFontSize(size); };
-  const width = (text, style, size) => { font(style, size); return doc.getTextWidth(text); };
-
-  // DOM node -> styled runs [{text, style}] / {br}
-  function runs(node, style = 'normal', out = []) {
-    node.childNodes.forEach(n => {
-      if (n.nodeType === 3) return out.push({ text: n.textContent, style });
-      if (n.nodeType !== 1) return;
-      if (n.nodeName === 'BR') return out.push({ br: true });
-      const bold = /^(STRONG|B)$/.test(n.nodeName) || style.includes('bold');
-      const ital = /^(EM|I)$/.test(n.nodeName) || style.includes('italic');
-      runs(n, bold && ital ? 'bolditalic' : bold ? 'bold' : ital ? 'italic' : 'normal', out);
-    });
-    return out;
-  }
-  // runs -> lines of words (a word = consecutive pieces with no space between them)
-  function layout(rs, size, first, rest) {
-    const words = [];
-    let cur = [];
-    const end = () => { if (cur.length) words.push(cur); cur = []; };
-    rs.forEach(r => {
-      if (r.br) { end(); words.push('BR'); return; }
-      r.text.replace(/\s+/g, ' ').split(/( )/).forEach(p => {
-        if (p === ' ') end(); else if (p) cur.push({ text: p, style: r.style });
-      });
-    });
-    end();
-    const lines = [];
-    let line = [], w = 0;
-    const space = width(' ', 'normal', size);
-    words.forEach(word => {
-      if (word === 'BR') { lines.push(line); line = []; w = 0; return; }
-      const ww = word.reduce((a, p) => a + width(p.text, p.style, size), 0);
-      const max = CW - (lines.length ? rest : first);
-      if (line.length && w + space + ww > max) { lines.push(line); line = []; w = 0; }
-      w += (line.length ? space : 0) + ww;
-      line.push(word);
-    });
-    if (line.length) lines.push(line);
-    return lines;
-  }
-  function drawLine(line, size, x, align) {
-    const pieces = [];  // merge into same-style text runs
-    line.forEach((word, i) => word.forEach((p, j) => {
-      const text = (i && !j ? ' ' : '') + p.text, last = pieces[pieces.length - 1];
-      if (last && last.style === p.style) last.text += text; else pieces.push({ text, style: p.style });
-    }));
-    const total = pieces.reduce((a, p) => a + width(p.text, p.style, size), 0);
-    if (align === 'center') x = M + (CW - total) / 2;
-    const base = y + size * 0.9;
-    pieces.forEach(p => { font(p.style, size); doc.text(p.text, x, base); x += doc.getTextWidth(p.text); });
-    y += lh(size);
-  }
-  function para(node, { size = BODY, style = 'normal', first = 0, rest = 0, align = 'left', after = 5 } = {}) {
-    layout(runs(node, style), size, first, rest).forEach((line, i) => {
-      need(lh(size));
-      drawLine(line, size, M + (i ? rest : first), align);
-    });
-    y += after;
-  }
-  const rule = (w, gap) => { doc.setLineWidth(w); doc.line(M, y, W - M, y); y += gap; };
-
-  for (const el of root.children) {
-    if (el.classList.contains('f-head')) {
-      para(el.querySelector('.f-name'), { size: 20, style: 'bold', align: 'center', after: 2 });
-      para(el.querySelector('.f-role'), { size: 11, style: 'italic', align: 'center', after: 3 });
-      para(el.querySelector('.f-contact'), { size: 9.5, align: 'center', after: 4 });
-      rule(1.5, 6);
-    } else if (el.tagName === 'H2') {
-      need(18 + lh(BODY) * 3);  // keep heading with the first lines below it
-      y += 8;
-      font('bold', 11.5);
-      doc.text(el.textContent.trim().toUpperCase(), M, y + 11.5 * 0.9, { charSpace: 0.8 });
-      y += lh(11.5) + 1;
-      rule(0.6, 6);
-    } else if (el.classList.contains('f-entry')) {
-      need(lh(BODY) * 5);  // title, organisation and first lines together
-      const [title, date] = el.querySelectorAll('.f-line span');
-      font('normal', BODY);
-      doc.text(date.textContent.trim(), W - M, y + BODY * 0.9, { align: 'right' });
-      para(title, { style: 'bold', after: 0 });
-      para(el.querySelector('.f-sub'), { style: 'italic', after: 1 });
-      el.querySelectorAll('p').forEach(p => para(p, { after: 4 }));
-      y += 3;
-    } else if (el.tagName === 'P') {
-      para(el, el.classList.contains('f-pub') ? { rest: 14 } : {});
-    }
-  }
-
-  const pages = doc.getNumberOfPages();
-  for (let i = 1; i <= pages; i++) {
-    doc.setPage(i);
-    font('normal', 8.5);
-    doc.text(`Bryan Saldivar, PhD - Curriculum Vitae - Page ${i} of ${pages}`, W / 2, H - 28, { align: 'center' });
-  }
-  doc.setProperties({ title: 'Bryan Saldivar, PhD - Curriculum Vitae', author: 'Bryan Saldivar', subject: 'Curriculum Vitae' });
-  return doc;
-}
-</script>
-<!-- /en-only -->
-
-<script>
-const obs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); });
-}, { threshold: 0.08 });
-document.querySelectorAll('.tl-card,.sg,.pc,.aw,.pub,.ci,.cc').forEach(el => {
-  el.classList.add('fi');
-  obs.observe(el);
-});
-const secs = document.querySelectorAll('section[id]');
-const nls = document.querySelectorAll('.nav-links a');
-window.addEventListener('scroll', () => {
-  let cur = '';
-  secs.forEach(s => { if (window.scrollY >= s.offsetTop - 80) cur = s.id; });
-  nls.forEach(l => {
-    l.classList.remove('active');
-    if (l.getAttribute('href') === '#' + cur) l.classList.add('active');
-  });
-}, { passive: true });
-// Browsers use the page title as the default "Save as PDF" file name:
-// bsaldivar_cv_<lang>_<YYYYMMDD>.pdf
-// (Chrome/Edge "Save as PDF" destination; "Microsoft Print to PDF" ignores it)
-const pageTitle = document.title;
-function cvFileName(suffix) {
-  const d = new Date(), p = n => String(n).padStart(2, '0');
-  return `bsaldivar_cv_${document.documentElement.lang}${suffix ? '_' + suffix : ''}_${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}`;
-}
-function pdfTitle() { document.title = cvFileName(); }
-function printCV() { pdfTitle(); window.print(); }
-window.addEventListener('beforeprint', pdfTitle);  // also covers Ctrl+P
-window.addEventListener('afterprint', () => { document.title = pageTitle; });
-// close the language menu when clicking elsewhere
-document.addEventListener('click', e => {
-  document.querySelectorAll('.lang-switch[open]').forEach(d => { if (!d.contains(e.target)) d.removeAttribute('open'); });
-});
-</script>
+  <script src="webgl-bg.js" defer></script>
+  <script src="animations.js" defer></script>
 </body>
 </html>
