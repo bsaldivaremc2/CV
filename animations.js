@@ -116,7 +116,7 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.01, rootMargin: '0px 0px 40px 0px' });
 
     document.querySelectorAll('[data-split-title], .reveal-up').forEach(function (el) {
       observer.observe(el);
@@ -403,7 +403,8 @@
     var ind = control.querySelector('.segmented-control__indicator');
     if (!active || !ind) return;
     ind.style.width = active.offsetWidth + 'px';
-    ind.style.transform = 'translateX(' + (active.offsetLeft - 4) + 'px)';
+    ind.style.height = active.offsetHeight + 'px';
+    ind.style.transform = 'translate(' + active.offsetLeft + 'px, ' + active.offsetTop + 'px)';
   }
 
   function initSegmentedControls() {
@@ -423,12 +424,18 @@
       positionIndicator(ctrl);
     });
 
-    window.addEventListener('resize', function () {
+    function repositionAll() {
       controls.forEach(positionIndicator);
+    }
+
+    window.addEventListener('resize', repositionAll);
+    window.addEventListener('orientationchange', function () {
+      setTimeout(repositionAll, 120);
     });
-    setTimeout(function () {
-      controls.forEach(positionIndicator);
-    }, 150);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(repositionAll);
+    }
+    setTimeout(repositionAll, 150);
   }
 
   /* ------------------------------------------------------------------------
@@ -614,7 +621,9 @@
         btn.textContent = h.name;
         btn.dataset.id = h.id;
         btn.addEventListener('mouseenter', function () { setActiveHub(h); });
-        btn.addEventListener('click', function () { setActiveHub(h); });
+        btn.addEventListener('click', function () {
+          setActiveHub(activeHub && activeHub.id === h.id ? null : h);
+        });
         btn.addEventListener('mouseleave', function () { setActiveHub(null); });
         chipsWrap.appendChild(btn);
       });
@@ -622,16 +631,20 @@
 
     var w = 0, h = 0, dpr = 1;
     function project(lon, lat) {
+      var isCompact = w < 460;
       var padX = w * 0.04;
-      var padTop = h * 0.16;
-      var padBot = h * 0.16;
+      var padTop = isCompact ? h * 0.08 : h * 0.16;
+      var padBot = isCompact ? h * 0.08 : h * 0.16;
       var x = padX + ((lon + 172) / 342) * (w - padX * 2);
       var y = padTop + ((76 - lat) / 136) * (h - padTop - padBot);
       return { x: x, y: y };
     }
 
     function resize() {
-      var rect = canvas.parentElement.getBoundingClientRect();
+      var rect = canvas.getBoundingClientRect();
+      if (rect.width < 1 || rect.height < 1) {
+        rect = canvas.parentElement.getBoundingClientRect();
+      }
       dpr = Math.min(window.devicePixelRatio || 1, 2);
       w = Math.max(1, rect.width);
       h = Math.max(1, rect.height);
@@ -652,9 +665,13 @@
       }
       if (!tooltip) return;
       if (hub) {
+        var stageW = canvas.parentElement ? canvas.parentElement.clientWidth : w;
         var pos = project(hub.lon, hub.lat);
-        tooltip.style.left = Math.max(115, Math.min(w - 115, pos.x)) + 'px';
-        tooltip.style.top = Math.max(90, pos.y - 8) + 'px';
+        var halfTip = Math.min(125, stageW * 0.44);
+        var tx = canvas.offsetLeft + pos.x;
+        var ty = canvas.offsetTop + pos.y;
+        tooltip.style.left = Math.max(halfTip, Math.min(stageW - halfTip, tx)) + 'px';
+        tooltip.style.top = Math.max(82, ty - 8) + 'px';
         tooltip.innerHTML = '<div class="map-tooltip__country">' + hub.name + '</div><div>' + hub.info + '</div>';
         tooltip.classList.add('is-visible');
       } else {
@@ -955,16 +972,21 @@
     window.addEventListener('resize', resize);
     resize();
 
-    canvas.addEventListener('pointermove', function (e) {
+    function updateHoverFromPointer(e) {
       var rect = canvas.getBoundingClientRect();
       var mx = e.clientX - rect.left;
-      var padL = 42, padR = 24;
+      var isNarrow = w < 440;
+      var padL = isNarrow ? 30 : 42;
+      var padR = isNarrow ? 14 : 24;
       var data = chartData[mode];
       var n = data.labels.length;
       var ratio = Math.max(0, Math.min(1, (mx - padL) / Math.max(1, w - padL - padR)));
       hoverIdx = Math.round(ratio * (n - 1));
       updateReadout();
-    });
+    }
+
+    canvas.addEventListener('pointermove', updateHoverFromPointer);
+    canvas.addEventListener('pointerdown', updateHoverFromPointer);
 
     canvas.addEventListener('pointerleave', function () {
       hoverIdx = -1;
@@ -995,7 +1017,7 @@
     }, { threshold: 0.15 });
     io.observe(canvas);
 
-    function drawSpline(pts, color, fillAlpha) {
+    function drawSpline(pts, color, fillAlpha, baseY) {
       if (pts.length < 2) return;
       ctx.beginPath();
       ctx.moveTo(pts[0].x, pts[0].y);
@@ -1012,10 +1034,10 @@
       ctx.stroke();
 
       if (fillAlpha > 0) {
-        ctx.lineTo(last.x, h - 34);
-        ctx.lineTo(pts[0].x, h - 34);
+        ctx.lineTo(last.x, baseY);
+        ctx.lineTo(pts[0].x, baseY);
         ctx.closePath();
-        var grad = ctx.createLinearGradient(0, 20, 0, h - 34);
+        var grad = ctx.createLinearGradient(0, 20, 0, baseY);
         grad.addColorStop(0, color + '36');
         grad.addColorStop(1, color + '00');
         ctx.fillStyle = grad;
@@ -1030,14 +1052,18 @@
         var t = now * 0.002;
 
         ctx.clearRect(0, 0, w, h);
-        var padL = 42, padR = 24, padT = 26, padB = 34;
+        var isNarrow = w < 440;
+        var padL = isNarrow ? 30 : 42;
+        var padR = isNarrow ? 14 : 24;
+        var padT = 22;
+        var padB = isNarrow ? 48 : 34;
         var plotW = w - padL - padR;
         var plotH = h - padT - padB;
         var data = chartData[mode];
         var n = data.labels.length;
 
         // Gridlines
-        ctx.font = '10px "Helvetica Neue", Helvetica, Arial, sans-serif';
+        ctx.font = (isNarrow ? '9px' : '10px') + ' "Helvetica Neue", Helvetica, Arial, sans-serif';
         ctx.fillStyle = 'rgb(255, 255, 255)';
         for (var g = 0; g <= 4; g++) {
           var gy = padT + (plotH * g) / 4;
@@ -1047,15 +1073,24 @@
           ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
           ctx.lineWidth = 1;
           ctx.stroke();
-          ctx.fillText((100 - g * 25) + '', 10, gy + 3);
+          ctx.fillText((100 - g * 25) + '', isNarrow ? 4 : 10, gy + 3);
         }
 
         // X Labels
         for (var i = 0; i < n; i++) {
           var lx = padL + (plotW * i) / (n - 1);
           ctx.fillStyle = i === hoverIdx ? '#54f0cc' : 'rgb(255, 255, 255)';
-          ctx.textAlign = 'center';
-          ctx.fillText(data.labels[i], lx, h - 12);
+          if (isNarrow) {
+            ctx.save();
+            ctx.translate(lx, h - padB + 14);
+            ctx.rotate(-0.48);
+            ctx.textAlign = 'right';
+            ctx.fillText(data.labels[i], 0, 0);
+            ctx.restore();
+          } else {
+            ctx.textAlign = 'center';
+            ctx.fillText(data.labels[i], lx, h - 12);
+          }
         }
         ctx.textAlign = 'left';
 
@@ -1068,7 +1103,7 @@
             var y = padT + plotH * (1 - Math.min(100, Math.max(0, v)) / 100);
             return { x: x, y: y };
           });
-          drawSpline(pts, sr.color, sIdx === 2 ? 0.25 : 0);
+          drawSpline(pts, sr.color, sIdx === 2 ? 0.25 : 0, h - padB);
 
           // Points
           pts.forEach(function (p, i) {

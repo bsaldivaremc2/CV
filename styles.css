@@ -552,7 +552,44 @@ body.is-hero-holding [data-hold-hide] {
 
 .hero-hold-word:nth-child(1) { text-align: left; }
 .hero-hold-word:nth-child(2) { text-align: center; color: var(--color-aqua-500); }
-.hero-hold-word:nth-child(3) { text-align: right; }
+.hero-hold-word:nth-child(3) { text-align: center; }
+
+.hero-hold-word--fullscreen {
+  position: fixed;
+  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.04em;
+  padding: clamp(20px, 4vh, 56px) clamp(16px, 3vw, 48px);
+  font-size: clamp(3.2rem, min(18vw, 25.5vh), 18rem);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: var(--color-ink);
+  overflow: hidden;
+}
+
+.hero-hold-line {
+  width: 100%;
+  overflow: hidden;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+
+.hero-hold-word--fullscreen .hero-hold-line:nth-child(2) > span {
+  transition-delay: 55ms;
+}
+
+.hero-hold-word--fullscreen .hero-hold-line:nth-child(3) > span {
+  transition-delay: 110ms;
+}
 
 .hero-hold-word span {
   display: inline-block;
@@ -915,6 +952,14 @@ body.is-hero-holding .hero-cursor__bar {
   align-items: start;
 }
 
+.feature-sticky,
+.feature-stack,
+.feature-card,
+.feature-stage {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .feature-sticky {
   position: sticky;
   top: 98px;
@@ -1047,12 +1092,13 @@ body.is-hero-holding .hero-cursor__bar {
 .segmented-control__indicator,
 .segmented-control--light .segmented-control__indicator {
   position: absolute;
-  top: 3px;
-  left: 3px;
-  height: calc(100% - 6px);
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
   border-radius: 3px;
   background: var(--color-aqua-500);
-  transition: transform 0.32s var(--ease), width 0.32s var(--ease);
+  transition: transform 0.32s var(--ease), width 0.32s var(--ease), height 0.32s var(--ease);
   z-index: 0;
 }
 
@@ -1344,6 +1390,7 @@ body.is-hero-holding .hero-cursor__bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
   padding: 10px 14px;
   background: rgba(0, 0, 0, 0.55);
   border-bottom: 1px solid var(--line-dark);
@@ -1352,6 +1399,7 @@ body.is-hero-holding .hero-cursor__bar {
 .terminal-dots {
   display: flex;
   gap: 6px;
+  flex-shrink: 0;
 }
 
 .terminal-dots span {
@@ -1365,9 +1413,16 @@ body.is-hero-holding .hero-cursor__bar {
   font-family: var(--font-code);
   font-size: 11px;
   color: var(--color-ink-muted);
+  min-width: 0;
+  flex: 1;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .terminal-replay {
+  flex-shrink: 0;
   font-size: 10px;
   font-weight: 600;
   text-transform: uppercase;
@@ -1401,6 +1456,7 @@ body.is-hero-holding .hero-cursor__bar {
   transition: opacity 0.2s var(--ease), transform 0.2s var(--ease);
   white-space: pre-wrap;
   word-break: break-word;
+  overflow-wrap: anywhere;
 }
 
 .term-line.is-shown {
@@ -2331,7 +2387,7 @@ body.is-hero-holding .hero-cursor__bar {
   .feature-cards-layout,
   .section-header-split,
   .footer-top {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .feature-sticky {
     position: static;
@@ -2341,11 +2397,34 @@ body.is-hero-holding .hero-cursor__bar {
   }
 }
 
+@media (max-width: 768px) {
+  .projects-header {
+    align-items: stretch;
+    gap: 18px;
+  }
+  #projects-segment {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    overflow: visible;
+    gap: 3px;
+  }
+  #projects-segment .segmented-control__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
+    padding: 9px 10px;
+  }
+}
+
 @media (max-width: 640px) {
   .credentials-grid,
   .projects-grid,
   .footer-cols {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .hero-hold-pill {
     display: none;
@@ -2354,6 +2433,148 @@ body.is-hero-holding .hero-cursor__bar {
     font-size: 10.5px;
     flex-wrap: wrap;
     gap: 6px;
+  }
+
+  /* Responsive .feature-cards-layout & all 4 interactive stages */
+  .feature-cards-layout {
+    gap: 24px;
+  }
+  .feature-sticky {
+    padding: 18px;
+    gap: 14px;
+  }
+  .feature-nav-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 14px;
+  }
+  .feature-nav-item {
+    padding: 11px 2px;
+    font-size: 11px;
+    gap: 6px;
+  }
+  .feature-stack {
+    gap: 32px;
+  }
+  .feature-stage {
+    min-height: auto;
+  }
+  .feature-card__meta {
+    padding: 16px 18px;
+  }
+
+  /* Responsive segmented controls inside feature cards (show all options at once) */
+  .feature-stage .segmented-control {
+    display: grid;
+    width: 100%;
+    overflow: visible;
+    gap: 3px;
+  }
+  #range-segment {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #terminal-segment,
+  #chart-segment {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .feature-stage .segmented-control__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
+    padding: 8px 6px;
+    font-size: 10px;
+    letter-spacing: 0.04em;
+  }
+
+  /* Card 1: Range bars */
+  .range-stage {
+    padding: 16px;
+    gap: 16px;
+  }
+  .range-row {
+    padding: 12px 14px;
+  }
+  .range-row__header {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+  .range-row__sub {
+    display: block;
+    margin-left: 0;
+    margin-top: 2px;
+  }
+
+  /* Card 2: World map — stack badges, map canvas, and country chips with zero overlap */
+  .map-stage {
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: auto;
+    min-height: auto;
+    padding: 14px;
+    gap: 12px;
+  }
+  .map-stage__badges {
+    position: static;
+    justify-content: flex-start;
+  }
+  #world-map-canvas {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 220px;
+  }
+  .map-legend {
+    position: static;
+    gap: 5px;
+  }
+  .map-country-chip {
+    font-size: 9.5px;
+    padding: 4px 7px;
+  }
+  .map-tooltip {
+    max-width: calc(100% - 24px);
+  }
+
+  /* Card 3: Terminal */
+  .terminal-stage {
+    padding: 16px;
+    min-height: auto;
+    gap: 12px;
+  }
+  .terminal-window__bar {
+    padding: 8px 10px;
+  }
+  .terminal-body {
+    padding: 12px;
+    font-size: 10.8px;
+    line-height: 1.5;
+    min-height: 230px;
+  }
+
+  /* Card 4: Telemetry chart */
+  .chart-stage {
+    padding: 16px;
+    min-height: auto;
+    gap: 12px;
+  }
+  .chart-canvas-box {
+    min-height: 240px;
+  }
+  .chart-readout {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  /* Prevent skill search & cards from overflowing narrow phones */
+  .skill-search {
+    min-width: 0;
+    width: 100%;
+  }
+  .skills-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
