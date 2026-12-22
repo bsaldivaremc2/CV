@@ -14,10 +14,10 @@
   --surface-glass-3: rgba(7, 8, 13, 0.74);
   --surface-glass-hover: rgba(12, 14, 22, 0.78);
 
-  /* Crisp Light Ink on Black Transparency */
-  --color-ink: #f1efe9;
-  --color-ink-muted: rgba(241, 239, 233, 0.72);
-  --color-ink-subtle: rgba(241, 239, 233, 0.52);
+  /* Pure Opaque White Ink on Black Transparency */
+  --color-ink: rgb(255, 255, 255);
+  --color-ink-muted: rgb(255, 255, 255);
+  --color-ink-subtle: rgb(255, 255, 255);
 
   /* Signal Aquamarine Accent */
   --color-aqua-300: #9efae3;
@@ -212,7 +212,7 @@ img, svg, canvas {
   justify-content: space-between;
   gap: 16px;
   border-radius: var(--radius-md);
-  background: rgba(5, 6, 9, 0.64);
+  /*background: rgba(5, 6, 9, 0.64);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -248,7 +248,7 @@ img, svg, canvas {
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  opacity: 0.65;
+  opacity: 1;
   padding-left: 8px;
   border-left: 1px solid var(--line-dark-strong);
 }
@@ -267,7 +267,7 @@ img, svg, canvas {
   padding: 7px 12px;
   border-radius: var(--radius-sm);
   font-size: 11.5px;
-  font-weight: 500;
+  font-weight: bold;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--color-ink-muted);
@@ -699,7 +699,7 @@ body.is-hero-holding .hero-cursor__bar {
   margin-top: 44px;
   padding: 20px 24px;
   border-radius: var(--radius-md);
-  background: var(--surface-glass-1);
+  /*background: var(--surface-glass-1);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -832,7 +832,7 @@ body.is-hero-holding .hero-cursor__bar {
   gap: 10px;
   padding: 11px 18px;
   border-radius: var(--radius-sm);
-  background: var(--surface-glass-2);
+  background: rgb(0,0,0);/*background: var(--surface-glass-2);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -872,7 +872,7 @@ body.is-hero-holding .hero-cursor__bar {
   margin-block: clamp(24px, 4vw, 48px) clamp(48px, 6vw, 80px);
   background: var(--surface-glass-2);
   border: 1px solid var(--line-dark);
-  backdrop-filter: blur(14px);
+  backdrop-filter: blur(99px);
   -webkit-backdrop-filter: blur(14px);
 }
 
@@ -920,7 +920,8 @@ body.is-hero-holding .hero-cursor__bar {
   top: 98px;
   padding: 26px;
   border-radius: var(--radius-md);
-  background: var(--surface-glass-2);
+  /*background: var(--surface-glass-2);*/
+  font-weight: bold;
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -1007,7 +1008,7 @@ body.is-hero-holding .hero-cursor__bar {
 .feature-card__meta {
   padding: 20px 24px;
   border-radius: var(--radius-md);
-  background: var(--surface-glass-2);
+  background: rgba(0,0,0,0.9); /*background: var(--surface-glass-2);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -1018,7 +1019,7 @@ body.is-hero-holding .hero-cursor__bar {
 
 .feature-card__title {
   font-size: clamp(1.3rem, 2.1vw, 1.75rem);
-  font-weight: 500;
+  font-weight: bold;
   letter-spacing: -0.03em;
   color: var(--color-ink);
 }
@@ -1079,7 +1080,7 @@ body.is-hero-holding .hero-cursor__bar {
    CARD 1: RANGE COMPARISON CHART (Black Transparent Glass)
    ========================================================================== */
 .range-stage {
-  background: var(--surface-glass-2);
+  /*background: var(--surface-glass-2);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -1297,7 +1298,7 @@ body.is-hero-holding .hero-cursor__bar {
    CARD 3: TERMINAL (Black Transparent Glass)
    ========================================================================== */
 .terminal-stage {
-  background: var(--surface-glass-2);
+  /*background: var(--surface-glass-2);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -1421,7 +1422,7 @@ body.is-hero-holding .hero-cursor__bar {
 }
 
 .term-bar {
-  color: #cfd8ec;
+  color: var(--color-ink);
 }
 
 .term-cursor {
@@ -1438,7 +1439,7 @@ body.is-hero-holding .hero-cursor__bar {
    CARD 4: TELEMETRY CHART (Black Transparent Glass)
    ========================================================================== */
 .chart-stage {
-  background: var(--surface-glass-2);
+  /*background: var(--surface-glass-2);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -1538,10 +1539,10 @@ body.is-hero-holding .hero-cursor__bar {
   position: relative;
   border-radius: var(--radius-md);
   padding: 24px;
-  background: var(--surface-glass-2);
+  background: rgba(255,255,255,0.7); /*background: var(--surface-glass-2);*/ /*------------------------------------------------------------------------------------------*/
   border: 1px solid var(--line-dark);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  /*backdrop-filter: blur(18px);*/
+  /*-webkit-backdrop-filter: blur(18px);*/
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -1561,7 +1562,7 @@ body.is-hero-holding .hero-cursor__bar {
 
 .glass-card:hover {
   border-color: var(--line-dark-strong);
-  background: var(--surface-glass-hover);
+  background: rgba(255,255,255,1); /*background: var(--surface-glass-hover);*/
 }
 
 .glass-card:hover::after {
@@ -1572,20 +1573,21 @@ body.is-hero-holding .hero-cursor__bar {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: var(--color-aqua-500);
+  color: var(--color-aqua-600); /*color: var(--color-aqua-500);*/ /*------------------------------------------------------------------------------------------*/
 }
 
 .glass-card__title {
   font-size: 1.2rem;
-  font-weight: 500;
+  text-transform: uppercase;
+  font-weight: bold;
   letter-spacing: -0.025em;
-  color: var(--color-ink);
+  color: rgb(0,0,0); /*color: var(--color-ink);*/ /*------------------------------------------------------------------------------------------*/
 }
 
 .glass-card__text {
   font-size: 14px;
   line-height: 1.62;
-  color: var(--color-ink-muted);
+  color: rgb(0,0,0); /*color: var(--color-ink-muted);*/ /*------------------------------------------------------------------------------------------*/
 }
 
 .glass-card__footer {
@@ -1624,7 +1626,7 @@ body.is-hero-holding .hero-cursor__bar {
 .project-card {
   position: relative;
   border-radius: var(--radius-md);
-  background: var(--surface-glass-2);
+  background: rgb(0,0,0); /*EX: background: var(--surface-glass-2);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -1683,7 +1685,8 @@ body.is-hero-holding .hero-cursor__bar {
 
 .project-card__title {
   font-size: 1.15rem;
-  font-weight: 500;
+  font-weight: bold;
+  text-transform: uppercase;
   letter-spacing: -0.02em;
   line-height: 1.25;
   color: var(--color-ink);
@@ -1816,7 +1819,7 @@ body.is-hero-holding .hero-cursor__bar {
   flex-direction: column;
   justify-content: space-between;
   color: var(--color-ink);
-  background: rgba(5, 6, 9, 0.56);
+  background: var(--color-aqua-300);/*background: rgba(5, 6, 9, 0.56);*/
   border-bottom: 1px solid var(--line-dark);
   overflow: hidden;
 }
@@ -1855,14 +1858,15 @@ body.is-hero-holding .hero-cursor__bar {
 
 .career-tile__org {
   font-size: 1.3rem;
-  font-weight: 500;
+  font-weight: bold;
   letter-spacing: -0.025em;
-  color: var(--color-ink);
+  color: rgb(0,0,0); /*color: var(--color-ink);*/
 }
 
 .career-tile__loc {
   font-size: 11px;
-  color: var(--color-ink-subtle);
+  color: rgb(0,0,0); /*color: var(--color-ink-subtle);*/
+  font-weight: bold;
 }
 
 .career-tile__content {
@@ -1876,8 +1880,9 @@ body.is-hero-holding .hero-cursor__bar {
 .career-tile__role {
   font-size: 1.12rem;
   font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: -0.02em;
-  color: var(--color-ink);
+  color: var(--color-aqua-500);
 }
 
 .career-tile__text {
@@ -1905,7 +1910,7 @@ body.is-hero-holding .hero-cursor__bar {
 }
 
 .skills-panel {
-  background: var(--surface-glass-2);
+  /*background: var(--surface-glass-2);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -1936,6 +1941,7 @@ body.is-hero-holding .hero-cursor__bar {
 
 .skill-search::placeholder {
   color: var(--color-ink-subtle);
+  opacity: 1;
 }
 
 .skill-search:focus {
@@ -1966,7 +1972,7 @@ body.is-hero-holding .hero-cursor__bar {
 
 .skill-group__title {
   font-size: 11px;
-  font-weight: 700;
+  font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--color-ink);
@@ -1992,7 +1998,7 @@ body.is-hero-holding .hero-cursor__bar {
   font-size: 12px;
   padding: 4px 9px;
   border-radius: 3px;
-  background: rgba(5, 6, 9, 0.65);
+  background: rgba(5, 6, 9, 1);
   border: 1px solid var(--line-dark);
   color: var(--color-ink-muted);
   transition: background 0.18s, border-color 0.18s, color 0.18s;
@@ -2025,7 +2031,10 @@ body.is-hero-holding .hero-cursor__bar {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  filter: invert(1) hue-rotate(135deg);
+  animation: academic-card-animation ease-in-out infinite 2s alternate;
 }
+@keyframes academic-card-animation{ 100%{ filter: invert(1) hue-rotate(225deg); } }
 
 .col-span-5 { grid-column: span 5; }
 .col-span-7 { grid-column: span 7; }
@@ -2061,8 +2070,9 @@ body.is-hero-holding .hero-cursor__bar {
 .edu-item__degree {
   font-weight: 600;
   font-size: 0.98rem;
+  text-transform: uppercase;
   letter-spacing: -0.015em;
-  color: var(--color-ink);
+  color: var(--color-aqua-500);
 }
 
 .edu-item__date {
@@ -2151,7 +2161,7 @@ body.is-hero-holding .hero-cursor__bar {
 .footer-cta-card {
   padding: clamp(24px, 3vw, 34px);
   border-radius: var(--radius-md);
-  background: var(--surface-glass-2);
+  /*background: var(--surface-glass-2);*/
   border: 1px solid var(--line-dark);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);

@@ -747,7 +747,7 @@
 
           ctx.beginPath();
           ctx.arc(pt.x, pt.y, isAct ? 5.8 : (hb.primary ? 4.4 : 3.4), 0, Math.PI * 2);
-          ctx.fillStyle = (isAct || hb.primary) ? '#54f0cc' : '#f1efe9';
+          ctx.fillStyle = (isAct || hb.primary) ? '#54f0cc' : '#ffffff';
           ctx.fill();
 
           ctx.beginPath();
@@ -903,7 +903,7 @@
           'AI Engineer (MCP) · Lead DS (Cyberette)'
         ],
         s1: { name: 'Production AI', color: '#54f0cc', vals: [18, 28, 42, 58, 70, 82, 91, 99] },
-        s2: { name: 'Research & Bio', color: '#f1efe9', vals: [12, 22, 48, 68, 84, 92, 97, 94] },
+        s2: { name: 'Research & Bio', color: '#ffffff', vals: [12, 22, 48, 68, 84, 92, 97, 94] },
         s3: { name: 'Teaching & Lead', color: '#8a94b0', vals: [10, 18, 35, 45, 55, 68, 85, 96] }
       },
       domains: {
@@ -918,7 +918,7 @@
           'Azure App Service/ACR, GCP Vertex, Docker, Singularity'
         ],
         s1: { name: 'Peak Depth', color: '#54f0cc', vals: [96, 95, 97, 93, 94, 90, 95] },
-        s2: { name: 'Prod Deployed', color: '#f1efe9', vals: [88, 92, 95, 91, 90, 85, 94] },
+        s2: { name: 'Prod Deployed', color: '#ffffff', vals: [88, 92, 95, 91, 90, 85, 94] },
         s3: { name: 'Research Pub', color: '#8a94b0', vals: [95, 80, 92, 82, 86, 88, 84] }
       },
       pipeline: {
@@ -933,7 +933,7 @@
           '600+ tests verified · 30+ Azure App Service endpoints'
         ],
         s1: { name: 'P90 Confidence', color: '#54f0cc', vals: [99, 95, 92, 96, 93, 94, 99] },
-        s2: { name: 'P50 Fidelity', color: '#f1efe9', vals: [96, 91, 88, 92, 87, 90, 97] },
+        s2: { name: 'P50 Fidelity', color: '#ffffff', vals: [96, 91, 88, 92, 87, 90, 97] },
         s3: { name: 'Test Coverage', color: '#8a94b0', vals: [94, 89, 86, 90, 85, 88, 96] }
       }
     };
@@ -1038,7 +1038,7 @@
 
         // Gridlines
         ctx.font = '10px "Helvetica Neue", Helvetica, Arial, sans-serif';
-        ctx.fillStyle = 'rgba(241, 239, 233, 0.55)';
+        ctx.fillStyle = 'rgb(255, 255, 255)';
         for (var g = 0; g <= 4; g++) {
           var gy = padT + (plotH * g) / 4;
           ctx.beginPath();
@@ -1053,7 +1053,7 @@
         // X Labels
         for (var i = 0; i < n; i++) {
           var lx = padL + (plotW * i) / (n - 1);
-          ctx.fillStyle = i === hoverIdx ? '#54f0cc' : 'rgba(241, 239, 233, 0.65)';
+          ctx.fillStyle = i === hoverIdx ? '#54f0cc' : 'rgb(255, 255, 255)';
           ctx.textAlign = 'center';
           ctx.fillText(data.labels[i], lx, h - 12);
         }
@@ -1424,7 +1424,7 @@
         openModal(
           card.dataset.modalEyebrow,
           card.dataset.modalTitle,
-          '<p style="color:rgba(219,229,237,0.86);line-height:1.7;font-size:15px;">' + card.dataset.modalDesc + '</p>',
+          '<p style="color:rgb(255, 255, 255);line-height:1.7;font-size:15px;">' + card.dataset.modalDesc + '</p>',
           tags
         );
       });
