@@ -466,166 +466,285 @@
               <div class="segmented-control" id="projects-segment" role="tablist">
                 <span class="segmented-control__indicator"></span>
                 <button type="button" class="segmented-control__btn is-active" data-value="all">All Systems</button>
+                <button type="button" class="segmented-control__btn" data-value="bio">Bio &amp; Health</button>
                 <button type="button" class="segmented-control__btn" data-value="multimodal">Multi-Modal &amp; Agents</button>
-                <button type="button" class="segmented-control__btn" data-value="bio">GenAI &amp; Bio</button>
                 <button type="button" class="segmented-control__btn" data-value="applied">Applied ML</button>
               </div>
             </div>
 
             <div class="projects-grid reveal-up">
               <!-- Project 1 -->
-              <article class="project-card" data-category="multimodal"
-                data-modal-eyebrow="Cyberette · Production Platform"
-                data-modal-title="Multi-Modal AI Explainability Platform (Cyberette)"
-                data-modal-desc="Led the architecture and delivery of a modular multi-modal AI explainability platform comprising 30+ pip-installable Python microservices exposed as FastAPI REST APIs on Azure App Service (deployed via Azure ACR Tasks, Key Vault secrets, and managed identities) with 600+ unit and integration tests. Image: Cyberette Explainability Pipeline v3 with deepfake detection, InsightFace face detection &amp; attributes, RT-DETR &amp; GroundingDINO person detection, and YOLO11 object detection. Audio: faster-whisper speech-to-text, CoNeTTE / PANNs CNN14 / wav2vec2-SER scene captioning &amp; emotion recognition, and AASIST + XLS-R fake audio detection across 128 languages. Video: temporal object tracking with auto-generated narratives (YOLO11, ByteTrack, Gemini) plus ongoing fake video detection R&amp;D."
-                data-modal-tags="30+ Microservices|Azure App Service|FastAPI|YOLO11|InsightFace|RT-DETR|GroundingDINO|faster-whisper|AASIST 128-Lang|ByteTrack|Gemini|600+ Tests">
-                <div class="project-card__viz">
-                  <canvas class="project-viz-canvas" data-viz="multimodal"></canvas>
-                  <span class="project-card__badge">30+ Microservices · 128 Langs</span>
-                </div>
-                <div class="project-card__body">
-                  <h3 class="project-card__title">Multi-Modal AI Explainability Platform</h3>
-                  <p class="project-card__desc">
-                    Image, audio, and video forensics &amp; explainability on Azure App Service: deepfake detection in 128 languages,
-                    InsightFace, YOLO11, ByteTrack + Gemini video narratives, covered by 600+ tests.
-                  </p>
-                  <div class="project-card__tags">
-                    <span class="tag-chip">FastAPI</span>
-                    <span class="tag-chip">YOLO11</span>
-                    <span class="tag-chip">AASIST</span>
-                    <span class="tag-chip">Azure</span>
-                  </div>
-                  <span class="project-card__cta">Inspect Architecture &rarr;</span>
-                </div>
-              </article>
-
-              <!-- Project 2 -->
               <article class="project-card" data-category="bio"
-                data-modal-eyebrow="IRB Barcelona · Generative Drug Discovery"
-                data-modal-title="Dual Target Inhibitor Molecular Generation"
-                data-modal-desc="Developed generative AI models at IRB Barcelona to design novel chemical entities (text/molecular representations) engineered to bind simultaneously to two or more protein targets (dual target inhibitors). Combined PyTorch latent diffusion models, hierarchical variational autoencoders (hVAE/VAE), GANs, GPT-2 Transformers, and contrastive learning, trained at scale on HPC clusters inside Singularity containers. Presented as a poster at AI in Drug Discovery and Biomedicine (2025)."
-                data-modal-tags="Latent Diffusion|hVAE / VAE|GPT-2|Contrastive Learning|PyTorch|HPC Singularity|AIDD 2025 Poster">
+                data-modal-eyebrow="PhD Research · Universitat Rovira i Virgili"
+                data-modal-title="Recurrent Mutation Prediction in SARS-CoV-2"
+                data-modal-desc="Used machine learning and AI to predict recurrent mutations in SARS-CoV-2 (the virus behind COVID-19) — specifically mutations that arise independently and in parallel across lineages, reappearing again and again. Core doctoral research combining neural networks on viral genomic sequences and secondary structure with explainability to uncover recurring mutation hotspots."
+                data-modal-tags="PhD Research|SARS-CoV-2|Genomics|Deep Learning|SHAP &amp; Saliency|IJMS 2022">
                 <div class="project-card__viz">
-                  <canvas class="project-viz-canvas" data-viz="molecules"></canvas>
-                  <span class="project-card__badge">Latent Diffusion · HPC</span>
+                  <canvas class="project-viz-canvas" data-viz="sarscov2"></canvas>
+                  <span class="project-card__badge">PhD Research · Genomics</span>
                 </div>
                 <div class="project-card__body">
-                  <h3 class="project-card__title">Dual Target Inhibitor Generation</h3>
+                  <h3 class="project-card__title">Recurrent Mutation Prediction in SARS-CoV-2</h3>
                   <p class="project-card__desc">
-                    Latent diffusion, hierarchical VAEs, and GPT-2 Transformers designing novel molecules that bind two or more
-                    protein targets on IRB Barcelona HPC clusters.
+                    Predicted recurrent SARS-CoV-2 mutations that arise independently and in parallel across viral lineages using machine learning and AI.
                   </p>
                   <div class="project-card__tags">
-                    <span class="tag-chip">Latent Diffusion</span>
-                    <span class="tag-chip">hVAE</span>
-                    <span class="tag-chip">PyTorch</span>
-                    <span class="tag-chip">HPC</span>
+                    <span class="tag-chip">Genomics</span>
+                    <span class="tag-chip">Deep Learning</span>
+                    <span class="tag-chip">SARS-CoV-2</span>
+                    <span class="tag-chip">PhD</span>
                   </div>
                   <span class="project-card__cta">Inspect Research &rarr;</span>
                 </div>
               </article>
 
-              <!-- Project 3 -->
-              <article class="project-card" data-category="applied bio"
-                data-modal-eyebrow="Applied Healthcare ML · Consulting"
-                data-modal-title="Breast Cancer Diagnosis from Multi-Sensor Time Series"
-                data-modal-desc="Engineered a diagnostic machine learning pipeline predicting breast cancer from complex multi-sensor time-series data. Combined evolutionary algorithms for automated feature engineering with XGBoost and strict repeated cross-validation, rigorously benchmarked against leading tabular and AutoML frameworks including AutoGluon, TPOT, and TabPFN."
-                data-modal-tags="Evolutionary Algorithms|XGBoost|AutoGluon|TPOT|TabPFN|Repeated CV|Time Series">
+              <!-- Project 2 -->
+              <article class="project-card" data-category="bio multimodal"
+                data-modal-eyebrow="Research Assistant · Universidad Peruana Cayetano Heredia (Peru)"
+                data-modal-title="Portable Anemia Detection via Conjunctiva Imaging"
+                data-modal-desc="Built a portable AI and computer vision system that diagnoses anemia from a smartphone photo of the lower inner eyelid (the conjunctiva). The pipeline automatically locates the conjunctiva, segments the target area, and predicts anemia — enabling accessible, non-invasive screening."
+                data-modal-tags="Computer Vision|Segmentation|Mobile Health|UPCH Peru|arXiv 2019|IEEE ICA-ACCA">
                 <div class="project-card__viz">
-                  <canvas class="project-viz-canvas" data-viz="timeseries"></canvas>
-                  <span class="project-card__badge">Multi-Sensor Time Series</span>
+                  <canvas class="project-viz-canvas" data-viz="anemia"></canvas>
+                  <span class="project-card__badge">UPCH Peru · Mobile CV</span>
                 </div>
                 <div class="project-card__body">
-                  <h3 class="project-card__title">Breast Cancer Time-Series Diagnosis</h3>
+                  <h3 class="project-card__title">Portable Anemia Detection via Conjunctiva Imaging</h3>
                   <p class="project-card__desc">
-                    Evolutionary feature engineering and XGBoost on multi-sensor clinical time series, rigorously benchmarked
-                    with AutoGluon, TPOT, and TabPFN.
+                    Portable smartphone computer vision pipeline that locates and segments the lower inner eyelid (conjunctiva) to diagnose anemia non-invasively.
                   </p>
                   <div class="project-card__tags">
-                    <span class="tag-chip">XGBoost</span>
-                    <span class="tag-chip">AutoGluon</span>
-                    <span class="tag-chip">TabPFN</span>
-                    <span class="tag-chip">Evolutionary</span>
+                    <span class="tag-chip">Computer Vision</span>
+                    <span class="tag-chip">Segmentation</span>
+                    <span class="tag-chip">mHealth</span>
+                    <span class="tag-chip">UPCH</span>
                   </div>
                   <span class="project-card__cta">Inspect Pipeline &rarr;</span>
                 </div>
               </article>
 
-              <!-- Project 4 -->
-              <article class="project-card" data-category="applied"
-                data-modal-eyebrow="BBVA Datachallenge 2022 · 3rd Place / 730"
-                data-modal-title="SME Company Growth Prediction from Banking Data"
-                data-modal-desc="Earned 3rd place out of 730 participants in the BBVA Datachallenge 2022 by analyzing large-scale commercial banking transaction sequences to predict small and medium enterprise (SME) growth trajectories. Combined feature engineering, AutoML model ensembling, and SHAP explainability for actionable financial attribution."
-                data-modal-tags="3rd / 730 Participants|AutoML|SHAP Explainability|Banking Transactions|Feature Engineering">
+              <!-- Project 3 -->
+              <article class="project-card" data-category="bio"
+                data-modal-eyebrow="Research Collaboration (Canada) · Google Cloud"
+                data-modal-title="Microscope Saliva Analysis for Pregnancy Detection"
+                data-modal-desc="Developed a computer vision classification model for a researcher in Canada to detect pregnancy from microscopic images of saliva, identifying the distinct fern-like crystallization patterns present in pregnant women versus non-pregnant women, and deployed the full solution on Google Cloud."
+                data-modal-tags="Microscopy CV|Classification|Google Cloud|Vertex AI|Cloud Run|FastAPI">
                 <div class="project-card__viz">
-                  <canvas class="project-viz-canvas" data-viz="shap"></canvas>
-                  <span class="project-card__badge">3rd / 730 · BBVA 2022</span>
+                  <canvas class="project-viz-canvas" data-viz="saliva"></canvas>
+                  <span class="project-card__badge">Canada · Google Cloud</span>
                 </div>
                 <div class="project-card__body">
-                  <h3 class="project-card__title">Company Growth Prediction (BBVA)</h3>
+                  <h3 class="project-card__title">Microscope Saliva Analysis for Pregnancy Detection</h3>
                   <p class="project-card__desc">
-                    Banking transaction analytics with AutoML and SHAP interpretability to forecast SME growth — earning 3rd
-                    place out of 730 competitors in BBVA Datachallenge 2022.
+                    Computer vision classification of microscopic saliva crystallization patterns to detect pregnancy, deployed end-to-end on Google Cloud.
                   </p>
                   <div class="project-card__tags">
+                    <span class="tag-chip">Microscopy</span>
+                    <span class="tag-chip">Computer Vision</span>
+                    <span class="tag-chip">Google Cloud</span>
+                    <span class="tag-chip">Biomed</span>
+                  </div>
+                  <span class="project-card__cta">Inspect System &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 4 -->
+              <article class="project-card" data-category="bio applied"
+                data-modal-eyebrow="Blue Box · Time-Series Gas Sensors"
+                data-modal-title="Urine-Based Breast Cancer Prediction"
+                data-modal-desc="Improved the predictive performance of Blue Box's breast cancer detection system, which warms urine samples and captures emitted gases via electronic sensors. Applied time-series analysis, feature engineering, and an evolutionary algorithm to overcome data sparsity and outperform the previous model."
+                data-modal-tags="Blue Box|Time-Series|Gas Sensors|Evolutionary Algorithm|Feature Engineering|XGBoost">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="breastcancer"></canvas>
+                  <span class="project-card__badge">Blue Box · Gas Sensors</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Urine-Based Breast Cancer Prediction</h3>
+                  <p class="project-card__desc">
+                    Time-series modeling, feature engineering, and evolutionary optimization on warmed-urine electronic gas sensor signals for Blue Box.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">Time Series</span>
+                    <span class="tag-chip">Gas Sensors</span>
+                    <span class="tag-chip">Evolutionary</span>
+                    <span class="tag-chip">Blue Box</span>
+                  </div>
+                  <span class="project-card__cta">Inspect Pipeline &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 5 -->
+              <article class="project-card" data-category="bio applied"
+                data-modal-eyebrow="Agricultural Computer Vision"
+                data-modal-title="Coffee Leaf Stomata Detection for Drought Resistance"
+                data-modal-desc="Created a computer vision system that detects and counts microscopic stomata (pores) on coffee plant leaves. Measuring their spatial distribution and degree of openness helps evaluate how resistant different coffee varieties are to drought and water scarcity."
+                data-modal-tags="Agricultural CV|Object Detection|Microscopy|Drought Resistance|AgTech">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="stomata"></canvas>
+                  <span class="project-card__badge">AgTech · Microscopy CV</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Coffee Leaf Stomata Detection</h3>
+                  <p class="project-card__desc">
+                    Automated detection and counting of microscopic coffee leaf stomata pores to evaluate drought resistance across coffee varieties.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">AgTech</span>
+                    <span class="tag-chip">Detection</span>
+                    <span class="tag-chip">Microscopy</span>
+                    <span class="tag-chip">Computer Vision</span>
+                  </div>
+                  <span class="project-card__cta">Inspect System &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 6 -->
+              <article class="project-card" data-category="applied"
+                data-modal-eyebrow="BBVA Data Challenge (Spain) · 3rd Place / 730"
+                data-modal-title="Corporate Growth Forecasting with Banking Data"
+                data-modal-desc="Built a predictive machine learning model using commercial banking data to forecast which companies will experience growth in the upcoming year, achieving 3rd place out of 730 participants in BBVA's data competition in Spain."
+                data-modal-tags="BBVA Spain|3rd Place / 730|Banking Data|AutoML|SHAP|Forecasting">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="bbva"></canvas>
+                  <span class="project-card__badge">3rd Place · BBVA Spain</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Corporate Growth Forecasting with Banking Data</h3>
+                  <p class="project-card__desc">
+                    Predictive machine learning on commercial banking transactions to forecast next-year company growth — earning 3rd place in BBVA Spain.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">BBVA</span>
+                    <span class="tag-chip">Forecasting</span>
                     <span class="tag-chip">AutoML</span>
-                    <span class="tag-chip">SHAP</span>
                     <span class="tag-chip">FinTech</span>
-                    <span class="tag-chip">Top 0.4%</span>
                   </div>
                   <span class="project-card__cta">Inspect Results &rarr;</span>
                 </div>
               </article>
 
-              <!-- Project 5 -->
-              <article class="project-card" data-category="bio"
-                data-modal-eyebrow="URV PhD Thesis · IJMS 2022"
-                data-modal-title="SARS-CoV-2 Recurrent Mutation Prediction"
-                data-modal-desc="Core doctoral research published in the International Journal of Molecular Sciences (2022, DOI: 10.3390/ijms232314683). Built CNN and MLP deep learning models operating on genomic RNA sequences and RNA secondary structures to forecast recurrent SARS-CoV-2 mutations, interpreted with SHAP and gradient saliency maps to uncover biological mutation hotspots."
-                data-modal-tags="CNN &amp; MLP|Genomics / RNA|Secondary Structure|SHAP &amp; Saliency|IJMS 2022|Marie Curie PhD">
+              <!-- Project 7 -->
+              <article class="project-card" data-category="bio multimodal"
+                data-modal-eyebrow="AI Computer Vision Health Monitoring · Pi School"
+                data-modal-title="Single-Channel Infrared Baby Heartbeat Monitor"
+                data-modal-desc="Designed a non-contact baby monitoring system that estimates an infant's heartbeat from infrared video using AI computer vision. Unlike prior approaches requiring three channels, this model achieves accurate heartbeat prediction using only a single infrared channel."
+                data-modal-tags="Infrared Video|1-Channel CV|Non-Contact ECG|Health Monitoring|Pi School Italy">
                 <div class="project-card__viz">
-                  <canvas class="project-viz-canvas" data-viz="genomics"></canvas>
-                  <span class="project-card__badge">IJMS 2022 · Genomics XAI</span>
+                  <canvas class="project-viz-canvas" data-viz="heartbeat"></canvas>
+                  <span class="project-card__badge">1-Channel IR · Health AI</span>
                 </div>
                 <div class="project-card__body">
-                  <h3 class="project-card__title">SARS-CoV-2 Mutation Prediction</h3>
+                  <h3 class="project-card__title">Single-Channel Infrared Baby Heartbeat Monitor</h3>
                   <p class="project-card__desc">
-                    CNN and MLP architectures on RNA sequences and secondary structure predicting recurrent COVID-19 mutations,
-                    explained through SHAP and saliency maps.
+                    Non-contact AI computer vision system estimating an infant's heartbeat accurately from single-channel infrared video alone.
                   </p>
                   <div class="project-card__tags">
-                    <span class="tag-chip">CNN / MLP</span>
-                    <span class="tag-chip">Genomics</span>
-                    <span class="tag-chip">Saliency</span>
-                    <span class="tag-chip">IJMS</span>
+                    <span class="tag-chip">Infrared CV</span>
+                    <span class="tag-chip">1-Channel</span>
+                    <span class="tag-chip">Heartbeat</span>
+                    <span class="tag-chip">Health AI</span>
                   </div>
-                  <span class="project-card__cta">Inspect Paper &rarr;</span>
+                  <span class="project-card__cta">Inspect System &rarr;</span>
                 </div>
               </article>
 
-              <!-- Project 6 -->
+              <!-- Project 8 -->
               <article class="project-card" data-category="multimodal applied"
-                data-modal-eyebrow="MCP Agents &amp; Applied Portfolio"
-                data-modal-title="MCP Tool-Augmented Agents &amp; Specialized CV/NLP Systems"
-                data-modal-desc="Currently developing production AI agents powered by the Model Context Protocol (MCP) for tool-augmented LLM workflows using Python, Git, Docker, and HPC (under NDA). Additional shipped systems include: saliva microscopy pregnancy prediction trained on GCP Vertex AI &amp; served via Cloud Run + FastAPI; infrared baby monitor heartbeat detection (Pi School Italy); phone-based conjunctiva anemia diagnosis (arXiv 2019); FaceNet 'Which Scientist Are You?' app (European Researchers' Night); water quality microscopy CNNs; coffee cooperative NLP patent trend analysis; coffee leaf stomata drought-resistance CV; and a genetic-algorithm VoIP call re-routing optimizer."
-                data-modal-tags="MCP Agents|GCP Vertex AI &amp; Cloud Run|IR Heartbeat Detection|Conjunctiva Anemia AI|FaceNet|Patent NLP|Stomata CV|VoIP Genetic Algo">
+                data-modal-eyebrow="Small Businesses in Spain · Production Deployment"
+                data-modal-title="Conversational AI Agents for Local Businesses"
+                data-modal-desc="Developed automated conversational chat agents for small businesses in Spain to handle customer support inquiries and take incoming orders — including real-world deployment for a local roasted chicken restaurant."
+                data-modal-tags="Conversational AI|Chat Agents|Order Automation|Customer Support|Spain SMBs">
                 <div class="project-card__viz">
-                  <canvas class="project-viz-canvas" data-viz="mcp"></canvas>
-                  <span class="project-card__badge">MCP Agents + 8 More Apps</span>
+                  <canvas class="project-viz-canvas" data-viz="chatagents"></canvas>
+                  <span class="project-card__badge">Spain SMBs · Chat Agents</span>
                 </div>
                 <div class="project-card__body">
-                  <h3 class="project-card__title">MCP Agents &amp; Applied CV/NLP Suite</h3>
+                  <h3 class="project-card__title">Conversational AI Agents for Local Businesses</h3>
                   <p class="project-card__desc">
-                    Tool-augmented MCP LLM agents plus 8 shipped systems: GCP Cloud Run saliva pregnancy CNN, IR heartbeat
-                    detection, phone anemia AI, FaceNet app, coffee patent NLP, stomata CV &amp; VoIP GA optimizer.
+                    Automated conversational chat agents handling customer support and order-taking for local businesses in Spain, including a roasted chicken restaurant.
                   </p>
                   <div class="project-card__tags">
-                    <span class="tag-chip">MCP</span>
-                    <span class="tag-chip">GCP Cloud Run</span>
-                    <span class="tag-chip">FaceNet</span>
-                    <span class="tag-chip">NLP</span>
+                    <span class="tag-chip">AI Agents</span>
+                    <span class="tag-chip">Chatbots</span>
+                    <span class="tag-chip">Orders</span>
+                    <span class="tag-chip">LLMs</span>
                   </div>
-                  <span class="project-card__cta">View All 9 Systems &rarr;</span>
+                  <span class="project-card__cta">Inspect Deployment &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 9 -->
+              <article class="project-card" data-category="multimodal"
+                data-modal-eyebrow="Cyberette · Media Forensics &amp; Understanding"
+                data-modal-title="Multimodal Deepfake Detection &amp; Media Understanding"
+                data-modal-desc="Co-developed three AI systems at Cyberette to detect fake and manipulated images, videos, and audio, alongside multimodal media-understanding features including scene classification, object detection, and speaker diarization (separating individual voices in a dialogue)."
+                data-modal-tags="Cyberette|Deepfake Detection|Image · Video · Audio|Scene Classification|Object Detection|Speaker Diarization">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="deepfake"></canvas>
+                  <span class="project-card__badge">Cyberette · Forensics AI</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Multimodal Deepfake Detection &amp; Media Understanding</h3>
+                  <p class="project-card__desc">
+                    Three AI systems detecting manipulated images, video, and audio, paired with scene classification, object detection, and speaker diarization.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">Deepfake AI</span>
+                    <span class="tag-chip">Video &amp; Audio</span>
+                    <span class="tag-chip">Diarization</span>
+                    <span class="tag-chip">Cyberette</span>
+                  </div>
+                  <span class="project-card__cta">Inspect Architecture &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 10 -->
+              <article class="project-card" data-category="applied"
+                data-modal-eyebrow="IP Telephony / VoIP · Multi-Objective Optimization"
+                data-modal-title="Cost-and-Error Route Optimization for IP Telephony"
+                data-modal-desc="Engineered a multi-objective route optimization solution for an IP communications provider, balancing the trade-off between cheaper, error-prone routes and reliable, high-cost routes to select paths with both minimal cost and minimal errors."
+                data-modal-tags="VoIP Routing|Multi-Objective Optimization|Genetic Algorithms|Telecom|Reliability">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="voip"></canvas>
+                  <span class="project-card__badge">VoIP · Route Optimization</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Cost-and-Error Route Optimization for IP Telephony</h3>
+                  <p class="project-card__desc">
+                    Multi-objective optimization balancing call cost against error rate to route IP telephony traffic along optimal low-cost, reliable paths.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">VoIP</span>
+                    <span class="tag-chip">Optimization</span>
+                    <span class="tag-chip">Routing</span>
+                    <span class="tag-chip">Telecom</span>
+                  </div>
+                  <span class="project-card__cta">Inspect Algorithm &rarr;</span>
+                </div>
+              </article>
+
+              <!-- Project 11 -->
+              <article class="project-card" data-category="multimodal applied"
+                data-modal-eyebrow="Interactive Mobile Web Application"
+                data-modal-title="Scientist Look-Alike Facial Recognition Web App"
+                data-modal-desc="Built a mobile-friendly web application that captures a photo with the user's phone camera and uses facial recognition to match them with the historical scientist who looks most similar to them."
+                data-modal-tags="Facial Recognition|FaceNet|Mobile Web App|Camera CV|Interactive Demo">
+                <div class="project-card__viz">
+                  <canvas class="project-viz-canvas" data-viz="lookalike"></canvas>
+                  <span class="project-card__badge">Face CV · Mobile Web App</span>
+                </div>
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Scientist Look-Alike Facial Recognition Web App</h3>
+                  <p class="project-card__desc">
+                    Mobile-friendly camera web app using facial recognition embeddings to match each user's selfie with their closest historical scientist look-alike.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag-chip">Facial Recognition</span>
+                    <span class="tag-chip">Mobile Web</span>
+                    <span class="tag-chip">Embeddings</span>
+                    <span class="tag-chip">CV</span>
+                  </div>
+                  <span class="project-card__cta">Inspect App &rarr;</span>
                 </div>
               </article>
             </div>
