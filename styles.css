@@ -455,7 +455,7 @@ img, svg, canvas {
 }
 
 .text-aqua {
-  color: var(--color-aqua-500);
+  font-weight: bold;
 }
 
 .split-word-mask {
@@ -722,7 +722,8 @@ body.is-hero-holding .hero-cursor__bar {
 
 .hero-subtitle strong {
   color: var(--color-ink);
-  font-weight: 600;
+  font-size: 35px;
+  font-weight: bold;
 }
 
 .hero-cta-row {
@@ -1825,7 +1826,7 @@ body.is-hero-holding .hero-cursor__bar {
 .carousel-viewport {
   overflow-x: auto;
   overflow-y: visible;
-  scroll-snap-type: x mandatory;
+  scroll-snap-type: none;
   scrollbar-width: none;
   padding: 4px var(--grid-margin) 24px;
   margin-inline: calc(var(--grid-margin) * -1);
@@ -2240,6 +2241,7 @@ body.is-hero-holding .hero-cursor__bar {
 .footer-outline-logo {
   width: 100%;
   margin-top: 14px;
+  padding-inline: clamp(10px, 2vw, 24px);
   overflow: hidden;
   user-select: none;
   pointer-events: none;
@@ -2583,5 +2585,360 @@ body.is-hero-holding .hero-cursor__bar {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================================================
+   PRINT MODE — Pure Raw Plain-Text CV on White Paper (No Graphic Styling)
+   ========================================================================== */
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 10pt !important;
+    line-height: 1.45 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    background-image: none !important;
+    color: #000000 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    filter: none !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+  }
+
+  /* Hide purely visual/interactive web chrome */
+  .bg-canvas-wrap,
+  .bg-noise,
+  .hero-hold-stage,
+  .hero-cursor,
+  .announcement-banner,
+  .site-header,
+  .mobile-drawer,
+  .hero-hold-pill,
+  .hero-cta-row,
+  .rail-section,
+  .dots-canvas,
+  .feature-nav-list,
+  .feature-stage,
+  .segmented-control,
+  .project-card__viz,
+  .carousel-controls,
+  .career-tile__index,
+  .skill-search,
+  .terminal-replay,
+  .footer-cols > div:first-child,
+  .footer-cols > div:last-child,
+  .footer-cta-card,
+  .footer-outline-logo,
+  .modal-backdrop,
+  .toast,
+  .eyebrow-label::before,
+  canvas,
+  svg,
+  button {
+    display: none !important;
+  }
+
+  /* Flatten all layouts into simple linear document flow */
+  .page-shell,
+  .container,
+  .hero-section,
+  .sheet-stone,
+  .dark-section,
+  .sheet-clay,
+  .dots-banner,
+  .dots-banner__content,
+  .hero-grid,
+  .hero-main,
+  .hero-side,
+  .hero-meta-strip,
+  .feature-cards-layout,
+  .feature-sticky,
+  .feature-stack,
+  .feature-card,
+  .feature-card__meta,
+  .section-header-split,
+  .credentials-grid,
+  .glass-card,
+  .projects-block,
+  .projects-header,
+  .projects-grid,
+  .project-card,
+  .project-card.is-hidden,
+  .project-card__body,
+  .carousel-header,
+  .carousel-viewport,
+  .carousel-track,
+  .career-tile,
+  .career-tile__art,
+  .career-tile__content,
+  .dossier-section,
+  .skills-panel,
+  .skills-header,
+  .skills-grid,
+  .skill-group,
+  .academic-grid,
+  .academic-card,
+  .edu-item,
+  .edu-item__top,
+  .pub-item,
+  .pub-item__meta,
+  .award-item,
+  .site-footer,
+  .footer-top,
+  .footer-cols,
+  .footer-bottom {
+    position: static !important;
+    display: block !important;
+    width: auto !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Inline word spans created by split-title animation */
+  .split-word-mask,
+  .split-word {
+    display: inline !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Plain-text typographic hierarchy */
+  .eyebrow-label {
+    font-size: 8.5pt !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.04em !important;
+    text-transform: uppercase !important;
+    margin: 12pt 0 2pt 0 !important;
+  }
+
+  h1,
+  .display-xl {
+    font-size: 18pt !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    margin: 0 0 6pt 0 !important;
+  }
+
+  h2,
+  .display-lg,
+  .display-md {
+    font-size: 13pt !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0 !important;
+    margin: 10pt 0 4pt 0 !important;
+  }
+
+  h3,
+  .feature-card__title,
+  .glass-card__title,
+  .project-card__title,
+  .career-tile__role,
+  .skill-group__title,
+  .edu-item__degree,
+  .footer-col__title {
+    font-size: 10.5pt !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    margin: 8pt 0 2pt 0 !important;
+  }
+
+  p,
+  .hero-subtitle,
+  .dots-banner__summary,
+  .feature-card__desc,
+  .glass-card__text,
+  .project-card__text,
+  .career-tile__text,
+  .edu-item__detail,
+  .pub-item__cite,
+  .award-item__text {
+    font-size: 10pt !important;
+    font-weight: 400 !important;
+    line-height: 1.45 !important;
+    margin: 0 0 6pt 0 !important;
+  }
+
+  .hero-subtitle strong {
+    font-size: 10.5pt !important;
+    font-weight: 700 !important;
+  }
+
+  /* Simple inline metrics strip */
+  .hero-meta-strip {
+    margin: 6pt 0 10pt 0 !important;
+  }
+
+  .hero-stat {
+    display: inline !important;
+  }
+
+  .hero-stat__value,
+  .hero-stat__label {
+    display: inline !important;
+    font-size: 10pt !important;
+    margin: 0 !important;
+  }
+
+  .hero-stat__value {
+    font-weight: 700 !important;
+  }
+
+  .hero-stat__value::after {
+    content: " ";
+  }
+
+  .hero-stat::after {
+    content: "  |  ";
+  }
+
+  .hero-stat:last-child::after {
+    content: "";
+  }
+
+  /* Career role & education headers as compact plain text */
+  .career-tile__art > div,
+  .career-tile__date,
+  .career-tile__org,
+  .career-tile__loc,
+  .edu-item .edu-item__degree,
+  .edu-item__date,
+  .edu-item__school,
+  .glass-card__num,
+  .glass-card__footer {
+    display: inline !important;
+    font-size: 9.5pt !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+  }
+
+  .career-tile__org,
+  .edu-item__school {
+    font-weight: 700 !important;
+  }
+
+  .career-tile__date::after,
+  .career-tile__org::after,
+  .edu-item .edu-item__degree::after {
+    content: " — ";
+  }
+
+  .edu-item__school {
+    display: block !important;
+    margin-bottom: 2pt !important;
+  }
+
+  .glass-card__num,
+  .glass-card__footer {
+    display: none !important;
+  }
+
+  /* Tags & skill chips as plain comma-separated text */
+  .project-card__tags,
+  .career-tile__tags,
+  .skill-chips {
+    display: block !important;
+    font-size: 9.5pt !important;
+    margin: 2pt 0 8pt 0 !important;
+  }
+
+  .tag-chip,
+  .tag-chip--light,
+  .skill-chip {
+    display: inline !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-size: 9.5pt !important;
+    font-weight: 400 !important;
+  }
+
+  .tag-chip::after,
+  .tag-chip--light::after,
+  .skill-chip::after {
+    content: ", ";
+  }
+
+  .tag-chip:last-child::after,
+  .tag-chip--light:last-child::after,
+  .skill-chip:last-child::after {
+    content: "";
+  }
+
+  /* Avoid splitting individual entries across page breaks */
+  .feature-card,
+  .glass-card,
+  .project-card,
+  .career-tile,
+  .skill-group,
+  .edu-item,
+  .pub-item,
+  .award-item {
+    margin-bottom: 8pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Print profile URLs and DOIs plainly */
+  .footer-links {
+    list-style: none !important;
+    margin: 0 0 8pt 0 !important;
+    padding: 0 !important;
+  }
+
+  .footer-links li {
+    display: block !important;
+    margin: 0 0 2pt 0 !important;
+    font-size: 9.5pt !important;
+  }
+
+  .footer-links a[href^="http"]::after {
+    content: ": " attr(href);
+  }
+
+  .pub-doi {
+    font-size: 9pt !important;
+    font-weight: 400 !important;
+    text-decoration: none !important;
+  }
+
+  .footer-bottom {
+    margin-top: 10pt !important;
+    font-size: 9pt !important;
+  }
+
+  .footer-bottom span {
+    display: block !important;
+    margin-bottom: 2pt !important;
   }
 }

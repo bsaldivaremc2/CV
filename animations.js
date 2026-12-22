@@ -1332,13 +1332,29 @@
   }
 
   /* ------------------------------------------------------------------------
-     14. Horizontal Draggable & Arrow-Navigated Career Carousel (c-carousel-tile)
+     14. Horizontal Draggable, Arrow-Navigated & Auto-Oscillating Career Carousel
      ------------------------------------------------------------------------ */
   function initCarousel() {
     var vp = document.getElementById('career-carousel');
     var prevBtn = document.getElementById('carousel-prev');
     var nextBtn = document.getElementById('carousel-next');
     if (!vp) return;
+
+    var speedPxPerSec = 42; // slow, smooth translation speed
+    var dir = 1;            // 1 = left-to-right (toward right limit), -1 = inverse back to start
+    var virtualPos = vp.scrollLeft;
+    var isDown = false;
+    var isTouching = false;
+    var pauseUntil = 0;
+    var needsSync = false;
+    var isVisible = true;
+    var startX = 0;
+    var scrollLeft = 0;
+
+    function pauseBriefly(ms) {
+      pauseUntil = Math.max(pauseUntil, performance.now() + ms);
+      needsSync = true;
+    }
 
     function stepAmount() {
       var tile = vp.querySelector('.career-tile');
@@ -1347,35 +1363,98 @@
 
     if (prevBtn) {
       prevBtn.addEventListener('click', function () {
+        dir = -1;
+        pauseBriefly(700);
         vp.scrollBy({ left: -stepAmount(), behavior: 'smooth' });
       });
     }
     if (nextBtn) {
       nextBtn.addEventListener('click', function () {
+        dir = 1;
+        pauseBriefly(700);
         vp.scrollBy({ left: stepAmount(), behavior: 'smooth' });
       });
     }
 
-    var isDown = false, startX = 0, scrollLeft = 0;
     vp.addEventListener('pointerdown', function (e) {
       if (e.target.closest('button, a')) return;
+      if (e.pointerType === 'touch') {
+        isTouching = true;
+        needsSync = true;
+        return;
+      }
       isDown = true;
+      needsSync = true;
       vp.classList.add('is-dragging');
       startX = e.pageX - vp.offsetLeft;
       scrollLeft = vp.scrollLeft;
     });
 
-    window.addEventListener('pointerup', function () {
-      isDown = false;
-      vp.classList.remove('is-dragging');
-    });
+    function endDrag() {
+      if (isDown) {
+        isDown = false;
+        vp.classList.remove('is-dragging');
+        pauseBriefly(350);
+      }
+      if (isTouching) {
+        isTouching = false;
+        pauseBriefly(600);
+      }
+    }
+
+    window.addEventListener('pointerup', endDrag);
+    window.addEventListener('pointercancel', endDrag);
 
     vp.addEventListener('pointermove', function (e) {
       if (!isDown) return;
       e.preventDefault();
       var x = e.pageX - vp.offsetLeft;
       vp.scrollLeft = scrollLeft - (x - startX) * 1.3;
+      virtualPos = vp.scrollLeft;
     });
+
+    vp.addEventListener('wheel', function (e) {
+      if (Math.abs(e.deltaX) > 0 || e.shiftKey) {
+        pauseBriefly(600);
+      }
+    }, { passive: true });
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        isVisible = entries[0].isIntersecting;
+        if (isVisible) needsSync = true;
+      }, { threshold: 0.01 });
+      io.observe(vp);
+    }
+
+    if (!prefersReducedMotion) {
+      var lastTime = performance.now();
+      function tick(now) {
+        var dt = Math.min(0.05, Math.max(0, (now - lastTime) / 1000));
+        lastTime = now;
+
+        if (isVisible && !isDown && !isTouching && now >= pauseUntil) {
+          var maxScroll = vp.scrollWidth - vp.clientWidth;
+          if (maxScroll > 1) {
+            if (needsSync) {
+              virtualPos = vp.scrollLeft;
+              needsSync = false;
+            }
+            virtualPos += dir * speedPxPerSec * dt;
+            if (virtualPos >= maxScroll) {
+              virtualPos = maxScroll;
+              dir = -1;
+            } else if (virtualPos <= 0) {
+              virtualPos = 0;
+              dir = 1;
+            }
+            vp.scrollLeft = virtualPos;
+          }
+        }
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
   }
 
   /* ------------------------------------------------------------------------
