@@ -2241,16 +2241,26 @@ body.is-hero-holding .hero-cursor__bar {
 .footer-outline-logo {
   width: 100%;
   margin-top: 14px;
-  padding-inline: clamp(10px, 2vw, 24px);
+  padding: 6px clamp(10px, 2vw, 24px) 12px;
+  text-align: center;
   overflow: hidden;
-  user-select: none;
-  pointer-events: none;
+  user-select: text;
+  -webkit-user-select: text;
+  pointer-events: auto;
 }
 
-.footer-outline-logo svg {
-  width: 100%;
-  height: auto;
-  display: block;
+.footer-outline-logo__text {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: clamp(1.35rem, 6.9vw, 8.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  color: var(--color-ink);
+  -webkit-text-stroke: 1px rgba(84, 240, 204, 0.35);
+  text-shadow: 0 0 24px rgba(84, 240, 204, 0.16);
+  cursor: text;
 }
 
 /* ==========================================================================
