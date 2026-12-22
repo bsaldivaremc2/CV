@@ -2240,7 +2240,7 @@ body.is-hero-holding .hero-cursor__bar {
 
 .footer-outline-logo {
   width: 100%;
-  margin-top: 14px;
+  margin-top: 140px;
   padding: 6px clamp(10px, 2vw, 24px) 12px;
   text-align: center;
   overflow: hidden;
@@ -2253,14 +2253,28 @@ body.is-hero-holding .hero-cursor__bar {
   display: inline-block;
   font-family: var(--font-sans);
   font-weight: 400;
-  font-size: clamp(1.35rem, 6.9vw, 8.2rem);
-  line-height: 1.08;
-  letter-spacing: -0.03em;
+  font-size: 30px;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
   white-space: nowrap;
   color: var(--color-ink);
-  -webkit-text-stroke: 1px rgba(84, 240, 204, 0.35);
-  text-shadow: 0 0 24px rgba(84, 240, 204, 0.16);
+  -webkit-text-stroke: 0.5px rgba(84, 240, 204, 0.35);
+  text-shadow: 0 0 18px rgba(84, 240, 204, 0.16);
   cursor: text;
+}
+
+.footer-outline-logo__link {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+  text-decoration-thickness: max(1.5px, 0.045em);
+  color: inherit;
+  cursor: pointer;
+  transition: color 0.2s var(--ease);
+}
+
+.footer-outline-logo__link:hover {
+  color: var(--color-aqua-500);
 }
 
 /* ==========================================================================
