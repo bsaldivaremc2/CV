@@ -376,8 +376,8 @@
 
             if (influence > 0.05) {
               ctx.fillStyle = isDark
-                ? 'rgba(255, 72, 139, ' + (0.32 + influence * 0.62).toFixed(2) + ')'
-                : 'rgba(222, 30, 104, ' + (0.28 + influence * 0.68).toFixed(2) + ')';
+                ? 'rgba(84, 240, 204, ' + (0.32 + influence * 0.62).toFixed(2) + ')'
+                : 'rgba(14, 124, 102, ' + (0.28 + influence * 0.68).toFixed(2) + ')';
             } else {
               ctx.fillStyle = isDark
                 ? 'rgba(234, 230, 222, ' + (0.09 + wave * 0.10).toFixed(2) + ')'
@@ -722,12 +722,12 @@
 
           ctx.beginPath();
           ctx.arc(px, py, 2.8, 0, Math.PI * 2);
-          ctx.fillStyle = '#ff488b';
+          ctx.fillStyle = '#54f0cc';
           ctx.fill();
 
           ctx.beginPath();
           ctx.arc(px, py, 7.0, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(255, 72, 139, 0.26)';
+          ctx.fillStyle = 'rgba(84, 240, 204, 0.26)';
           ctx.fill();
         }
 
@@ -741,13 +741,13 @@
           ctx.beginPath();
           ctx.arc(pt.x, pt.y, (hb.primary ? 9 : 6) + pulse * 7, 0, Math.PI * 2);
           ctx.fillStyle = isAct
-            ? 'rgba(255, 72, 139, 0.38)'
-            : (hb.primary ? 'rgba(255, 72, 139, 0.22)' : 'rgba(241, 239, 233, 0.14)');
+            ? 'rgba(84, 240, 204, 0.38)'
+            : (hb.primary ? 'rgba(84, 240, 204, 0.22)' : 'rgba(241, 239, 233, 0.14)');
           ctx.fill();
 
           ctx.beginPath();
           ctx.arc(pt.x, pt.y, isAct ? 5.8 : (hb.primary ? 4.4 : 3.4), 0, Math.PI * 2);
-          ctx.fillStyle = (isAct || hb.primary) ? '#ff488b' : '#f1efe9';
+          ctx.fillStyle = (isAct || hb.primary) ? '#54f0cc' : '#f1efe9';
           ctx.fill();
 
           ctx.beginPath();
@@ -902,7 +902,7 @@
           'Postdoc IRB Barcelona · PhD Awarded',
           'AI Engineer (MCP) · Lead DS (Cyberette)'
         ],
-        s1: { name: 'Production AI', color: '#ff488b', vals: [18, 28, 42, 58, 70, 82, 91, 99] },
+        s1: { name: 'Production AI', color: '#54f0cc', vals: [18, 28, 42, 58, 70, 82, 91, 99] },
         s2: { name: 'Research & Bio', color: '#f1efe9', vals: [12, 22, 48, 68, 84, 92, 97, 94] },
         s3: { name: 'Teaching & Lead', color: '#8a94b0', vals: [10, 18, 35, 45, 55, 68, 85, 96] }
       },
@@ -917,7 +917,7 @@
           'Embeddings, Patent Mining, Summarization, CoT',
           'Azure App Service/ACR, GCP Vertex, Docker, Singularity'
         ],
-        s1: { name: 'Peak Depth', color: '#ff488b', vals: [96, 95, 97, 93, 94, 90, 95] },
+        s1: { name: 'Peak Depth', color: '#54f0cc', vals: [96, 95, 97, 93, 94, 90, 95] },
         s2: { name: 'Prod Deployed', color: '#f1efe9', vals: [88, 92, 95, 91, 90, 85, 94] },
         s3: { name: 'Research Pub', color: '#8a94b0', vals: [95, 80, 92, 82, 86, 88, 84] }
       },
@@ -932,7 +932,7 @@
           'SHAP, Grad-CAM & saliency attribution layers',
           '600+ tests verified · 30+ Azure App Service endpoints'
         ],
-        s1: { name: 'P90 Confidence', color: '#ff488b', vals: [99, 95, 92, 96, 93, 94, 99] },
+        s1: { name: 'P90 Confidence', color: '#54f0cc', vals: [99, 95, 92, 96, 93, 94, 99] },
         s2: { name: 'P50 Fidelity', color: '#f1efe9', vals: [96, 91, 88, 92, 87, 90, 97] },
         s3: { name: 'Test Coverage', color: '#8a94b0', vals: [94, 89, 86, 90, 85, 88, 96] }
       }
@@ -1053,7 +1053,7 @@
         // X Labels
         for (var i = 0; i < n; i++) {
           var lx = padL + (plotW * i) / (n - 1);
-          ctx.fillStyle = i === hoverIdx ? '#ff488b' : 'rgba(241, 239, 233, 0.65)';
+          ctx.fillStyle = i === hoverIdx ? '#54f0cc' : 'rgba(241, 239, 233, 0.65)';
           ctx.textAlign = 'center';
           ctx.fillText(data.labels[i], lx, h - 12);
         }
@@ -1092,7 +1092,7 @@
           ctx.setLineDash([4, 4]);
           ctx.moveTo(hx, padT);
           ctx.lineTo(hx, h - padB);
-          ctx.strokeStyle = 'rgba(255, 72, 139, 0.55)';
+          ctx.strokeStyle = 'rgba(84, 240, 204, 0.55)';
           ctx.lineWidth = 1.2;
           ctx.stroke();
           ctx.setLineDash([]);
@@ -1176,30 +1176,30 @@
           for (var b = 0; b < bars; b++) {
             var amp = (Math.sin(t * 2.5 + b * 0.45) * 0.4 + Math.cos(t * 1.4 - b * 0.3) * 0.3 + 0.5);
             var bh = 16 + amp * (h * 0.56);
-            ctx.fillStyle = b % 5 === 0 ? '#ff488b' : 'rgba(219,229,237,0.35)';
+            ctx.fillStyle = b % 5 === 0 ? '#54f0cc' : 'rgba(219,229,237,0.35)';
             ctx.fillRect(24 + b * bw, h * 0.82 - bh, bw - 3, bh);
           }
           // Animated YOLO/InsightFace bounding box
           var bx = w * 0.54 + Math.sin(t * 0.9) * 18;
           var by = h * 0.22 + Math.cos(t * 1.1) * 8;
-          ctx.strokeStyle = '#ff488b';
+          ctx.strokeStyle = '#54f0cc';
           ctx.lineWidth = 1.6;
           ctx.strokeRect(bx, by, 72, 54);
-          ctx.fillStyle = '#ff488b';
+          ctx.fillStyle = '#54f0cc';
           ctx.font = '9px "Helvetica Neue", Helvetica, Arial, sans-serif';
           ctx.fillText('XAI 0.98', bx + 4, by - 4);
         } else if (s.type === 'molecules') {
           // Dual-target molecular latent graph
           var nodes = [
-            { x: w * 0.24, y: h * 0.52, r: 9, c: '#ff488b', lbl: 'T1' },
-            { x: w * 0.76, y: h * 0.52, r: 9, c: '#e33adb', lbl: 'T2' },
+            { x: w * 0.24, y: h * 0.52, r: 9, c: '#54f0cc', lbl: 'T1' },
+            { x: w * 0.76, y: h * 0.52, r: 9, c: '#22d3ee', lbl: 'T2' },
             { x: w * 0.5, y: h * 0.34, r: 6, c: '#ffffff' },
-            { x: w * 0.42, y: h * 0.62, r: 5, c: '#f8a2d3' },
-            { x: w * 0.58, y: h * 0.62, r: 5, c: '#f8a2d3' },
+            { x: w * 0.42, y: h * 0.62, r: 5, c: '#9efae3' },
+            { x: w * 0.58, y: h * 0.62, r: 5, c: '#9efae3' },
             { x: w * 0.5, y: h * 0.76, r: 4, c: '#dbe5ed' }
           ];
           var edges = [[0,2],[0,3],[1,2],[1,4],[2,3],[2,4],[3,4],[3,5],[4,5]];
-          ctx.strokeStyle = 'rgba(248, 162, 211, 0.45)';
+          ctx.strokeStyle = 'rgba(158, 250, 227, 0.45)';
           ctx.lineWidth = 1.4;
           edges.forEach(function (e) {
             var n1 = nodes[e[0]], n2 = nodes[e[1]];
@@ -1213,7 +1213,7 @@
             var ny = nd.y + Math.sin(t + idx) * 4;
             ctx.beginPath();
             ctx.arc(nd.x, ny, nd.r + 5, 0, Math.PI * 2);
-            ctx.fillStyle = 'rgba(255,72,139,0.16)';
+            ctx.fillStyle = 'rgba(84,240,204,0.16)';
             ctx.fill();
             ctx.beginPath();
             ctx.arc(nd.x, ny, nd.r, 0, Math.PI * 2);
@@ -1229,7 +1229,7 @@
               if (x === 18) ctx.moveTo(x, y);
               else ctx.lineTo(x, y);
             }
-            ctx.strokeStyle = ch === 1 ? '#ff488b' : (ch === 0 ? 'rgba(219,229,237,0.55)' : 'rgba(227,58,219,0.65)');
+            ctx.strokeStyle = ch === 1 ? '#54f0cc' : (ch === 0 ? 'rgba(219,229,237,0.55)' : 'rgba(34,211,238,0.65)');
             ctx.lineWidth = ch === 1 ? 2.2 : 1.4;
             ctx.stroke();
           }
@@ -1241,7 +1241,7 @@
             var anim = Math.sin(t * 1.4 + idx) * 0.08 + v;
             var bw2 = Math.abs(anim) * (w * 0.36);
             var y = 30 + idx * 21;
-            ctx.fillStyle = anim >= 0 ? '#ff488b' : '#586490';
+            ctx.fillStyle = anim >= 0 ? '#54f0cc' : '#586490';
             ctx.fillRect(anim >= 0 ? mid : mid - bw2, y, bw2, 12);
           });
           ctx.strokeStyle = 'rgba(255,255,255,0.28)';
@@ -1258,7 +1258,7 @@
               var val = Math.sin(c * 0.6 + t + r * 0.8) * 0.5 + 0.5;
               var hot = val > 0.72;
               ctx.fillStyle = hot
-                ? 'rgba(255, 72, 139, ' + (0.45 + val * 0.5).toFixed(2) + ')'
+                ? 'rgba(84, 240, 204, ' + (0.45 + val * 0.5).toFixed(2) + ')'
                 : 'rgba(179, 192, 212, ' + (0.08 + val * 0.2).toFixed(2) + ')';
               ctx.fillRect(20 + c * cw, 26 + r * ch2, cw - 3, ch2 - 3);
             }
@@ -1273,20 +1273,20 @@
             ctx.beginPath();
             ctx.moveTo(cx2, cy2);
             ctx.lineTo(nx, ny);
-            ctx.strokeStyle = 'rgba(255,72,139,0.42)';
+            ctx.strokeStyle = 'rgba(84,240,204,0.42)';
             ctx.lineWidth = 1.3;
             ctx.stroke();
 
             ctx.beginPath();
             ctx.arc(nx, ny, 5.5, 0, Math.PI * 2);
-            ctx.fillStyle = m % 2 === 0 ? '#ff488b' : '#dbe5ed';
+            ctx.fillStyle = m % 2 === 0 ? '#54f0cc' : '#dbe5ed';
             ctx.fill();
           }
           ctx.beginPath();
           ctx.arc(cx2, cy2, 15, 0, Math.PI * 2);
-          ctx.fillStyle = '#172b76';
+          ctx.fillStyle = '#0c3b46';
           ctx.fill();
-          ctx.strokeStyle = '#ff488b';
+          ctx.strokeStyle = '#54f0cc';
           ctx.lineWidth = 2;
           ctx.stroke();
         }

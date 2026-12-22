@@ -116,10 +116,10 @@
     '  float g1 = exp(-dot(uv - c1, uv - c1) * (2.6 - uHold * 0.7));',
     '  float g2 = exp(-dot(uv - c2, uv - c2) * 2.2);',
     '  float g3 = exp(-dot(uv - c3, uv - c3) * (3.6 - uHold * 1.1));',
-    '  vec3 slate = vec3(0.082, 0.105, 0.215);',
-    '  vec3 plum = vec3(0.165, 0.082, 0.235);',
-    '  vec3 pink = vec3(0.820, 0.210, 0.425);',
-    '  vec3 col = base + slate * g2 * 0.48 + plum * g1 * (0.34 + uHold * 0.28) + pink * g3 * (0.09 + uHold * 0.34);',
+    '  vec3 slate = vec3(0.060, 0.135, 0.215);',
+    '  vec3 teal = vec3(0.055, 0.205, 0.215);',
+    '  vec3 aqua = vec3(0.220, 0.780, 0.660);',
+    '  vec3 col = base + slate * g2 * 0.48 + teal * g1 * (0.34 + uHold * 0.28) + aqua * g3 * (0.09 + uHold * 0.34);',
     '  float vig = smoothstep(1.5, 0.25, length(uv));',
     '  col *= mix(0.62, 1.04, vig);',
     '  gl_FragColor = vec4(col, 1.0);',
@@ -233,14 +233,14 @@
     '  vec3 baseCol = mix(uColorA, uColorB, grad);',
     '  vec3 col = baseCol * (0.24 + diff1 * 0.72 + diff2 * 0.30);',
 
-    '  // Crisp silver-warm studio specular & restrained signal-pink rim',
+    '  // Crisp silver-warm studio specular & restrained signal-aquamarine rim',
     '  col += vec3(0.92, 0.90, 0.88) * spec1 * 0.82;',
     '  col += uRimColor * spec2 * 0.38;',
-    '  col += mix(uRimColor, vec3(1.0, 0.282, 0.545), 0.38 + 0.62 * uHold) * fresnel * (0.72 + uHold * 0.82);',
+    '  col += mix(uRimColor, vec3(0.329, 0.941, 0.800), 0.38 + 0.62 * uHold) * fresnel * (0.72 + uHold * 0.82);',
 
     '  // Fine architectural edge filament',
     '  float edgeLine = smoothstep(0.42, 0.5, abs(vUv.y - 0.5));',
-    '  col += vec3(1.0, 0.282, 0.545) * edgeLine * (0.24 + vEnergy * (0.22 + uHold * 0.75));',
+    '  col += vec3(0.329, 0.941, 0.800) * edgeLine * (0.24 + vEnergy * (0.22 + uHold * 0.75));',
 
     '  // Soft depth atmospheric fade',
     '  float edgeAlpha = smoothstep(0.0, 0.09, vUv.x) * smoothstep(1.0, 0.91, vUv.x);',
@@ -284,7 +284,7 @@
     '  float d = length(gl_PointCoord - 0.5);',
     '  if (d > 0.5) discard;',
     '  float glow = pow(1.0 - d * 2.0, 2.2);',
-    '  vec3 c = mix(vec3(0.65, 0.72, 1.0), vec3(1.0, 0.282, 0.545), smoothstep(0.3, 0.85, vMix));',
+    '  vec3 c = mix(vec3(0.65, 0.86, 0.96), vec3(0.329, 0.941, 0.800), smoothstep(0.3, 0.85, vMix));',
     '  gl_FragColor = vec4(c, glow * vAlpha);',
     '}'
   ].join('\n');
@@ -351,37 +351,37 @@
     {
       params: [0.2, -1.6, 0.74, 0.28],
       tilt: [0.62, 1.10, 0.74],
-      colA: [0.06, 0.08, 0.16],
-      colB: [0.14, 0.15, 0.28],
-      rim: [0.78, 0.75, 0.78]
+      colA: [0.05, 0.09, 0.14],
+      colB: [0.10, 0.20, 0.26],
+      rim: [0.72, 0.82, 0.82]
     },
     {
       params: [1.9, -0.8, 0.62, 0.34],
       tilt: [-0.25, 1.38, 0.86],
-      colA: [0.08, 0.09, 0.18],
-      colB: [0.28, 0.12, 0.32],
-      rim: [0.95, 0.28, 0.54]
+      colA: [0.06, 0.11, 0.16],
+      colB: [0.09, 0.30, 0.31],
+      rim: [0.33, 0.94, 0.80]
     },
     {
       params: [3.6, -0.2, 0.50, 0.32],
       tilt: [0.15, 1.58, 0.60],
-      colA: [0.11, 0.10, 0.19],
-      colB: [0.36, 0.14, 0.36],
-      rim: [0.90, 0.42, 0.62]
+      colA: [0.07, 0.13, 0.17],
+      colB: [0.12, 0.38, 0.36],
+      rim: [0.46, 0.92, 0.82]
     },
     {
       params: [5.1, -2.1, 0.86, 0.22],
       tilt: [-0.72, 0.92, 0.80],
-      colA: [0.04, 0.05, 0.11],
-      colB: [0.11, 0.13, 0.24],
-      rim: [0.58, 0.60, 0.72]
+      colA: [0.04, 0.06, 0.10],
+      colB: [0.08, 0.16, 0.22],
+      rim: [0.55, 0.68, 0.72]
     },
     {
       params: [2.7, 0.35, 0.36, 0.42],
       tilt: [0.82, 1.75, 0.54],
-      colA: [0.16, 0.09, 0.22],
-      colB: [0.55, 0.18, 0.38],
-      rim: [0.96, 0.74, 0.82]
+      colA: [0.07, 0.18, 0.20],
+      colB: [0.16, 0.52, 0.46],
+      rim: [0.72, 0.98, 0.91]
     }
   ];
 
@@ -523,9 +523,9 @@
       ctx.fillRect(0, 0, w, h);
 
       var colors = [
-        ['rgba(23,43,118,0.55)', 'rgba(227,58,219,0.35)'],
-        ['rgba(76,29,149,0.5)', 'rgba(255,72,139,0.45)'],
-        ['rgba(255,72,139,0.32)', 'rgba(23,43,118,0.55)']
+        ['rgba(14,74,94,0.55)', 'rgba(34,211,238,0.35)'],
+        ['rgba(14,124,102,0.5)', 'rgba(84,240,204,0.45)'],
+        ['rgba(84,240,204,0.32)', 'rgba(14,74,94,0.55)']
       ];
       for (var k = 0; k < 3; k++) {
         ctx.beginPath();
