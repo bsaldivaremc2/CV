@@ -1,0 +1,2021 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 7987
+>>
+stream
+0.200025 w
+0 G
+BT
+/F10 20 Tf
+23. TL
+0 g
+209.839999999999975 773.8899999999999864 Td
+(Bryan Saldivar, PhD) Tj
+ET
+BT
+/F11 11 Tf
+12.6499999999999986 TL
+0 g
+147.2699999999999818 753.9900000000000091 Td
+(AI Engineer · Lead Data Scientist · AI/ML Researcher and Educator) Tj
+ET
+BT
+/F9 9.5 Tf
+10.9249999999999989 TL
+0 g
+80.6124999999999545 738.0399999999999636 Td
+(bsaldivar.emc2@gmail.com · linkedin.com/in/bsaldivar · github.com/bsaldivaremc2 · bsaldivaremc2.github.io/CV) Tj
+ET
+BT
+/F9 9.5 Tf
+10.9249999999999989 TL
+0 g
+185.6825000000000045 725.6900000000000546 Td
+(ORCID: 0000-0002-9667-2818 · Scopus ID: 57205765373) Tj
+ET
+1.5 w
+50. 717.8899999999999864 m
+545.2799999999999727 717.8899999999999864 l
+S
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 693.5399999999999636 Td
+(PROFESSIONAL SUMMARY) Tj
+ET
+0.6 w
+50. 687.9400000000000546 m
+545.2799999999999727 687.9400000000000546 l
+S
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 672.4900000000000091 Td
+(AI engineer, data scientist and researcher with 15 years of professional experience spanning AI/ML research,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 658.8400000000000318 Td
+(software engineering, education and IT infrastructure. I currently work as an AI Engineer at a company under a) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 645.1900000000000546 Td
+(non-disclosure agreement, where I build AI agents using the Model Context Protocol \(MCP\), and as Lead Data) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 631.5399999999999636 Td
+(Scientist at Cyberette, where I lead the development of a multi-modal AI explainability platform for image, audio and) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 617.8899999999999864 Td
+(video, comprising more than 30 microservices on Azure App Service. From July 2023 to August 2026 I was a) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 604.2400000000000091 Td
+(Postdoctoral Researcher at IRB Barcelona, developing generative AI for drug discovery \(dual target inhibitors\) with) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 590.5899999999999181 Td
+(latent diffusion models, variational autoencoders and Transformers on HPC clusters.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 571.9400000000000546 Td
+(As an independent AI/ML consultant, I have delivered projects in breast cancer diagnosis from time-series sensor) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 558.2899999999999636 Td
+(data, pregnancy prediction from microscopic saliva images, and company growth prediction from banking data, the) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 544.6400000000001 Td
+(latter earning 3rd place out of 730 participants in the BBVA Datachallenge 2022. Earlier research positions at) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 530.9900000000000091 Td
+(Universitat Rovira i Virgili and Universidad Peruana Cayetano Heredia produced work on SARS-CoV-2 mutation) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 517.3400000000001455 Td
+(prediction, non-invasive anemia diagnosis, heartbeat detection from infrared video and stomata classification for) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 503.6900000000001114 Td
+(drought-resistance studies, resulting in four peer-reviewed publications and a WIPO patent.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 485.0400000000001342 Td
+(I have also taught AI/ML, generative AI, prompt engineering, automation and Power BI to medical professionals,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 471.3900000000001569 Td
+(freelancers and SME owners at Metodogrupo, Ironhack and Universidad Peruana Cayetano Heredia. My earlier) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 457.7400000000001796 Td
+(career includes four years in network administration, Citrix virtualization and SQL Server administration. I was) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 444.0900000000002024 Td
+(awarded a Marie Curie PhD fellowship \(Universitat Rovira i Virgili, Spain\) and a CONCYTEC scholarship for my) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 430.4400000000002251 Td
+(Master's degree \(Peru\).) Tj
+ET
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 402.8900000000002137 Td
+(PROFESSIONAL EXPERIENCE) Tj
+ET
+0.6 w
+50. 397.2900000000002478 m
+545.2799999999999727 397.2900000000002478 l
+S
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+469.5749999999999318 381.8400000000002592 Td
+(09/2026 – Present) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 381.8400000000002592 Td
+(AI Engineer) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 368.1900000000002819 Td
+(Confidential employer \(under NDA\)) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 353.5400000000003047 Td
+(Applied AI engineering under a non-disclosure agreement, so the employer and product details cannot be shared) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 339.8900000000003274 Td
+(publicly. My work focuses on the development of AI agents that use the Model Context Protocol \(MCP\) for) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 326.2400000000003502 Td
+(tool-augmented LLM workflows, using Python, Git, Docker containers and HPC resources.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+469.5749999999999318 305.5900000000002592 Td
+(04/2026 – Present) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 305.5900000000002592 Td
+(Lead Data Scientist) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 291.9400000000002819 Td
+(Cyberette) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 277.2900000000003047 Td
+(I set the technical direction of the company's AI/ML roadmap to advance its product and service offering, working) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 263.6400000000003274 Td
+(closely with stakeholders and cross-functional teams to align priorities. I built a modular, multi-modal AI) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 249.9900000000003502 Td
+(explainability platform covering image, audio and video, consisting of more than 30 microservices deployed on) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 236.3400000000003729 Td
+(Azure App Service. The platform is organised as pip-installable Python packages exposed through FastAPI REST) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 222.6900000000003956 Td
+(APIs and deployed with Azure ACR Tasks, Key Vault secrets and managed identities, and is covered by more than) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 209.0400000000004184 Td
+(600 unit and integration tests.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 191.3900000000004411 Td
+(For images, the platform provides the Cyberette Explainability Pipeline v3, including deepfake detection, face) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 177.7400000000004638 Td
+(detection and attribute analysis \(InsightFace\), person detection \(RT-DETR and GroundingDINO\) and object detection) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 164.0900000000004866 Td
+(\(YOLO11\). For audio, it provides speech-to-text \(faster-whisper\), audio scene captioning \(CoNeTTE, PANNs) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 150.4400000000005093 Td
+(CNN14 and wav2vec2-SER\) and fake audio detection in 128 languages \(AASIST and XLS-R\). For video, it provides) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 136.7900000000005321 Td
+(temporal object tracking with automatically generated narratives \(YOLO11, ByteTrack and Gemini\), and I am) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 123.1400000000005548 Td
+(developing a fake video detection model.) Tj
+ET
+BT
+/F9 8.5 Tf
+9.7749999999999986 TL
+0 g
+0. Tc
+206.4775000000000205 28. Td
+(Bryan Saldivar, PhD - Curriculum Vitae - Page 1 of 4) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 8225
+>>
+stream
+0.6 w
+0 G
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 782.4399999999999409 Td
+(07/2023 – 08/2026) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 782.4399999999999409 Td
+(Postdoctoral Researcher) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 768.7899999999999636 Td
+(IRB Barcelona – Institute for Research in Biomedicine, Barcelona, Spain) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 754.1399999999999864 Td
+(I developed generative AI for drug discovery, generating new molecules \(in text representation\) designed to bind to) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 740.4900000000000091 Td
+(two or more protein targets \(dual target inhibitors\). The work used PyTorch, latent diffusion models, autoencoders,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 726.8399999999999181 Td
+(GANs, Transformers and contrastive learning, trained on HPC clusters with Singularity containers.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 706.1899999999999409 Td
+(03/2026 – 05/2026) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 706.1899999999999409 Td
+(Lead Teacher, AI/ML) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 692.5399999999999636 Td
+(Metodogrupo) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 677.8899999999999864 Td
+(I taught classification, regression, model evaluation, hyperparameter tuning, AutoML, interpretability and) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 664.2400000000000091 Td
+(explainability, dimensionality reduction, outlier detection and ML pipelines, using tools such as Scikit-learn,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 650.5899999999999181 Td
+(MLflow, MLjar and AutoGluon.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+469.5749999999999318 629.9399999999999409 Td
+(02/2025 – Present) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 629.9399999999999409 Td
+(AI/ML Consultant) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 616.2899999999999636 Td
+(Freelance) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 601.6399999999999864 Td
+(I deliver applied machine learning projects for clients, including breast cancer prediction from multi-sensor time) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 587.9900000000000091 Td
+(series \(evolutionary algorithms, XGBoost and repeated cross-validation\) and pregnancy prediction from saliva) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 574.3399999999999181 Td
+(microscopy images \(CNNs trained on GCP Vertex AI and served as a Cloud Run API with FastAPI and Docker\).) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 553.6900000000000546 Td
+(09/2025 – 12/2025) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 553.6900000000000546 Td
+(Lead Teacher, AI and Automation) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 540.0399999999999636 Td
+(Ironhack) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 525.3900000000001 Td
+(I taught prompt engineering, Power BI and chatbot development for WhatsApp, Telegram and the web to freelancers) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 511.7400000000000659 Td
+(and SME owners, using make.com, the OpenAI API and LLM tool calling.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 491.0900000000000887 Td
+(01/2025 – 04/2025) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 491.0900000000000887 Td
+(Lead Teacher, AI/ML for Healthcare) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 477.4400000000001114 Td
+(Universidad Peruana Cayetano Heredia \(UPCH\), Lima, Peru) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 462.7900000000001342 Td
+(I taught deep learning and computer vision to medical professionals, using ChatGPT, Gemini and Claude as coding) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 449.1400000000001569 Td
+(assistants.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 428.4900000000001796 Td
+(02/2019 – 05/2022) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 428.4900000000001796 Td
+(Research Fellow \(PhD\)) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 414.8400000000002024 Td
+(Universitat Rovira i Virgili, Tarragona, Spain) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 400.1900000000002251 Td
+(I applied machine learning to genomic and omic data and co-authored a paper on SARS-CoV-2 mutation prediction. I) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 386.5400000000002478 Td
+(also built a face recognition web application for the European Researchers' Night. As a Pi School \(Italy\) fellow, I) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 372.8900000000002706 Td
+(developed heartbeat detection from single-channel infrared baby monitor video for a startup. Tools included CNNs,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 359.2400000000002933 Td
+(GANs, TensorFlow and Keras.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 338.590000000000316 Td
+(09/2017 – 10/2018) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 338.590000000000316 Td
+(Research Assistant) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 324.9400000000002819 Td
+(Universidad Peruana Cayetano Heredia, Lima, Peru) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 310.2900000000003047 Td
+(I developed computer vision systems for anemia and tuberculosis diagnosis and for stomata classification from) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 296.6400000000003274 Td
+(microscope images, using CNNs, segmentation and object detection with TensorFlow. This work was presented at) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 282.9900000000003502 Td
+(Innovation Week Peru 2018.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 262.3400000000003729 Td
+(04/2016 – 09/2017) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 262.3400000000003729 Td
+(Innovation Consultant) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 248.6900000000003956 Td
+(Freelance, Lima, Peru) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 234.0400000000004184 Td
+(I carried out patent analysis \(including NLP-based analysis\), formulated R&D projects for government grants,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 220.3900000000004411 Td
+(developed prototypes such as a water-from-air device and a nut milk machine, and prepared technology watch reports) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 206.7400000000004638 Td
+(for industry.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 186.0900000000004866 Td
+(01/2012 – 02/2014) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 186.0900000000004866 Td
+(Virtualization Engineer) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 172.4400000000005093 Td
+(Netcare SAC, Lima, Peru) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 157.7900000000005321 Td
+(I implemented and supported Citrix solutions \(XenApp, XenServer\), Netscaler load balancers, Bluecat) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 144.1400000000005548 Td
+(DNS/DHCP/IPAM and digital certificates.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 123.4900000000005775 Td
+(06/2010 – 04/2011) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 123.4900000000005775 Td
+(Network Administrator / Technical Support) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 109.8400000000006003 Td
+(Sistemas UNI, Lima, Peru) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 95.190000000000623 Td
+(I provided helpdesk support and handled network administration, SQL Server database administration and website) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 81.5400000000006457 Td
+(management.) Tj
+ET
+BT
+/F9 8.5 Tf
+9.7749999999999986 TL
+0 g
+0. Tc
+206.4775000000000205 28. Td
+(Bryan Saldivar, PhD - Curriculum Vitae - Page 2 of 4) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 8992
+>>
+stream
+0.6 w
+0 G
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 773.5399999999999636 Td
+(EDUCATION) Tj
+ET
+0.6 w
+50. 767.9399999999999409 m
+545.2799999999999727 767.9399999999999409 l
+S
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 752.4900000000000091 Td
+(02/2019 – 05/2024) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 752.4900000000000091 Td
+(PhD in Nutrigenomics) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 738.8399999999999181 Td
+(Universitat Rovira i Virgili, Tarragona, Spain) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 724.1899999999999409 Td
+(Marie Curie Scholarship \(Martí Franquès Cofund Programme, 2018MFP-COFUND\). Thesis on SARS-CoV-2) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 710.5399999999999636 Td
+(mutation prediction with deep learning. I attended summer schools at the University of Oxford, ETH Zürich and AI) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 696.8899999999999864 Td
+(Singapore, and completed the Pi School \(Italy\) AI fellowship.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 676.2400000000000091 Td
+(04/2014 – 04/2016) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 676.2400000000000091 Td
+(Master in Public Policy in Science and Technology) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 662.5899999999999181 Td
+(Universidad Peruana Cayetano Heredia, Lima, Peru · CGPA 3.46/4.00) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 647.9399999999999409 Td
+(CONCYTEC Scholarship. Thesis on patent and export analysis for Peru's development, using NLP, data mining, web) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 634.2899999999999636 Td
+(scraping and regression.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+465.8999999999999773 613.6399999999999864 Td
+(04/2007 – 04/2012) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 613.6399999999999864 Td
+(Bachelor in Telecommunications Engineering) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 599.9900000000000091 Td
+(Universidad Tecnológica del Perú, Lima, Peru · CGPA 3.4/4.00) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 585.3399999999999181 Td
+(Graduated 2nd in class. Final project on VoIP route optimization using genetic algorithms, MySQL, PHP and the Java) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 571.6899999999999409 Td
+(SDK.) Tj
+ET
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 542.1399999999998727 Td
+(SKILLS) Tj
+ET
+0.6 w
+50. 536.5399999999999636 m
+545.2799999999999727 536.5399999999999636 l
+S
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 521.0899999999999181 Td
+(Generative AI and deep learning:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+199.7299999999999898 521.0899999999999181 Td
+( latent diffusion and diffusion models, autoencoders, VAE/hVAE, GANs,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 507.4399999999999977 Td
+(Transformers \(GPT-2\) and contrastive learning, using PyTorch, TensorFlow, Keras, Hugging Face, Ollama and) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 493.7900000000000205 Td
+(LVMs.) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 475.1400000000000432 Td
+(AI agents and RAG:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+141.5600000000000023 475.1400000000000432 Td
+( LLM-based AI agents with LangChain and LangGraph, RAG with FAISS and chunking) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 461.4900000000000659 Td
+(strategies, tool calling and MCP, the OpenAI, Gemini and OpenRouter APIs, Claude Code, and chatbots for) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 447.8400000000000887 Td
+(WhatsApp, Telegram and the web built with make.com.) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 429.1900000000001114 Td
+(Computer vision and explainability:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+211.2800000000000011 429.1900000000001114 Td
+( CNNs, image classification, segmentation, object detection and tracking,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 415.5400000000001342 Td
+(transfer learning, OpenCV, InsightFace, FaceNet, YOLO11, RT-DETR, GroundingDINO, ByteTrack and DINOv2,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 401.8900000000001569 Td
+(together with SHAP, Grad-CAM and saliency maps for explainability.) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 383.2400000000001796 Td
+(Machine learning and AutoML:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+193.0100000000000193 383.2400000000001796 Td
+( Scikit-learn, XGBoost, Random Forest, SVM, MLjar, AutoGluon, TPOT, TabPFN) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 369.5900000000002024 Td
+(and MLflow; feature engineering, dimensionality reduction \(PCA\) and evolutionary algorithms.) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 350.9400000000002251 Td
+(NLP and text analytics:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+155.4199999999999875 350.9400000000002251 Td
+( embeddings and cosine similarity, text mining, clustering, summarization, web scraping,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 337.2900000000002478 Td
+(patent analysis and prompt engineering \(Chain of Thought, few-shot\).) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 318.6400000000002137 Td
+(Audio and media AI:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+144.3950000000000387 318.6400000000002137 Td
+( speech-to-text \(faster-whisper\), audio captioning \(CoNeTTE, PANNs CNN14\), speech) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 304.9900000000002365 Td
+(emotion recognition \(wav2vec2-SER\), sound event detection, fake audio and deepfake detection \(AASIST, XLS-R\)) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 291.3400000000002592 Td
+(and ffmpeg.) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 272.6900000000002819 Td
+(Cloud, DevOps and tools:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+164.5550000000000068 272.6900000000002819 Td
+( Python, Git, FastAPI, Docker and containers; Azure App Service, Azure ACR Tasks and) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 259.0400000000003047 Td
+(Azure Key Vault; GCP Vertex AI and Cloud Run; HPC with Singularity, Linux/Bash and SQL; GitHub Copilot,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 245.3900000000003274 Td
+(Power BI, Pandas, NumPy, Matplotlib and Seaborn.) Tj
+ET
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 217.8400000000003729 Td
+(SELECTED PROJECTS) Tj
+ET
+0.6 w
+50. 212.2400000000003502 m
+545.2799999999999727 212.2400000000003502 l
+S
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 196.7900000000003047 Td
+(Multi-Modal AI Explainability Platform \(Cyberette\):) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+287.6149999999998954 196.7900000000003047 Td
+( more than 30 microservices on Azure App Service for) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 183.1400000000003274 Td
+(image, audio and video analysis, including face, person and object detection, speech-to-text, scene captioning, fake) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 169.4900000000003502 Td
+(audio detection in 128 languages and temporal video tracking with Gemini-generated narratives, covered by more) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 155.8400000000003729 Td
+(than 600 tests.) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 137.1900000000003956 Td
+(Dual Target Inhibitor Generation:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+203.089999999999975 137.1900000000003956 Td
+( generative AI \(latent diffusion, VAE, GPT-2\) to design novel molecules that) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 123.5400000000004184 Td
+(bind to two or more protein targets.) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 104.8900000000004411 Td
+(Breast Cancer Diagnosis from Time Series:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+243.0950000000000557 104.8900000000004411 Td
+( evolutionary algorithms and XGBoost for feature engineering to) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 91.2400000000004638 Td
+(predict breast cancer from multi-sensor time series, benchmarked with AutoGluon, TPOT and TabPFN.) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 72.5900000000004866 Td
+(Company Growth Prediction:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+183.5600000000000023 72.5900000000004866 Td
+( analysis of banking transactions with AutoML and SHAP to predict SME growth;) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 58.9400000000005093 Td
+(3rd place out of 730 in the BBVA Datachallenge 2022.) Tj
+ET
+BT
+/F9 8.5 Tf
+9.7749999999999986 TL
+0 g
+0. Tc
+206.4775000000000205 28. Td
+(Bryan Saldivar, PhD - Curriculum Vitae - Page 3 of 4) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 8118
+>>
+stream
+0.6 w
+0 G
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 782.4399999999999409 Td
+(SARS-CoV-2 Mutation Prediction:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+205.2949999999999591 782.4399999999999409 Td
+( CNN and MLP models on RNA sequences and secondary structure to predict) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 768.7899999999999636 Td
+(recurrent COVID-19 mutations, interpreted with SHAP and saliency maps.) Tj
+ET
+BT
+/F10 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 750.1399999999999864 Td
+(Other projects:) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+118.6700000000000017 750.1399999999999864 Td
+( heartbeat detection from infrared baby monitor video \(feature engineering and Random Forest\); a) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 736.4900000000000091 Td
+("Which Scientist Are You?" face recognition web app \(FaceNet embeddings\); phone-based anemia diagnosis from) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 722.8399999999999181 Td
+(the conjunctiva \(published 2019\); water quality prediction from microscope images \(CNNs\); saliva-based pregnancy) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 709.1899999999999409 Td
+(detection deployed on GCP Cloud Run; NLP summarization, clustering and trend prediction on thousands of patents) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 695.5399999999999636 Td
+(for a coffee cooperative; stomata location in coffee leaf images to predict drought resistance; and a VoIP call) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 681.8899999999999864 Td
+(re-routing optimizer based on genetic algorithms.) Tj
+ET
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 654.3399999999999181 Td
+(PUBLICATIONS) Tj
+ET
+0.6 w
+50. 648.7400000000000091 m
+545.2799999999999727 648.7400000000000091 l
+S
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 633.2899999999999636 Td
+(Saldivar-Espinoza, B.; Macip, G.; Garcia-Segura, P.; Mestres-Truyol, J.; Puigbò, P.; Cereto-Massagué, A.; Pujadas,) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+64. 619.6399999999999864 Td
+(G.; Garcia-Vallve, S. \(2022\). Prediction of Recurrent Mutations in SARS-CoV-2 Using Artificial Neural) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+64. 605.9900000000000091 Td
+(Networks.) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+107.3650000000000091 605.9900000000000091 Td
+( International Journal of Molecular Sciences) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+296.4700000000000273 605.9900000000000091 Td
+(, 23, 14683. DOI: 10.3390/ijms232314683) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 587.3399999999999181 Td
+(Saldivar-Espinoza, B.; Núñez-Fernández, D.; Porras-Barrientos, F.; Alva-Mantari, A.; Leslie, L. S.; Zimic, M. \(2019\).) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+64. 573.6900000000000546 Td
+(Portable System for the Prediction of Anemia Based on the Ocular Conjunctiva Using Artificial Intelligence.) Tj
+ET
+BT
+/F11 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+64. 560.0399999999999636 Td
+(arXiv preprint) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+124.375 560.0399999999999636 Td
+( arXiv:1910.12399.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 541.3900000000001 Td
+(Delgado-Rivera, G.; Roman-Gonzalez, A.; Alva, A.; Saldivar-Espinoza, B.; Zimic, M.; Barrientos-Porras, F.;) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+64. 527.7400000000000091 Td
+(Salguedo-Bohorquez, M. \(2018\). Method for the Automatic Segmentation of the Palpebral Conjunctiva Using) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+64. 514.0900000000001455 Td
+(Image Processing. Conference paper, pp. 1–4. DOI: 10.1109/ICA-ACCA.2018.8609744) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 495.4400000000001114 Td
+(Alva, A.; Zarate Segura, G.; Saldivar-Espinoza, B.; Sotomayor Beltran, C.; Roman-Gonzalez, A. \(2018\). Descriptive) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+64. 481.7900000000001342 Td
+(Study of the Ionosphere Charge Variation as a Preamble of Worldwide Earthquakes During 2016. Conference) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+64. 468.1400000000001569 Td
+(paper, pp. 1–4. DOI: 10.1109/SHIRCON.2018.8593184) Tj
+ET
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 440.5900000000001455 Td
+(PATENT) Tj
+ET
+0.6 w
+50. 434.9900000000001796 m
+545.2799999999999727 434.9900000000001796 l
+S
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 419.540000000000191 Td
+(Machine for the preparation of beverages based on nuts and the like. WIPO publication WO2022146147.) Tj
+ET
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 391.9900000000001796 Td
+(AWARDS AND HONORS) Tj
+ET
+0.6 w
+50. 386.3900000000002137 m
+545.2799999999999727 386.3900000000002137 l
+S
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 370.9400000000002251 Td
+(3rd place out of 730 participants in the BBVA Datachallenge 2022 for predicting company growth from banking data.) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 357.2900000000002478 Td
+(Marie Curie Predoctoral Fellowship, Martí Franquès Cofund Programme \(2018MFP-COFUND\), for doctoral studies) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 343.6400000000002706 Td
+(at Universitat Rovira i Virgili, Spain. Full two-month scholarship for the Pi School of AI \(Italy\), working on AI) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 329.9900000000002933 Td
+(projects for real clients. Finalist in the AgTech ICA-Peru 2018 agriculture innovation contest with "ML for) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 316.3400000000002592 Td
+(drought-resistant cocoa selection". CONCYTEC government scholarship for a Master's degree in Science and) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 302.6900000000002819 Td
+(Technology, Peru. Graduated 2nd in class in Telecommunications Engineering and ranked first in the 10th semester.) Tj
+ET
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 275.1400000000003274 Td
+(CONFERENCES AND PRESENTATIONS) Tj
+ET
+0.6 w
+50. 269.5400000000003047 m
+545.2799999999999727 269.5400000000003047 l
+S
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 254.0900000000002592 Td
+(Poster at AI in Drug Discovery and Biomedicine \(2025\): "Generating Novel Chemical Entities using Latent Diffusion) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 240.4400000000002819 Td
+(and Hierarchical Variational Autoencoders for Target Specific Binding". Workshop at the European Researchers') Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 226.7900000000003047 Td
+(Night, Tarragona 2019 \(H2020-MSCA-NIGHT-2019\), applying face recognition to show visitors which scientist they) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 213.1400000000003274 Td
+(most resemble. Presentation at Concytec Innovation Week, Peru 2018, on non-invasive anemia diagnosis with a) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 199.4900000000003502 Td
+(machine learning computer vision system. Presentation at the EPICAH Conference on advances in AI applied to) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 185.8400000000003729 Td
+(non-invasive anemia diagnosis.) Tj
+ET
+BT
+/F10 11.5 Tf
+13.2249999999999996 TL
+0 g
+0.8 Tc
+50. 158.2900000000004184 Td
+(LANGUAGES AND INTERNATIONAL EXPERIENCE) Tj
+ET
+0.6 w
+50. 152.6900000000003956 m
+545.2799999999999727 152.6900000000003956 l
+S
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 137.2400000000003502 Td
+(Spanish \(native\) and English \(fluent, TOEFL iBT 103/120\). Professional and academic experience in 10 countries) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 123.5900000000003729 Td
+(across four continents: Peru, Spain, Italy, the Netherlands, Poland, South Korea, the United States, Canada, Mexico) Tj
+ET
+BT
+/F9 10.5 Tf
+12.0749999999999993 TL
+0 g
+0. Tc
+50. 109.9400000000003956 Td
+(and Ecuador.) Tj
+ET
+BT
+/F9 8.5 Tf
+9.7749999999999986 TL
+0 g
+0. Tc
+206.4775000000000205 28. Td
+(Bryan Saldivar, PhD - Curriculum Vitae - Page 4 of 4) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R ]
+/Count 4
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 11 0 R
+/F2 12 0 R
+/F3 13 0 R
+/F4 14 0 R
+/F5 15 0 R
+/F6 16 0 R
+/F7 17 0 R
+/F8 18 0 R
+/F9 19 0 R
+/F10 20 0 R
+/F11 21 0 R
+/F12 22 0 R
+/F13 23 0 R
+/F14 24 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+25 0 obj
+<<
+/Producer (jsPDF 2.5.1)
+/Title (Bryan Saldivar, PhD - Curriculum Vitae)
+/Subject (Curriculum Vitae)
+/Author (Bryan Saldivar)
+/CreationDate (D:20261206134552+01'00')
+>>
+endobj
+26 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000034095 00000 n 
+0000035935 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000008191 00000 n 
+0000008328 00000 n 
+0000016605 00000 n 
+0000016742 00000 n 
+0000025786 00000 n 
+0000025924 00000 n 
+0000034170 00000 n 
+0000034296 00000 n 
+0000034427 00000 n 
+0000034561 00000 n 
+0000034699 00000 n 
+0000034823 00000 n 
+0000034952 00000 n 
+0000035084 00000 n 
+0000035220 00000 n 
+0000035348 00000 n 
+0000035475 00000 n 
+0000035604 00000 n 
+0000035737 00000 n 
+0000035839 00000 n 
+0000036188 00000 n 
+0000036375 00000 n 
+trailer
+<<
+/Size 27
+/Root 26 0 R
+/Info 25 0 R
+/ID [ <8E361FA4C6BEC985CF25C8C080C04C07> <8E361FA4C6BEC985CF25C8C080C04C07> ]
+>>
+startxref
+36479
+%%EOF
